@@ -13,16 +13,12 @@ Good news! It remembers that it's MediaWiki format.
 
 == Local Editing ==
 
-I used:
+* Enter:
+  cd ~/Documents/GitHub
   git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
-and then used github desktop to "Add local repository".
-
-But it said that it wasn't fetched, and pressing the obvious button didn't
-fetch it.
-  Repository->Pull
-
-Now it says it is fetched. It still seems different -- when I show the list
-of local repos, it lists it under "other" instead of "fordsfords".
+* Start github desktop and use "Add local repository".
+* Click "fetch". It doesn't say it is fetched.
+* Click some other application, then github desktop. That refreshes the screen. Now it says it is fetched. It still seems different -- when I show the list of local repos, it lists it under "other" instead of "fordsfords".
 I peeked in the .git directory and config to another repo and nothing looked
 different.
 
