@@ -10,3 +10,9 @@ Not sure there's an easy way to create a new page except the traditional method 
 == Editing Existing pages ==
 
 Good news! It remembers that it's MediaWiki format.
+
+== Local Editing ==
+
+I used:
+  git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
+and then used github desktop to "Add local repository"
