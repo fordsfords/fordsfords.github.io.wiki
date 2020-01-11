@@ -21,4 +21,7 @@ But it said that it wasn't fetched, and pressing the obvious button didn't
 fetch it.
   Repository->Pull
 
-Now it says it is fetched.
+Now it says it is fetched. It still seems different -- when I show the list
+of local repos, it lists it under "other" instead of "fordsfords".
+I peeked in the .git directory and config to another repo and nothing looked
+different.
