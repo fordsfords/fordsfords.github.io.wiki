@@ -15,4 +15,10 @@ Good news! It remembers that it's MediaWiki format.
 
 I used:
   git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
-and then used github desktop to "Add local repository"
+and then used github desktop to "Add local repository".
+
+But it said that it wasn't fetched, and pressing the obvious button didn't
+fetch it.
+  Repository->Pull
+
+Now it says it is fetched.
