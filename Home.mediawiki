@@ -5,6 +5,6 @@ Can this be my personal wiki?
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
-[[What's this wiki for?]]
+* [[What's this wiki for?]]
 
-[[Wiki cheat sheet]]
+* [[Wiki cheat sheet]]
