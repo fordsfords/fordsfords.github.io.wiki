@@ -5,3 +5,4 @@ Can this be my personal wiki?
 
 [[What's this wiki for?]]
 
+[[Wiki cheat sheet]]
