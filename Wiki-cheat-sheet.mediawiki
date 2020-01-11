@@ -1,0 +1,12 @@
+__TOC__
+
+
+== New Pages ==
+
+Need to be changed to MediaWiki format.
+
+Not sure there's an easy way to create a new page except the traditional method of adding a link to an existing page.
+
+== Editing Existing pages ==
+
+Good news! It remembers that it's MediaWiki format.
