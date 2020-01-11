@@ -3,6 +3,8 @@ Can this be my personal wiki?
 * Obviously, it won't have any privacy. Everybody can see my inner-most thoughts.
 ** Too bad for those people!
 
+I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
+
 [[What's this wiki for?]]
 
 [[Wiki cheat sheet]]
