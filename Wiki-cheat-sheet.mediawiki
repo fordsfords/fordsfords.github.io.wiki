@@ -18,7 +18,10 @@ Good news! It remembers that it's MediaWiki format.
   git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
 * Start github desktop and use "Add local repository".
 * Click "fetch". It doesn't say it is fetched.
-* Click some other application, then github desktop. That refreshes the screen. Now it says it is fetched. It still seems different -- when I show the list of local repos, it lists it under "other" instead of "fordsfords".
+* Click some other application, then github desktop.
+That refreshes the screen. Now it says it is fetched.
+It still seems different -- when I show the list of local repos,
+it lists it under "other" instead of "fordsfords".
 I peeked in the .git directory and config to another repo and nothing looked
 different.
 
