@@ -25,3 +25,9 @@ Now it says it is fetched. It still seems different -- when I show the list
 of local repos, it lists it under "other" instead of "fordsfords".
 I peeked in the .git directory and config to another repo and nothing looked
 different.
+
+Now there is definitely a bug in github desktop. When I modify a file
+and push it to the local repo and then push to origin, it doesn't say
+it did it. It looks like it didn't push it. But when I go on the web,
+the changes are there. Then when I re-focus the github desktop window,
+it updates to say no local changes.
