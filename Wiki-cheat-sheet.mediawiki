@@ -22,7 +22,9 @@ Contrary to the doc, wiki's cannot be "cloned in desktop". But I was able to pas
 
 There is definitely a bug in github desktop. When I modify a file and push it to the local repo and then push to origin, it doesn't say it did it. It looks like it didn't push it. But when I go on the web, the changes are there. Then when I re-focus the github desktop window, it updates to say no local changes.
 
-In fact, pretty much any action that interacts with the GitHub server doesn't  happen until you defocus-refocus.
+In fact, pretty much any action that interacts with the GitHub server doesn't happen until you defocus-refocus.
+
+Even worse: if exit the  desktop app and re-enter, it forgets information about the repo and you can't push to it any more.
 
 == Markup rules ==
 
