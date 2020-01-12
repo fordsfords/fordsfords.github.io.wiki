@@ -23,3 +23,7 @@ There is definitely a bug in github desktop. When I modify a file and push it to
 == Markup rules ==
 
 Need to use very long lines for bullets to work right. I think paragraphs in general need to be long lines.
+
+== Useful Resources ==
+
+* https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/
