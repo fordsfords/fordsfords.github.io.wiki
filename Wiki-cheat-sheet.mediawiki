@@ -9,6 +9,10 @@ Need to be changed to MediaWiki format.
 
 Good news! It remembers that it's MediaWiki format.
 
+== Markup rules ==
+
+Need to use very long lines for bullets to work right. I think paragraphs in general need to be long lines.
+
 == Local Editing ==
 
 <pre>
@@ -50,10 +54,6 @@ Even worse: if exit the  desktop app and re-enter, it forgets information about 
 
 * [https://github.com/desktop/desktop/issues/2061]
 * [https://github.com/desktop/desktop/issues/3839]
-
-== Markup rules ==
-
-Need to use very long lines for bullets to work right. I think paragraphs in general need to be long lines.
 
 == Useful Resources ==
 
