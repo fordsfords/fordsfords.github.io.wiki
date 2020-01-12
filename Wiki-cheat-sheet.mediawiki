@@ -26,6 +26,11 @@ git push
 
 If you omit the '-m "message"' then it will pop you in an editor.
 
+To update with changes made from the web interface:
+<pre>
+git pull
+</pre>
+
 === Github Desktop broken ===
 
 Contrary to the doc, wiki's cannot be "cloned in desktop". But I was able to paste "x-github-client://openRepo/https://github.com/fordsfords/fordsfords.github.io.wiki" into the browser address bar and it seemed to work. But it didn't "fix" any of the issues below. The desktop app still needs to be de-focused and re-focused to refresh the screen and the repo still ends up in "other". Maybe the "clone in desktop" is disabled until the desktop is fixed?
