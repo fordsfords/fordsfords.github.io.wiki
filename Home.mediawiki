@@ -1,10 +1,9 @@
-Can this be my personal wiki?
+This is my personal Wiki. It is stored as part of my fordsfords.github.io repo, which is the landing page for my github "pages". (See [https://pages.github.com/ github doc].)
 
-* Obviously, it won't have any privacy. Everybody can see my inner-most thoughts.
-** Too bad for those people!
+In other words, this wiki is not documentation *about* the fordsfords.github.io repo, I just chose this repo to be the host for my general-purpose personal wiki.
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
-* [[What's this wiki for?]]
+* [[What's this wiki for?]] - Answers the question: why a personal wiki?
 
 * [[Wiki cheat sheet]]
