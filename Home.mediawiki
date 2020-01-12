@@ -7,3 +7,5 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 * [[What's this wiki for?]] - Answers the question: why a personal wiki?
 
 * [[Wiki cheat sheet]]
+
+* [[Git and GitHub Notes]]
