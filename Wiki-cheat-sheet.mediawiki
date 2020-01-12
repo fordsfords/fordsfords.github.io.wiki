@@ -18,14 +18,9 @@ git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
 
 Make changes.
 
-For any new files:
 <pre>
-git add files
-</pre>
-
-Then:
-<pre>
-git commit [-m "message"]
+git add .
+git commit -m "message"
 git push
 </pre>
 
