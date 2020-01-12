@@ -16,15 +16,10 @@ Good news! It remembers that it's MediaWiki format.
   git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
 * Start github desktop and use "Add local repository".
 * Click "fetch". It doesn't say it is fetched.
-* Click some other application, then github desktop.
-That refreshes the screen. Now it says it is fetched.
-It still seems different -- when I show the list of local repos,
-it lists it under "other" instead of "fordsfords".
-I peeked in the .git directory and config to another repo and nothing looked
-different.
+* Click some other application, then github desktop. That refreshes the screen. Now it says it is fetched. It still seems different -- when I show the list of local repos, it lists it under "other" instead of "fordsfords". I peeked in the .git directory and config to another repo and nothing looked different.
 
-Now there is definitely a bug in github desktop. When I modify a file
-and push it to the local repo and then push to origin, it doesn't say
-it did it. It looks like it didn't push it. But when I go on the web,
-the changes are there. Then when I re-focus the github desktop window,
-it updates to say no local changes.
+== Markup rules ==
+
+Need to use very long lines for bullets to work right. I think paragraphs in general need to be long lines.
+
+Now there is definitely a bug in github desktop. When I modify a file and push it to the local repo and then push to origin, it doesn't say it did it. It looks like it didn't push it. But when I go on the web, the changes are there. Then when I re-focus the github desktop window, it updates to say no local changes.
