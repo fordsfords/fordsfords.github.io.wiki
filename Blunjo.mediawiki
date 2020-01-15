@@ -56,4 +56,6 @@ WELCOME TO CENTOS LINUX
 
 When it finishes, remove flash and reboot
 
-When logged in, can do [[Things-I-forget#Shared_ssh_keys]]
+For Verizon network setting, [[Verizon LAN setup]].
+
+When logged in, can do [[Things-I-forget#Shared_ssh_keys]].
