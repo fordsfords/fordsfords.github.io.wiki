@@ -1,0 +1,57 @@
+Blunjo is the name of my Linux box.
+
+__TOC__
+
+
+== Initial Install ==
+
+=== Creation of Flash Drive ===
+
+* Went to [https://centos.org] and downloaded Linux DVD ISO onto my Mac
+* Then withOUT flash drive plugged in:
+<pre>
+diskutil list
+</pre>
+* Insert 32G flash drive in Mac
+<pre>
+diskutil list
+</pre>
+* On my system, disk3 is the new one.
+<pre>
+diskutil unmountDisk /dev/disk3
+sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/rdisk3
+</pre>
+
+=== Install on machine ===
+
+* Insert flash drive.
+* Power on
+* Press F2 to get into BIOS settings.
+* Boot Sequence
+* USB Storage Device, up arrow to put it on top
+* Apply
+* Exit
+
+Should automatically reset. Goes to CentOS Linux screen
+* To install type I, enter.
+
+WELCOME TO CENTOS LINUX
+
+* English (United States), continue
+* Software Selection, Server (not with GUI), Debugging tools, Development tools, Headless management, DONE
+* Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
+** IPV4 Settings, Method Manual
+** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
+** DNS servers: 192.168.1.1
+** Save, Done
+* Installation Destination
+** Select disk
+*** 232.89 GiB, sda / 1.18 MiB free (from previous install)
+*** Automatic, I would like to make additional space available, Done. Brings up Reclaim disk space
+*** Delete all, reclaim space
+* Begin installation
+* Root password
+* User creation
+** Steve Ford
+
+When it finishes, remove flash and reboot
