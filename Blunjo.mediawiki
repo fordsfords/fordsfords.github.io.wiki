@@ -54,8 +54,8 @@ WELCOME TO CENTOS LINUX
 * User creation
 ** Steve Ford
 
-When it finishes, remove flash and reboot
+When it finishes, remove flash and reboot.
 
 To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
 
-When logged in, can do [[Things-I-forget#Shared_ssh_keys]].
+When logged in, [[Things-I-forget#Shared_ssh_keys]].
