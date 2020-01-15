@@ -10,4 +10,4 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Git and GitHub Notes]]
 
-* [[Thing I forget]]
+* [[Things I forget]]
