@@ -56,6 +56,6 @@ WELCOME TO CENTOS LINUX
 
 When it finishes, remove flash and reboot
 
-For Verizon network setting, [[Verizon LAN setup]].
+To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
 
 When logged in, can do [[Things-I-forget#Shared_ssh_keys]].
