@@ -9,3 +9,5 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 * [[Wiki cheat sheet]]
 
 * [[Git and GitHub Notes]]
+
+* [[Thing I forget]]
