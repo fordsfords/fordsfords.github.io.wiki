@@ -1,4 +1,4 @@
-The [https://www.iogear.com/product/GWU637/ IOGEAR GWU637] is a WIFI-to-Ethernet adapter. It is for computers that have no WIFI adapter but do have an Ethernet adapter. See [https://www.iogear.com/support/dm/manual/GWU637] for manual ([GWU637_Manual_Ver1.0.pdf archive]).
+The [https://www.iogear.com/product/GWU637/ IOGEAR GWU637] is a WIFI-to-Ethernet adapter. It is for computers that have no WIFI adapter but do have an Ethernet adapter. See [https://www.iogear.com/support/dm/manual/GWU637] for manual (<a href="GWU637_Manual_Ver1.0.pdf">archive</a>).
 
 It needs power from a USB-compatible source (if plug into computer, it only uses it for power).
 
