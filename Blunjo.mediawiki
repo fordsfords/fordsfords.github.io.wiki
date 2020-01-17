@@ -5,6 +5,11 @@ __TOC__
 
 == Initial Install ==
 
+=== Prior to Start ===
+
+* To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
+* To set up WIFI/Ethernet adapter, [[IOGEAR GWU637#setup]]. 
+
 === Creation of Flash Drive ===
 
 * Went to [https://centos.org] and downloaded Linux DVD ISO onto my Mac
@@ -19,20 +24,23 @@ diskutil list
 * On my system, disk3 is the new one.
 <pre>
 diskutil unmountDisk /dev/disk3
-sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/rdisk3
+sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/disk3
 </pre>
+
+(In my experimentation, /dev/rdisk3 runs at .34 MB/s, while /dev/disk3 runs at 1.52 MB/s - over 4x faster.)
 
 === Install on machine ===
 
 * Insert flash drive.
 * Power on
-* Press F2 to get into BIOS settings.
-* Boot Sequence
-* USB Storage Device, up arrow to put it on top
-* Apply
-* Exit
+* Update BIOS settings (only do once):
+** Press F2 to get into BIOS settings.
+** Boot Sequence
+** USB Storage Device, up arrow to put it on top
+** Apply
+** Exit (Should automatically reset)
 
-Should automatically reset. Goes to CentOS Linux screen
+Goes to CentOS Linux screen
 * To install type I, enter.
 
 WELCOME TO CENTOS LINUX
@@ -55,7 +63,5 @@ WELCOME TO CENTOS LINUX
 ** Steve Ford
 
 When it finishes, remove flash and reboot.
-
-To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
 
 When logged in, [[Things-I-forget#Shared_ssh_keys]].
