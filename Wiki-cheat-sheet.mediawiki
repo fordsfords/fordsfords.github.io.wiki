@@ -13,7 +13,7 @@ Good news! It remembers that it's MediaWiki format.
 
 The MediaWiki edit mode is not an ''exact'' implementation. Here are the differences:
 
-* '''Line Lengths''' - I think it needs to use very long lines for bullets to work right. I think paragraphs in general need to be long lines. Even now sometimes the paragraph spacing doesn't work right. For example, see [[Wiki-cheat-sheet#github-desktop-broken]], the paragraph starting, "In fact,".
+* '''Line Lengths''' - I think it needs to use very long lines for bullets to work right. I think paragraphs in general need to be long lines. Even now sometimes the paragraph spacing doesn't work right. For example, see [[Wiki-cheat-sheet#github-desktop-broken]], the paragraph starting, "In fact,". (Interestingly, the paragraph spacing is right in Preview, but not after save.)
 * '''Links''' - I have trouble using single square brackets for links. Sometimes it doesn't get it right and I have to switch to the html form.
 * '''File Uploading''' - I used command-line git to add a file. Then used HTML link to point to it. It was a PDF file, but in stead of displaying it, it downloaded it. (Which is fine.)
 
