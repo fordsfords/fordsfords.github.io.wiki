@@ -9,9 +9,12 @@ Need to be changed to MediaWiki format.
 
 Good news! It remembers that it's MediaWiki format.
 
-== Markup rules ==
+== Markup Differences ==
 
-Need to use very long lines for bullets to work right. I think paragraphs in general need to be long lines.
+The MediaWiki edit mode is not an ''exact'' implementation. Here are the differences:
+
+* I think it needs to use very long lines for bullets to work right. I think paragraphs in general need to be long lines. Even now sometimes the paragraph spacing doesn't work right. For example, see [[Wiki-cheat-sheet#github-desktop-broken]], the paragraph starting, "In fact,".
+* I have trouble using single square brackets for links. Sometimes it doesn't get it right and I have to switch to the html form.
 
 == Local Editing ==
 
