@@ -15,6 +15,7 @@ The MediaWiki edit mode is not an ''exact'' implementation. Here are the differe
 
 * '''Line Lengths''' - I think it needs to use very long lines for bullets to work right. I think paragraphs in general need to be long lines. Even now sometimes the paragraph spacing doesn't work right. For example, see [[Wiki-cheat-sheet#github-desktop-broken]], the paragraph starting, "In fact,". (Interestingly, the paragraph spacing is right in Preview, but not after save.)
 * '''Links''' - I have trouble using single square brackets for links. Sometimes it doesn't get it right and I have to switch to the html form.
+** Also, a bare URL is not automatically linkified. But putting the URL inside square brackets without a link text works, and uses the URL text as the link text. (I kind of wish MediaWiki did that.)
 * '''File Uploading''' - I used command-line git to add a file. Then used HTML link to point to it. It was a PDF file, but in stead of displaying it, it downloaded it. (Which is fine.)
 
 
@@ -62,4 +63,4 @@ Even worse: if exit the  desktop app and re-enter, it forgets information about 
 
 == Useful Resources ==
 
-* https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/
+* [https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/]
