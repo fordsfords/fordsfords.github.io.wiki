@@ -3,11 +3,15 @@ __TOC__
 
 == New Pages ==
 
-Need to be changed to MediaWiki format.
+There is a "New Page" button. Or can use the "make link to it first and click it" method.
+
+Needs to be changed to MediaWiki format before saving.
+
 
 == Editing Existing pages ==
 
 Good news! It remembers that it's MediaWiki format.
+
 
 == Markup Differences ==
 
@@ -17,7 +21,7 @@ The MediaWiki edit mode is not an ''exact'' implementation. Here are the differe
 * '''Links''' - I have trouble using single square brackets for links. Sometimes it doesn't get it right and I have to switch to the html form.
 ** Also, a bare URL is not automatically linkified. But putting the URL inside square brackets without a link text works, and uses the URL text as the link text. (I kind of wish MediaWiki did that.)
 * '''File Uploading''' - I used command-line git to add a file. Then used HTML link to point to it. It was a PDF file, but in stead of displaying it, it downloaded it. (Which is fine.)
-
+* '''Extra White Space''' - MediaWiki lets me add blank lines to add vertical white space. Not so much GitHub Wiki.
 
 == Local Editing ==
 
