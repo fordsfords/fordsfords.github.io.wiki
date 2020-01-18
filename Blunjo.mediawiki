@@ -46,7 +46,7 @@ Goes to CentOS Linux screen
 WELCOME TO CENTOS LINUX
 
 * English (United States), continue
-* Software Selection, Server (not with GUI), Debugging tools, Development tools, Headless management, DONE
+* Software Selection, Server with GUI, Debugging tools, Development tools, Headless management, DONE
 * Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
@@ -65,3 +65,26 @@ WELCOME TO CENTOS LINUX
 When it finishes, remove flash and reboot.
 
 When logged in, [[Things-I-forget#Shared_ssh_keys]].
+
+Then log out of console and switch to laptop.
+
+=== System Updates ===
+
+* Update system software
+<pre>
+script initial.out
+su
+yum update
+</pre>
+
+=== VirtualBox ===
+
+See [https://linuxize.com/post/how-to-install-virtualbox-on-centos-7/].
+
+* As root:
+<pre>
+dnf config-manager --add-repo=https://download.virtualbox.org/virtualbox/rpm/el/virtualbox.repo
+yum install VirtualBox-6.0
+systemctl status vboxdrv
+virtualbox
+</pre>
