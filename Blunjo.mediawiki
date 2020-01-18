@@ -107,13 +107,3 @@ Then start GUI with:
 <pre>
 systemctl isolate graphical.target
 </pre>
-
-=== VirtualBox ===
-
-* As root:
-<pre>
-dnf config-manager --add-repo=https://download.virtualbox.org/virtualbox/rpm/el/virtualbox.repo
-yum install VirtualBox-6.1
-systemctl status vboxdrv
-virtualbox
-</pre>
