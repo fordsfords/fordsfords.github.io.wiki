@@ -101,7 +101,7 @@ time yum update
 
 So to not start GUI by default:
 <pre>
-systemctl set-default TARGET.3
+systemctl set-default graphical.target
 </pre>
 Then start GUI with:
 <pre>
