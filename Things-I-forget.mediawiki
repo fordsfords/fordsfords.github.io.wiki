@@ -46,3 +46,13 @@ Then (still on laptop):
 scp id_rsa.pub sford@blunjo:.ssh/authorized_keys
 </pre>
 You'll need to supply your password this time. But from now on, it should work without password.
+
+== Python Stuff ==
+
+=== PDB ===
+
+* To shell out:
+<pre>
+import os
+os.system("sh")
+</pre>
