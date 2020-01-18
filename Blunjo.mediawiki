@@ -110,12 +110,10 @@ systemctl isolate graphical.target
 
 === VirtualBox ===
 
-See [https://linuxize.com/post/how-to-install-virtualbox-on-centos-7/].
-
 * As root:
 <pre>
 dnf config-manager --add-repo=https://download.virtualbox.org/virtualbox/rpm/el/virtualbox.repo
-yum install VirtualBox-6.0
+yum install VirtualBox-6.1
 systemctl status vboxdrv
 virtualbox
 </pre>
