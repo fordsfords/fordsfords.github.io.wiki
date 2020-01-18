@@ -68,13 +68,44 @@ When logged in, [[Things-I-forget#Shared_ssh_keys]].
 
 Then log out of console and switch to laptop.
 
+To get my reduced .bashrc file: <a href="Bashrc">Bashrc</a>.
+
 === System Updates ===
 
-* Update system software
+* Update system software.
 <pre>
 script initial.out
 su
-yum update
+time yum update
+</pre>
+
+* Don't start GUI. The Internet tells you to modify /etc/inittab. But /etc/inittab says this:
+<pre>
+# inittab is no longer used.
+#
+# ADDING CONFIGURATION HERE WILL HAVE NO EFFECT ON YOUR SYSTEM.
+#
+# Ctrl-Alt-Delete is handled by /usr/lib/systemd/system/ctrl-alt-del.target
+#
+# systemd uses 'targets' instead of runlevels. By default, there are two main targets:
+#
+# multi-user.target: analogous to runlevel 3
+# graphical.target: analogous to runlevel 5
+#
+# To view current default target, run:
+# systemctl get-default
+#
+# To set a default target, run:
+# systemctl set-default TARGET.target
+</pre>
+
+So to not start GUI by default:
+<pre>
+systemctl set-default TARGET.3
+</pre>
+Then start GUI with:
+<pre>
+systemctl isolate graphical.target
 </pre>
 
 === VirtualBox ===
