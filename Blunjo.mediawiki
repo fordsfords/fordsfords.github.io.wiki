@@ -10,6 +10,10 @@ __TOC__
 * To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
 * To set up WIFI/Ethernet adapter, [[IOGEAR GWU637#setup]].
 * Add blunjo to laptop's /etc/hosts file (IP 192.168.1.251).
+** Also add to laptop .profile:
+<pre>
+alias blunjo='ssh sford@blunjo'
+</pre>
 
 === Creation of Flash Drive ===
 
