@@ -27,3 +27,4 @@ export PATH
 
 # User specific aliases and functions
 alias ls="ls -F"
+alias gui='sudo systemctl isolate graphical.target'
