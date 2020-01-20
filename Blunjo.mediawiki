@@ -119,13 +119,14 @@ So to not start GUI by default:
 <pre>
 sudo systemctl set-default multi-user.target
 </pre>
-Then start GUI with "gui", which is aliased to:
-<pre>
-sudo systemctl isolate graphical.target
-</pre>
-'''Note: if doing this from an "ssh" session, you need to log out in order to be able to log into the GUI.'''
 
 
 == Frequent Actions ==
 
 * '''sudo shutdown -P now''' - shutdown with power off.
+
+* To start GUI, enter "gui", which is aliased to:
+<pre>
+sudo systemctl isolate graphical.target
+</pre>
+'''Note: if doing this from an "ssh" session, you need to log out in order to be able to log into the GUI.'''
