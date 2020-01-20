@@ -118,10 +118,11 @@ So to not start GUI by default:
 <pre>
 sudo systemctl set-default multi-user.target
 </pre>
-Then start GUI with:
+Then start GUI with "gui", which is aliased to:
 <pre>
 sudo systemctl isolate graphical.target
 </pre>
+
 
 == Frequent Actions ==
 
