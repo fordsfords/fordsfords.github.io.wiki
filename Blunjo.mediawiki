@@ -127,4 +127,4 @@ sudo systemctl isolate graphical.target
 
 == Frequent Actions ==
 
-* sudo shutdown -P now
+* '''sudo shutdown -P now''' - shutdown with power off.
