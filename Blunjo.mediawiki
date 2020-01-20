@@ -22,7 +22,7 @@ alias blunjo='ssh sford@blunjo'
 <pre>
 diskutil list
 </pre>
-* Insert 32G flash drive in Mac
+* Insert 16G flash drive in Mac
 <pre>
 diskutil list
 </pre>
@@ -69,15 +69,16 @@ WELCOME TO CENTOS LINUX
 
 When it finishes, remove flash and reboot.
 
-When logged in, [[Things-I-forget#Shared_ssh_keys]].
+* When logged in, [[Things-I-forget#Shared_ssh_keys]].
 
-Then log out of console and switch to laptop.
-
-To get my reduced .bashrc file (<a href="Bashrc">Bashrc</a>):
+* To get my reduced .bashrc file (<a href="Bashrc">Bashrc</a>):
 <pre>
 wget https://raw.githubusercontent.com/wiki/fordsfords/fordsfords.github.io/Bashrc
 mv Bashrc .bashrc
 </pre>
+
+* Then log out of console and switch to laptop.
+
 
 === System Updates ===
 
@@ -94,7 +95,7 @@ sudo time yum update
 exit
 </pre>
 
-* Don't auto-start GUI. The Internet tells you to modify /etc/inittab. But /etc/inittab says this:
+* To not auto-start GUI, the Internet tells you to modify /etc/inittab. But /etc/inittab says this:
 <pre>
 # inittab is no longer used.
 #
