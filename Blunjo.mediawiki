@@ -123,6 +123,7 @@ Then start GUI with "gui", which is aliased to:
 <pre>
 sudo systemctl isolate graphical.target
 </pre>
+'''Note: if doing this from an "ssh" session, you need to log out in order to be able to log into the GUI.'''
 
 
 == Frequent Actions ==
