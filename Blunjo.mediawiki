@@ -73,18 +73,28 @@ When logged in, [[Things-I-forget#Shared_ssh_keys]].
 
 Then log out of console and switch to laptop.
 
-To get my reduced .bashrc file: <a href="Bashrc">Bashrc</a>.
+To get my reduced .bashrc file (<a href="Bashrc">Bashrc</a>):
+<pre>
+wget https://raw.githubusercontent.com/wiki/fordsfords/fordsfords.github.io/Bashrc
+mv Bashrc .bashrc
+</pre>
 
 === System Updates ===
+
+* Add as sudoer:
+<pre>
+visudo
+</pre>
+(search for "^root", duplicate, change root to sford.)
 
 * Update system software.
 <pre>
 script initial.out
-su
-time yum update
+sudo time yum update
+exit
 </pre>
 
-* Don't start GUI. The Internet tells you to modify /etc/inittab. But /etc/inittab says this:
+* Don't auto-start GUI. The Internet tells you to modify /etc/inittab. But /etc/inittab says this:
 <pre>
 # inittab is no longer used.
 #
@@ -106,9 +116,13 @@ time yum update
 
 So to not start GUI by default:
 <pre>
-systemctl set-default multi-user.target
+sudo systemctl set-default multi-user.target
 </pre>
 Then start GUI with:
 <pre>
-systemctl isolate graphical.target
+sudo systemctl isolate graphical.target
 </pre>
+
+== Frequent Actions ==
+
+* sudo shutdown -P now
