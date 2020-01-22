@@ -47,6 +47,12 @@ scp id_rsa.pub sford@blunjo:.ssh/authorized_keys
 </pre>
 You'll need to supply your password this time. But from now on, it should work without password.
 
+=== Yum Stuff ===
+
+<pre>
+yum provides '*/javac'
+</pre>
+
 == Python Stuff ==
 
 === PDB ===
