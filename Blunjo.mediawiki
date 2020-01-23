@@ -121,6 +121,23 @@ sudo systemctl set-default multi-user.target
 </pre>
 
 
+=== Multicast ===
+
+CentOS installs with multicast not working. The firewall blocks it. There are a variety of pages out there that tell how to enable multicast the "right" way, with rules that permit specific usages. But I didn't have time to look at them closely, so I just disabled the firewall during the testing:
+<pre>
+sudo systemctl stop firewalld
+</pre>
+Then restart it when done testing:
+<pre>
+sudo systemctl start firewalld
+</pre>
+
+It's also possible to disable it all-together:
+<pre>
+sudo systemctl disable firewalld
+</pre>
+
+
 == Mounts ==
 
 <pre>
