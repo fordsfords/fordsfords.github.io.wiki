@@ -72,6 +72,38 @@ bld5 $ ls -lh bld5v2.tz
 
 == Resources ==
 
+== Fedora 31 ==
+
+Apparently the Fedora team [https://fedoraproject.org/wiki/Changes/CGroupsV2 upgraded to something called "CgroupsV2"], which broke docker. [https://www.reddit.com/r/linuxquestions/comments/dn2psl/upgraded_to_fedora_31_docker_will_not_work/ According to reddit], you need to do the following:
+<pre>
+sudo vi /etc/default/grub
+</pre>
+Add systemd.unified_cgroup_hierarchy=0 to the GRUB_CMDLINE_LINUX. Mine ended up like this:
+<pre>
+GRUB_CMDLINE_LINUX="resume=/dev/mapper/fedora_localhost--live-swap rd.lvm.lv=fedora_localhost-live/root rd.lvm.lv=fedora_localhost-live/swap systemd.unified_cgroup_hierarchy=0 rhgb quiet"
+</pre>
+Write and quit. Then:
+<pre>
+sudo grub2-mkconfig
+reboot now
+</pre>
+
+Then:
+<pre>
+sudo yum remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-engine
+
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+
+sudo yum install docker-ce docker-ce-cli containerd.io
+
+sudo systemctl start docker
+sudo systemctl enable docker
+
+sudo docker run hello-world
+</pre>
+
 * [https://docker-curriculum.com/] - docker tutorial.
 
 * [https://auth0.com/blog/use-docker-to-create-a-node-development-environment/]
