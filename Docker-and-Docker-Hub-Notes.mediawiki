@@ -63,6 +63,13 @@ gcc: no input files
 exit
 </pre>
 
+Export it:
+<pre>
+bld5 $ docker save fordsfords/bld5:v2 | gzip >bld5v2.tz  # will take about 1 minute
+bld5 $ ls -lh bld5v2.tz
+-rw-r--r--  1 sford_itunes  staff   136M Jan 26 08:19 bld5v2.tz
+</pre>
+
 == Resources ==
 
 * [https://docker-curriculum.com/] - docker tutorial.
