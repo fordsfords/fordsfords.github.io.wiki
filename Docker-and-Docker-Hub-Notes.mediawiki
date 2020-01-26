@@ -1,0 +1,9 @@
+Trying to make a CentOS 5 build environment.
+
+__TOC__
+
+== Resources ==
+
+* [https://docker-curriculum.com/] - docker tutorial.
+
+* [https://auth0.com/blog/use-docker-to-create-a-node-development-environment/]
