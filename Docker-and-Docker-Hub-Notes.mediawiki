@@ -2,6 +2,67 @@ Trying to make a CentOS 5 build environment.
 
 __TOC__
 
+
+== File Access ==
+
+Mount a local folder to the container filesystem: Using this mount point as your container working directory, you'll persist locally any files created within the container and you'll make the container aware of any local changes made to project files.
+
+== bld5 ==
+
+<pre>
+bld5 $ docker run --rm -i -t --name bld5 astj/centos5-vault /bin/bash
+</pre>
+
+The terminal window is now running in the container's environment.
+<pre>
+[root@b5c7b30415b9 /]# ls
+bin  dev  etc  home  lib  lib64  lost+found  media  mnt  opt  proc  root  sbin  selinux  srv  sys  tmp  usr  var
+[root@b5c7b30415b9 home]# gcc
+bash: gcc: command not found
+[root@b5c7b30415b9 home]# yum search gcc
+...
+gcc.x86_64 : Various compilers (C, C++, Objective-C, Java, ...)
+...
+[root@b5c7b30415b9 home]# yum install gcc.x86_64
+...
+[root@b5c7b30415b9 home]# ldd --version
+ldd (GNU libc) 2.5
+</pre>
+
+In a separate host window:
+<pre>
+~ $ docker ps
+CONTAINER ID        IMAGE                COMMAND             CREATED             STATUS              PORTS               NAMES
+b5c7b30415b9        astj/centos5-vault   "/bin/bash"         14 minutes ago      Up 14 minutes                           bld5
+</pre>
+
+In the container window:
+<pre>
+exit
+[root@b5c7b30415b9 home]# exit
+exit
+bld5 $ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+bld5 $ docker container ls -a
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+bld5 $ docker images -a
+REPOSITORY           TAG                 IMAGE ID            CREATED             SIZE
+fordsfords/bld5      v2                  582a5542f263        10 minutes ago      477MB
+<none>               <none>              0f6642397f25        53 minutes ago      284MB
+<none>               <none>              15e950d3b220        53 minutes ago      284MB
+fordsfords/bld5      latest              55bc3cd7c250        53 minutes ago      284MB
+astj/centos5-vault   latest              e79faab040e1        2 years ago         284MB
+</pre>
+
+Run it again:
+<pre>
+bld5 $ docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
+[root@3d4149bdc8e9 /]# gcc
+gcc: no input files
+[root@3d4149bdc8e9 /]# exit
+exit
+</pre>
+
 == Resources ==
 
 * [https://docker-curriculum.com/] - docker tutorial.
