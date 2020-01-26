@@ -53,6 +53,16 @@ You'll need to supply your password this time. But from now on, it should work w
 yum provides '*/javac'
 </pre>
 
+
+== Docker Stuff ==
+
+Log into running container:
+<pre>
+sudo docker ps
+sudo docker exec -u sford -it e40e3a2f8922 /bin/bash
+</pre>
+
+
 == Python Stuff ==
 
 === PDB ===
