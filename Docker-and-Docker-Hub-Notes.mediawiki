@@ -9,6 +9,9 @@ Mount a local folder to the container filesystem: Using this mount point as your
 
 == bld5 ==
 
+The following was done on my personal Mac after installing Docker Desktop and running it. For clarity, I will include the prompts so that you know what is running at each point.
+
+Create a directory "bld5" and "cd" to it. Then:
 <pre>
 bld5 $ docker run --rm -i -t --name bld5 astj/centos5-vault /bin/bash
 </pre>
@@ -70,7 +73,6 @@ bld5 $ ls -lh bld5v2.tz
 -rw-r--r--  1 sford_itunes  staff   136M Jan 26 08:19 bld5v2.tz
 </pre>
 
-== Resources ==
 
 == Fedora 31 ==
 
@@ -85,7 +87,7 @@ GRUB_CMDLINE_LINUX="resume=/dev/mapper/fedora_localhost--live-swap rd.lvm.lv=fed
 Write and quit. Then:
 <pre>
 sudo grub2-mkconfig
-reboot now
+sudo reboot now
 </pre>
 
 Then:
@@ -103,6 +105,9 @@ sudo systemctl enable docker
 
 sudo docker run hello-world
 </pre>
+
+
+== Resources ==
 
 * [https://docker-curriculum.com/] - docker tutorial.
 
