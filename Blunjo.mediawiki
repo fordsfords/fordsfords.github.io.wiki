@@ -34,16 +34,21 @@ sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/disk3
 
 (In my experimentation, /dev/rdisk3 runs at .34 MB/s, while /dev/disk3 runs at 1.52 MB/s - over 4x faster.)
 
-=== Install on machine ===
+=== Install Blunjo ===
+
+==== Update BIOS ====
+
+We want it to boot to USB before the hard disk.
 
 * Insert flash drive.
 * Power on
-* Update BIOS settings (only do once):
-** Press F2 to get into BIOS settings.
-** Boot Sequence
-** USB Storage Device, up arrow to put it on top
-** Apply
-** Exit (Should automatically reset)
+* Press F2 to get into BIOS settings.
+* Boot Sequence
+* USB Storage Device, up arrow to put it on top
+* Apply
+* Exit (Should automatically reset)
+
+==== Install CentOS ====
 
 Goes to CentOS Linux screen
 * To install type I, enter.
@@ -51,7 +56,7 @@ Goes to CentOS Linux screen
 WELCOME TO CENTOS LINUX
 
 * English (United States), continue
-* Software Selection, Server with GUI, Debugging tools, Development tools, Headless management, DONE
+* Software Selection, '''Server with GUI''', Debugging tools, Development tools, Headless management, DONE
 * Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
@@ -69,18 +74,16 @@ WELCOME TO CENTOS LINUX
 
 When it finishes, remove flash and reboot.
 
-* When logged in, [[Things-I-forget#Shared_ssh_keys]].
+
+=== System Updates ===
+
+* Log in via ssh. Then: [[Things-I-forget#Shared_ssh_keys]].
 
 * To get my reduced .bashrc file (<a href="Bashrc">Bashrc</a>):
 <pre>
 wget https://raw.githubusercontent.com/wiki/fordsfords/fordsfords.github.io/Bashrc
 mv Bashrc .bashrc
 </pre>
-
-* Then log out of console and switch to laptop.
-
-
-=== System Updates ===
 
 * Add as sudoer:
 <pre>
