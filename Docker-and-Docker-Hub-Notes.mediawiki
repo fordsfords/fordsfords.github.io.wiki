@@ -74,7 +74,11 @@ bld5 $ ls -lh bld5v2.tz
 </pre>
 
 
-== CentOS 8 ==
+== CentOS 7 ==
+
+* Install CentOS 7 "everything"
+** Select "minimal install" and add "development tools"
+* Do '''*not*''' do the "yum update".
 
 <pre>
 sudo yum remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-engine
@@ -83,7 +87,7 @@ sudo yum install -y yum-utils device-mapper-persistent-data lvm2
 
 sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 
-sudo yum install docker-ce docker-ce-cli containerd.io
+sudo yum install -y docker-ce docker-ce-cli containerd.io
 
 # Docker defaults to 15G on "/", which isn't enough sometimes. With overlay2 I can't figure out how to increase
 # it (I tried size=50; no luck). This worked, from: https://gluu.org/docs/de/operation/server/
