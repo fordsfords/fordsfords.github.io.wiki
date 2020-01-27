@@ -76,7 +76,9 @@ bld5 $ ls -lh bld5v2.tz
 
 == Fedora 31 ==
 
-Apparently the Fedora team [https://fedoraproject.org/wiki/Changes/CGroupsV2 upgraded to something called "CgroupsV2"], which broke docker. [https://www.reddit.com/r/linuxquestions/comments/dn2psl/upgraded_to_fedora_31_docker_will_not_work/ According to reddit], you need to do the following:
+Docker uses /dev/mapper to hold a container's disk space. The default Fedora partitions has 15 Gig for the root file system ("/"), which is why Docker was limited to that. I don't know why it didn't use more of the drive, unless it is to let the system admin use it for something else. So I did a custom Fedora install with *most* of the space in root and some also in boot and swap.
+
+Also, apparently the Fedora team [https://fedoraproject.org/wiki/Changes/CGroupsV2 upgraded to something called "CgroupsV2"], which broke docker. [https://www.reddit.com/r/linuxquestions/comments/dn2psl/upgraded_to_fedora_31_docker_will_not_work/ According to reddit], you need to do the following:
 <pre>
 sudo vi /etc/default/grub
 </pre>
