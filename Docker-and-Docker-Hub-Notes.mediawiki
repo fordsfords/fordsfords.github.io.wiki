@@ -74,6 +74,39 @@ bld5 $ ls -lh bld5v2.tz
 </pre>
 
 
+== CentOS 8 ==
+
+<pre>
+sudo yum remove docker docker-client docker-client-latest docker-common docker-latest docker-latest-logrotate docker-logrotate docker-engine
+
+sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+
+sudo yum install docker-ce docker-ce-cli containerd.io
+
+# Docker defaults to 15G on "/", which isn't enough sometimes. With overlay2 I can't figure out how to increase
+# it (I tried size=50; no luck). This worked, from: https://gluu.org/docs/de/operation/server/
+cat <<__EOF__ >/etc/docker/daemon.json 
+{
+  "storage-driver": "devicemapper",
+  "storage-opts": [
+    "dm.basesize=50G"
+  ]
+}
+__EOF__
+
+sudo systemctl start docker
+sudo systemctl enable docker
+
+sudo docker run --rm hello-world
+
+gunzip -c <bld5v2.tz | sudo docker load
+
+sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
+</pre>
+
+
 == Fedora 31 ==
 
 Docker uses /dev/mapper to hold a container's disk space. The default Fedora partitions has 15 Gig for the root file system ("/"), which is why Docker was limited to that. I don't know why it didn't use more of the drive, unless it is to let the system admin use it for something else. So I did a custom Fedora install with *most* of the space in root and some also in boot and swap.
