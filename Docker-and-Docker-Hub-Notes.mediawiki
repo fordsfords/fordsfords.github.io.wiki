@@ -37,6 +37,8 @@ In a separate host window:
 ~ $ docker ps
 CONTAINER ID        IMAGE                COMMAND             CREATED             STATUS              PORTS               NAMES
 b5c7b30415b9        astj/centos5-vault   "/bin/bash"         14 minutes ago      Up 14 minutes                           bld5
+
+~ $ docker commit b5c7b30415b9
 </pre>
 
 In the container window:
@@ -50,16 +52,13 @@ bld5 $ docker container ls -a
 CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
 bld5 $ docker images -a
 REPOSITORY           TAG                 IMAGE ID            CREATED             SIZE
-fordsfords/bld5      v2                  582a5542f263        10 minutes ago      477MB
-<none>               <none>              0f6642397f25        53 minutes ago      284MB
-<none>               <none>              15e950d3b220        53 minutes ago      284MB
-fordsfords/bld5      latest              55bc3cd7c250        53 minutes ago      284MB
+<none>               <none>              582a5542f263        10 minutes ago      477MB
 astj/centos5-vault   latest              e79faab040e1        2 years ago         284MB
 </pre>
 
 Run it again:
 <pre>
-bld5 $ docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
+bld5 $ docker run --rm -i -t --name bld5 582a5542f263 /bin/bash
 [root@3d4149bdc8e9 /]# gcc
 gcc: no input files
 [root@3d4149bdc8e9 /]# exit
@@ -68,7 +67,7 @@ exit
 
 Save it (see [https://tuhrig.de/difference-between-save-and-export-in-docker/ difference between export and save]):
 <pre>
-bld5 $ docker save fordsfords/bld5:v2 | gzip >bld5v2.tz  # will take about 1 minute
+bld5 $ docker save 582a5542f263 | gzip >bld5v2.tz  # will take about 1 minute
 bld5 $ ls -lh bld5v2.tz
 -rw-r--r--  1 sford_itunes  staff   136M Jan 26 08:19 bld5v2.tz
 </pre>
@@ -106,8 +105,9 @@ sudo systemctl enable docker
 sudo docker run --rm hello-world
 
 gunzip -c <bld5v2.tz | sudo docker load
+sudo docker images -a
 
-sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
+sudo docker run --rm -i -t --name bld5 (image ID) /bin/bash
 </pre>
 
 
