@@ -56,7 +56,7 @@ Goes to CentOS Linux screen
 WELCOME TO CENTOS LINUX
 
 * English (United States), continue
-* Software Selection, '''Server with GUI''', Debugging tools, Development tools, Headless management, DONE
+* Software Selection, '''Server with GUI''', Debugging tools, Container Management, Development tools, Headless management, DONE
 * Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
@@ -65,7 +65,7 @@ WELCOME TO CENTOS LINUX
 * Installation Destination
 ** Select disk
 *** 232.89 GiB, sda / 1.18 MiB free (from previous install)
-*** Automatic, I would like to make additional space available, Done. Brings up Reclaim disk space
+*** Automatic, '''I would like to make additional space available''', Done. Brings up Reclaim disk space
 *** Delete all, reclaim space
 * Begin installation
 * Root password
