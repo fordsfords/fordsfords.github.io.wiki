@@ -94,7 +94,7 @@ visudo
 * Update system software.
 <pre>
 script initial.out
-sudo time yum update
+sudo time yum update -y
 exit
 </pre>
 
