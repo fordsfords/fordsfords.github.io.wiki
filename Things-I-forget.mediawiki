@@ -56,17 +56,34 @@ yum provides '*/javac'
 
 == Docker Stuff ==
 
-* Log into running container:
+* Documentation: [https://docs.docker.com/engine/reference/commandline/docker//]
+
+* Log into running container (the "-it" makes it interactive):
 <pre>
 sudo docker ps
-sudo docker exec -u sford -it e40e3a2f8922 /bin/bash
+sudo docker exec -u sford -it (container) /bin/bash
 </pre>
 
-* Free up disk space:
+* Free up disk space by killing unused stuff:
 <pre>
 docker system prune
 </pre>
 
+* Various commands:
+<pre>
+docker images -a            # list all images
+docker container ls -a      # list all containers
+docker ps -a                # Same thing? More options?
+docker rm (container)       # Either hex ID or name
+docker rmi (image)          # Either hex ID or name
+docker commit (container) (image)  # Create new image from container
+docker cp {hostfile|-} container:containerfile      # Careful: sym links copied as sym links; see -L
+docker cp container:containerfile {hostfile|-}
+docker save (image) >image.tar
+docker load <image.tar
+docker login                # log into docker hub
+docker push/pull...         # docker hub repo stuff
+</pre>
 
 == Python Stuff ==
 
