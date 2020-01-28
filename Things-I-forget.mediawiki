@@ -56,6 +56,8 @@ yum provides '*/javac'
 
 == Docker Stuff ==
 
+See also [[Docker and Docker Hub Notes]].
+
 * Documentation: [https://docs.docker.com/engine/reference/commandline/docker//]
 
 * Log into running container (the "-it" makes it interactive):
