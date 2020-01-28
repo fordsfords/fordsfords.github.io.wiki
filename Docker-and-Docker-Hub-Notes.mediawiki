@@ -1,5 +1,7 @@
 Trying to make a CentOS 5 build environment.
 
+See also [[Things I forget#Docker_Stuff]]
+
 __TOC__
 
 
@@ -7,7 +9,7 @@ __TOC__
 
 Mount a local folder to the container filesystem: Using this mount point as your container working directory, you'll persist locally any files created within the container and you'll make the container aware of any local changes made to project files.
 
-== bld5 ==
+== Mac ==
 
 The following was done on my personal Mac after installing Docker Desktop and running it. For clarity, I will include the prompts so that you know what is running at each point.
 
@@ -73,6 +75,11 @@ bld5 $ ls -lh bld5v2.tz
 </pre>
 
 
+== CentOS 8 ==
+
+Good luck. I couldn't get it to work, but apparently others could.
+
+
 == CentOS 7 ==
 
 * Install CentOS 7 "everything"
@@ -88,17 +95,6 @@ sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/dock
 
 sudo yum install -y docker-ce docker-ce-cli containerd.io
 
-# Docker defaults to 15G on "/", which isn't enough sometimes. With overlay2 I can't figure out how to increase
-# it (I tried size=50; no luck). This worked, from: https://gluu.org/docs/de/operation/server/
-cat <<__EOF__ >/etc/docker/daemon.json 
-{
-  "storage-driver": "devicemapper",
-  "storage-opts": [
-    "dm.basesize=50G"
-  ]
-}
-__EOF__
-
 sudo systemctl start docker
 sudo systemctl enable docker
 
@@ -112,8 +108,6 @@ sudo docker run --rm -i -t --name bld5 (image ID) /bin/bash
 
 
 == Fedora 31 ==
-
-Docker uses /dev/mapper to hold a container's disk space. The default Fedora partitions has 15 Gig for the root file system ("/"), which is why Docker was limited to that. I don't know why it didn't use more of the drive, unless it is to let the system admin use it for something else. So I did a custom Fedora install with *most* of the space in root and some also in boot and swap.
 
 Also, apparently the Fedora team [https://fedoraproject.org/wiki/Changes/CGroupsV2 upgraded to something called "CgroupsV2"], which broke docker. [https://www.reddit.com/r/linuxquestions/comments/dn2psl/upgraded_to_fedora_31_docker_will_not_work/ According to reddit], you need to do the following:
 <pre>
@@ -138,17 +132,6 @@ sudo yum install -y yum-utils device-mapper-persistent-data lvm2
 sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 
 sudo yum install docker-ce docker-ce-cli containerd.io
-
-# Docker defaults to 15G on "/", which isn't enough sometimes. With overlay2 I can't figure out how to increase
-# it (I tried size=50; no luck). This worked, from: https://gluu.org/docs/de/operation/server/
-cat <<__EOF__ >/etc/docker/daemon.json 
-{
-  "storage-driver": "devicemapper",
-  "storage-opts": [
-    "dm.basesize=50G"
-  ]
-}
-__EOF__
 
 sudo systemctl start docker
 sudo systemctl enable docker
