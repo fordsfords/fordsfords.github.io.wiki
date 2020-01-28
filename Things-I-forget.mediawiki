@@ -56,10 +56,15 @@ yum provides '*/javac'
 
 == Docker Stuff ==
 
-Log into running container:
+* Log into running container:
 <pre>
 sudo docker ps
 sudo docker exec -u sford -it e40e3a2f8922 /bin/bash
+</pre>
+
+* Free up disk space:
+<pre>
+docker system prune
 </pre>
 
 
