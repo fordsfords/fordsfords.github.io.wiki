@@ -5,7 +5,7 @@ __TOC__
 
 == Regular Expressions ==
 
-* [regex101.com] - RE tester/debugger
+* [https://regex101.com] - RE tester/debugger
 
 
 == Unux stuff ==
