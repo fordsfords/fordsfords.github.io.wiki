@@ -1,4 +1,26 @@
+I usually use the GUI, but knowing git command line is important, so I should get better at it.
+
+
 __TOC__
+
+
+== Undo ==
+
+[https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/] - long page. Short version: if a modified file hasn't been "staged" yet:
+<pre>
+git checkout -- file
+</pre>
+
+If it is staged but not committed:
+<pre>
+git reset HEAD file
+</pre>
+
+If it is committed (need to experiment to understand):
+<pre>
+git revert commit-id
+</pre>
+
 
 == Resources ==
 
