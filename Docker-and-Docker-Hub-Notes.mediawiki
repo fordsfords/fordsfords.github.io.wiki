@@ -153,3 +153,4 @@ sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
 * Google for:
   docker "base image" "from scratch" centos
 
+* [https://github.com/moby/moby/blob/master/contrib/mkimage-yum.sh] - create a CentOS base image from scratch, using a Centos system.
