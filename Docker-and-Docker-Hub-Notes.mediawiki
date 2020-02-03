@@ -149,3 +149,7 @@ sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
 * [https://docker-curriculum.com/] - docker tutorial.
 
 * [https://auth0.com/blog/use-docker-to-create-a-node-development-environment/]
+
+* Google for:
+  docker "base image" "from scratch" centos
+
