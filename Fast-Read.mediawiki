@@ -1,0 +1,10 @@
+A "Fast Read" is for busy people who don't have time for all the blah blah blah. They want the bottom line. "Just tell me what you want me to do."
+
+But sometimes they do have either time or interest, so the blah blah blah should be available.
+
+A Fast Read should be structured similar a [http://www.geeky-boy.com/w/Long_emails.html Long Email]:
+* Actions requested first.
+* Conclusions second.
+* Gory details available on-demand.
+
+Unlike a long email, a Wiki-based "Fast Read" should put the gory details on separate pages (with links), rather than putting them on the same page. ''You want a Fast Read to be a single screen, if possible.''
