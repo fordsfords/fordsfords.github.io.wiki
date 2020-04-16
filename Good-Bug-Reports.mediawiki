@@ -13,4 +13,4 @@ Writing a good bug report will get your problem addressed more quickly than writ
 
 3. Give some behavioral information. Is it happening repeatedly? Or only once? If repeatedly, how frequently? Can it be triggered on demand? Can it be reproduced in a controlled environment? Or does it only happen "in the wild"?
 
-4. Now give gory details. Attach log files, '''of full length if practical'''. I.e. don't just give the 5 lines that you think are relevant. Also core files, if available. Also configuration files ... of *all* involved components, not just the one that failed.
+4. Now give gory details. Reproduction steps if possible. Attach log files, '''of full length if practical'''. I.e. don't just give the 5 lines that you think are relevant. Also core files, if available. Also configuration files ... of *all* involved components, not just the one that failed.
