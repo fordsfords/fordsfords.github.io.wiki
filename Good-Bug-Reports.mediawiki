@@ -6,7 +6,7 @@ Writing a good bug report will get your problem addressed more quickly than writ
 1.1. The summary should *NOT* give reproduction details. Yes, that should be in the bug report, but not right off the bat. I can't tell you how many times I've had to scroll page after page just to find the line, "and then this bad things happens." PUT THAT AT THE VERY TOP!
 </ul>
 <ul>
-1.2. Don't give a diagnosis of *why* it is doing it. The worst kind of bug report says, "change this line from X to Y." Tell what the bad behavior is. Again, you can have this at the bottom of the bug report; "I think this line should be Y." But don't have that in the summary.
+1.2. Don't give a diagnosis of *why* it is doing it. The worst kind of bug report says, "change this line from X to Y." Tell what the bad behavior is. Again, you can include diagnosis at the bottom of the bug report; "I think this line should be Y." But don't have that in the summary.
 </ul>
 
 2. Give some environmental information. Who is having the problem? What's the software version? Platform type? Deployment architecture/topology? Give components names so that they can be talked about.
