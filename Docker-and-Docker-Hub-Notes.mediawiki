@@ -144,6 +144,18 @@ sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
 </pre>
 
 
+== Commands ==
+
+<pre>
+docker images -a         # list all stored images
+docker image rm blah     # delete stored image
+gunzip -c <blah.tz | docker load
+docker save blah | gzip -c >blah.tz
+
+docker ps                # list containers
+</pre>
+
+
 == Resources ==
 
 * [https://docker-curriculum.com/] - docker tutorial.
