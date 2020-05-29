@@ -54,6 +54,7 @@ You'll need to supply your password this time. But from now on, it should work w
 
 === Yum Stuff ===
 
+Find the yum package that contains the Java compiler:
 <pre>
 yum provides '*/javac'
 </pre>
