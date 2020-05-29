@@ -148,14 +148,12 @@ sudo docker run --rm -i -t --name bld5 fordsfords/bld5:v2 /bin/bash
 
 [https://docs.docker.com/engine/reference/commandline/docker/ Docker base command]
 
-<tt>
-[https://docs.docker.com/engine/reference/commandline/images/ docker images -a] # list all stored images<br>
-[https://docs.docker.com/engine/reference/commandline/image_rm/ docker image rm blah] # delete stored image<br>
-[https://docs.docker.com/engine/reference/commandline/load/ gunzip -c <blah.tz | docker load] # load image<br>
-[https://docs.docker.com/engine/reference/commandline/save/ docker save blah | gzip -c >blah.tz] # save image
+* [https://docs.docker.com/engine/reference/commandline/images/ docker images -a] # list all stored images
+* [https://docs.docker.com/engine/reference/commandline/image_rm/ docker image rm blah] # delete stored image
+* [https://docs.docker.com/engine/reference/commandline/load/ gunzip -c <blah.tz | docker load] # load image
+* [https://docs.docker.com/engine/reference/commandline/save/ docker save blah | gzip -c >blah.tz] # save image
 
-[https://docs.docker.com/engine/reference/commandline/ps/ docker ps -a] # list containers
-</tt>
+* [https://docs.docker.com/engine/reference/commandline/ps/ docker ps -a] # list containers
 
 
 == Resources ==
