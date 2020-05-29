@@ -165,6 +165,7 @@ Containers:
 ** blah_img : Image
 ** /bin/bash : Command to run
 * [https://docs.docker.com/engine/reference/commandline/cp/ docker cp blah_cont:/home/blah/deliverables.tz /tmp/deliverables.tz]
+* [https://docs.docker.com/engine/reference/commandline/commit/ docker commit blah_cont blah_img2] # create new image from modified container
 
 
 == Resources ==
