@@ -11,7 +11,7 @@ Mount a local folder to the container filesystem: Using this mount point as your
 
 == Mac ==
 
-The following was done on my personal Mac after installing Docker Desktop and running it. For clarity, I will include the prompts so that you know what is running at each point.
+The following was done on my personal Mac after [https://docs.docker.com/docker-for-mac/install/ installing Docker Desktop] and running it. For clarity, I will include the prompts so that you know what is running at each point.
 
 Create a directory "bld5" and "cd" to it. Then:
 <pre>
