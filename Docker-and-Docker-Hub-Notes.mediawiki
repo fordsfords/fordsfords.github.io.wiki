@@ -164,6 +164,7 @@ Containers:
 ** --hostname blah_host : Container host name
 ** blah_img : Image
 ** /bin/bash : Command to run
+* [https://docs.docker.com/engine/reference/commandline/cp/ docker cp blah_cont:/home/blah/deliverables.tz /tmp/deliverables.tz]
 
 
 == Resources ==
