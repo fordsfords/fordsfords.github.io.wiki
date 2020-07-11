@@ -1,0 +1,19 @@
+There are many markdown cheat sheets out there. I wrote this one to be very short and only include the things I tend to use.
+
+Here's one that's just a little longer: https://guides.github.com/features/mastering-markdown/
+
+# Header
+## Header
+
+*itallics*
+
+[GitHub](http://github.com)
+
+> blockquoted
+> material
+
+````
+generic {
+  code;
+}
+````
