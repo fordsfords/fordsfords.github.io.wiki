@@ -8,7 +8,9 @@ Here's one that's just a little longer: https://guides.github.com/features/maste
 
 *itallics*
 
-[Named links](https://geeky-boy.com)
+**bold**
+
+[Named link](https://geeky-boy.com)
 
 > blockquoted
 > material
