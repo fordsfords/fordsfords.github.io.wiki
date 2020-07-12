@@ -3,14 +3,16 @@ There are many markdown cheat sheets out there. I wrote this one to be very shor
 Here's one that's just a little longer: https://guides.github.com/features/mastering-markdown/
 
 <pre>
-# Header
-## Header
+# Header Level 1
+## Header Level 2
+
+[Named link](https://geeky-boy.com)
+
+[Named link](#header-level-1)
 
 *itallics*
 
 **bold**
-
-[Named link](https://geeky-boy.com)
 
 > blockquoted
 > material
