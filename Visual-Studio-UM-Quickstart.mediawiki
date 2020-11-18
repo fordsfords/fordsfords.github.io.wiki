@@ -2,10 +2,10 @@ Being an old Unix hack, I never remember how to start a Visual Studio C project 
 
 == Connect via Remote Desktop ==
 
-# Start -> settings (gear icon)
-# Enter into search box "remote", click "Remote Desktop settings".
-# Make sure "Enable Remote Desktop" is "on".
-# On Mac RDP client, use local LAN IP address. Select resolution 1440x900. Uncheck "Start session in full screen". Login with domain\username.
+* Start -> settings (gear icon)
+* Enter into search box "remote", click "Remote Desktop settings".
+* Make sure "Enable Remote Desktop" is "on".
+* On Mac RDP client, use local LAN IP address. Select resolution 1440x900. Uncheck "Start session in full screen". Login with domain\username.
 
 Once logged in, must re-connect to VPN.
 
@@ -15,16 +15,32 @@ Once logged in, must re-connect to VPN.
 
 == Create Project ==
 
-# Start VS 2013
-# File -> New -> Project
-# Templates -> Visual C++ -> Win32
-# Win32 Console Application
-# Name: my_proj
-# Location: c:\users\sford\documents\visual studio 2013\Projects
-# OK
+* Start VS 2013
+* File -> New -> Project
+* Templates -> Visual C++ -> Win32
+* Win32 Console Application
+* Name: my_proj
+* Location: c:\users\sford\documents\visual studio 2013\Projects
+* OK
 
-Starts Win32 Application Wizard
+Starts Win32 Application Wizard.
 
-# Next
-# Uncheck Precompiled header, Security Development Lifecycle (SDL) checks
-# Finish
+* Next
+* Uncheck Precompiled header, Security Development Lifecycle (SDL) checks
+* Finish
+
+Opens new empty project.
+
+* Project -> Add existing item
+** Select .c and .h files, "Add".
+* In Solution Explorer, right-click main .cpp file, "Delete"
+
+Add UM
+
+* In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
+* Project -> Properties
+* Expand C/C++
+* General
+** Additional Include Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\include (return)
+* Project -> Add existing item
+** Browse to UM install and add "lbm.lib".
