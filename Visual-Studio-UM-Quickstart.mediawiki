@@ -73,6 +73,5 @@ Fix properties (make 64-bit, add UM)
 == To run ==
 
 Create batch script to run
-<pre>
+<br>
 c:\users\sford\documents\visual studio 2013\Projects\rcv_stats\x64\Debug\rcv_stats.exe
-</pre>
