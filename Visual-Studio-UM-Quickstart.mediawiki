@@ -31,9 +31,13 @@ Starts Win32 Application Wizard.
 
 Opens new empty project.
 
-* Project -> Add existing item
+== Add my C files ==
+
+* Write cygwin bash script to rsync to Linux.
+* Copy .c and .h files to /cygdrive/c/users/sford/Documents/Visual\ Studio\ 2013/Projects/rcv_stats/rcv_stats/
+* In VS, Project -> Add existing item
 ** Select .c and .h files, "Add".
-* In Solution Explorer, right-click main .cpp file, "Delete"
+* In Solution Explorer, right-click main my_proj.cpp file, "Delete"
 
 Add UM
 
@@ -65,3 +69,10 @@ Fix properties (make 64-bit, add UM)
 ** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
 * Linker, Input
 ** Additional Dependencies: (click in the field, then select arrow and "<edit...>"). Add "lbm.lib".
+
+== To run ==
+
+Create batch script to run
+<pre>
+c:\users\sford\documents\visual studio 2013\Projects\rcv_stats\x64\Debug\rcv_stats.exe
+</pre>
