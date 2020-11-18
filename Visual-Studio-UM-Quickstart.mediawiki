@@ -39,8 +39,29 @@ Add UM
 
 * In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
 * Project -> Properties
+* Configuration: "All Configurations"
+* Configuration Manger...
+** In the "Project contexts" table, select platform arrow "<New...>", new Platform: x64, uncheck "Create new solutions platforms"
 * Expand C/C++
 * General
+** Select Configuration: "All Configurations"
 ** Additional Include Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\include (return)
-* Project -> Add existing item
-** Browse to UM install and add "lbm.lib".
+* Linker, General
+** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
+* Linker, Input
+** Additional Dependencies: (click in the field, then select arrow and "<edit...>")
+
+Fix properties (make 64-bit, add UM)
+
+* In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
+* Project -> Properties
+* Configuration: "All Configurations"
+* Configuration Manger...
+** In the "Project contexts" table, select platform arrow "<New...>", new Platform: "x64", uncheck "Create new solutions platforms"
+* Expand "C/C++", "General"
+** Select Configuration: "All Configurations"
+** Additional Include Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\include (return)
+* Linker, General
+** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
+* Linker, Input
+** Additional Dependencies: (click in the field, then select arrow and "<edit...>"). Add "lbm.lib".
