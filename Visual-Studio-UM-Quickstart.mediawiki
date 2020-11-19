@@ -11,7 +11,7 @@ Once logged in, must re-connect to VPN.
 
 == Install UM ==
 
-﻿﻿C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64
+﻿C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64
 
 == Create Project ==
 
@@ -19,7 +19,7 @@ Once logged in, must re-connect to VPN.
 * File -> New -> Project
 * Templates -> Visual C++ -> Win32
 * Win32 Console Application
-* Name: my_proj
+* Name: rcv_stats
 * Location: c:\users\sford\documents\visual studio 2013\Projects
 * OK
 
@@ -37,7 +37,7 @@ Opens new empty project.
 * Copy .c and .h files to /cygdrive/c/users/sford/Documents/Visual\ Studio\ 2013/Projects/rcv_stats/rcv_stats/
 * In VS, Project -> Add existing item
 ** Select .c and .h files, "Add".
-* In Solution Explorer, right-click main my_proj.cpp file, "Delete"
+* In Solution Explorer, right-click main rcv_stats.cpp file, "Delete"
 
 Add UM
 
@@ -45,7 +45,7 @@ Add UM
 * Project -> Properties
 * Configuration: "All Configurations"
 * Configuration Manger...
-** In the "Project contexts" table, select platform arrow "<New...>", new Platform: x64, uncheck "Create new solutions platforms"
+** In the "Project contexts" table, select platform arrow "New...", new Platform: x64, uncheck "Create new solutions platforms"
 * Expand C/C++
 * General
 ** Select Configuration: "All Configurations"
@@ -53,25 +53,11 @@ Add UM
 * Linker, General
 ** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
 * Linker, Input
-** Additional Dependencies: (click in the field, then select arrow and "<edit...>")
+** Additional Dependencies: (click in the field, then select arrow and "edit..."). Add "lbm.lib".
 
-Fix properties (make 64-bit, add UM)
-
-* In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
-* Project -> Properties
-* Configuration: "All Configurations"
-* Configuration Manger...
-** In the "Project contexts" table, select platform arrow "<New...>", new Platform: "x64", uncheck "Create new solutions platforms"
-* Expand "C/C++", "General"
-** Select Configuration: "All Configurations"
-** Additional Include Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\include (return)
-* Linker, General
-** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
-* Linker, Input
-** Additional Dependencies: (click in the field, then select arrow and "<edit...>"). Add "lbm.lib".
 
 == To run ==
 
-Create batch script to run
+Create batch script to run:
 <br>
 c:\users\sford\documents\visual studio 2013\Projects\rcv_stats\x64\Debug\rcv_stats.exe
