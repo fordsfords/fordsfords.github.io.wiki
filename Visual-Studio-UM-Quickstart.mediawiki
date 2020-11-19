@@ -53,7 +53,7 @@ Add UM
 * Linker, General
 ** Additional Library Directories: C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64\lib
 * Linker, Input
-** Additional Dependencies: (click in the field, then select arrow and "edit..."). Add "lbm.lib".
+** Additional Dependencies: (click in the field, then select arrow and "edit..."). Add "lbm.lib" and "ws2_32.lib".
 
 
 == To run ==
