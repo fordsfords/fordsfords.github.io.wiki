@@ -1,5 +1,6 @@
 Being an old Unix hack, I never remember how to start a Visual Studio C project with UM.
 
+
 == Connect via Remote Desktop ==
 
 * Start -> settings (gear icon)
@@ -9,9 +10,11 @@ Being an old Unix hack, I never remember how to start a Visual Studio C project 
 
 Once logged in, must re-connect to VPN.
 
+
 == Install UM ==
 
 ﻿C:\Program Files\Informatica\UMQ_6.13\Win2k-x86_64
+
 
 == Create Project ==
 
@@ -31,6 +34,7 @@ Starts Win32 Application Wizard.
 
 Opens new empty project.
 
+
 == Add my C files ==
 
 * Write cygwin bash script to rsync to Linux.
@@ -39,7 +43,8 @@ Opens new empty project.
 ** Select .c and .h files, "Add".
 * In Solution Explorer, right-click main rcv_stats.cpp file, "Delete"
 
-Add UM
+
+== Add UM ==
 
 * In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
 * Project -> Properties
@@ -56,8 +61,15 @@ Add UM
 ** Additional Dependencies: (click in the field, then select arrow and "edit..."). Add "lbm.lib" and "ws2_32.lib".
 
 
-== To run ==
+== To Run ==
 
 Create batch script to run:
 <br>
 c:\users\sford\documents\visual studio 2013\Projects\rcv_stats\x64\Debug\rcv_stats.exe
+
+
+== Add a Project ==
+
+A "solution" can contain more than one "project", which is a buildable unit (like an executable). When the "solution" is built, all projects under it are built.
+
+But I can't figure out if you can customize things like include and library directories, and individual libraries at the solution level and have all projects inherit. I had to set those up individually.
