@@ -46,8 +46,7 @@ Opens new empty project.
 
 == Add UM ==
 
-* In Solution Explorer, select the "++" entry right below the top-level solution, and click wrench icon.
-* Project -> Properties
+* In Solution Explorer, right_click the project entry ("++" icon right below the top-level solution), and select "Properties".
 * Configuration: "All Configurations"
 * Configuration Manger...
 ** In the "Project contexts" table, select platform arrow "New...", new Platform: x64, uncheck "Create new solutions platforms"
