@@ -1,0 +1,3 @@
+Misc things to remember about Mac.
+
+* Chicken of the VNC: https://github.com/boecko/chicken/releases
