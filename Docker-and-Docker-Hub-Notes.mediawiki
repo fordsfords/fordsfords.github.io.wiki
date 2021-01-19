@@ -156,8 +156,8 @@ Images:
 
 Containers:
 * [https://docs.docker.com/engine/reference/commandline/ps/ docker ps -a] # list containers
-* [https://docs.docker.com/engine/reference/commandline/stop/ docker stop blah_container] # stop container.
-* [https://docs.docker.com/engine/reference/commandline/rm/ docker rm blah_container] # remove container.
+* [https://docs.docker.com/engine/reference/commandline/stop/ docker stop blah_cont] # stop container.
+* [https://docs.docker.com/engine/reference/commandline/rm/ docker rm blah_cont] # remove container.
 * [https://docs.docker.com/engine/reference/commandline/run/ docker run --rm -i -t --name blah_cont --hostname blah_host blah_img /bin/bash]
 ** --rm : Automatically remove the container when it exits
 ** -i : (--interactive) Keep STDIN open even if not attached
