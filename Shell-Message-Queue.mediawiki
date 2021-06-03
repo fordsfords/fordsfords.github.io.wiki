@@ -12,7 +12,7 @@ Can also read the clients own Q by using the client ID as the Q name.
 
 Pass in read timeout and list of queue names? Or maybe subscribe to one or more Qs which copies msg to client queue, and only read that?
 
-Maybe command line options to include meta-data when retrieving a message. Or maybe always print meta-data, and then use Little commands to get message data and other attributes.￼both.
+Maybe command line options to include meta-data when retrieving a message. Or maybe always print meta-data, and then use Little commands to get message data and other attributes. Both.
 
 Include time to live for every message, and activity time out for a client registration.
 
