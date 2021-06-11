@@ -102,3 +102,18 @@ docker push/pull...         # docker hub repo stuff
 import os
 os.system("sh")
 </pre>
+
+== POSIX ==
+
+https://pubs.opengroup.org/onlinepubs/9699919799/
+
+== Sockets ==
+
+=== SO_RCVTIMEO vs O_NONBLOCK ===
+
+I've seen complaints that SO_RCVTIMEO is not consistently and/or reliably implemented everywhere. For example, from
+[https://pubs.opengroup.org/onlinepubs/9699919799/functions/setsockopt.html POSIX]:
+
+"If option_name is equal to SO_RCVTIMEO or SO_SNDTIMEO and <b>the implementation supports setting the option</b>, <b>it is unspecified</b> whether the struct timeval pointed to by option_value is stored as provided by this function or is rounded up to align with the resolution of the clock being used."
+
+(emphasis mine)
