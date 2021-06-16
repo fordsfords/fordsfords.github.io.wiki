@@ -25,4 +25,4 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 Here are some sites I often refer to:
 
-* https://perldoc.perl.org
+* [https://perldoc.perl.org]
