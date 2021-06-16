@@ -21,3 +21,8 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 * [[Good Bug Reports]]
 
 * [[Random Ideas]]
+
+
+Here are some sites I often refer to:
+
+* https://perldoc.perl.org
