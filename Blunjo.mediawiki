@@ -203,3 +203,5 @@ tmpfs on /run/user/1000 type tmpfs (rw,nosuid,nodev,relatime,seclabel,size=37471
 sudo systemctl isolate graphical.target
 </pre>
 '''Note: if doing this from an "ssh" session, you need to log out in order to be able to log into the GUI.'''
+
+* '''yum provides command''' - find out which package contains a command.
