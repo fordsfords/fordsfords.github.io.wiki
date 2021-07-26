@@ -125,4 +125,4 @@ To emulate middle button:
 # Select "Mouse" tab
 # Center Mouse Button: Modifier Click
 
-(Thanks [https://jerinjoseph.wordpress.com/2014/06/01/enabling-middle-button-paste-in-real-vnc-for-mac/ Jerin]!
+(Thanks [https://jerinjoseph.wordpress.com/2014/06/01/enabling-middle-button-paste-in-real-vnc-for-mac/ Jerin]!)
