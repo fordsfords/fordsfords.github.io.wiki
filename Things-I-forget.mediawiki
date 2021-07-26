@@ -117,3 +117,10 @@ I've seen complaints that SO_RCVTIMEO is not consistently and/or reliably implem
 "If option_name is equal to SO_RCVTIMEO or SO_SNDTIMEO and <b>the implementation supports setting the option</b>, <b>it is unspecified</b> whether the struct timeval pointed to by option_value is stored as provided by this function or is rounded up to align with the resolution of the clock being used."
 
 (emphasis mine)
+
+== Chicken of the VNC ==
+
+To emulate middle button:
+# Pull down "Connection" -> "Connection profiles..."
+# Select "Mouse" tab
+# Center Mouse Button: Modifier Click
