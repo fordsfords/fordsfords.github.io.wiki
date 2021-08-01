@@ -93,6 +93,12 @@ docker login                # log into docker hub
 docker push/pull...         # docker hub repo stuff
 </pre>
 
+== C Stuff ==
+
+uint64_t
+* literal: UINT64_C(1000000000)
+* printf("%"PRIu64"\n", i);
+
 == Python Stuff ==
 
 === PDB ===
