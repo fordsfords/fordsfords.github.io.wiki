@@ -7,6 +7,15 @@ https://github.com/fordsfords/nstm
 __TOC__
 
 
+== Conclusions ==
+
+* CLOCK_MONOTONIC_RAW totally sucks on CentOS, and probably on other Linuxes too.http://btorpey.github.io/blog/2014/02/18/clock-sources-in-linux/
+** Which is too bad since _RAW is the only one on Mac that resolves to the nanosecond.
+* CLOCK_REALTIME is fast on Linux and Mac, but on Mac only resolves to microsecond. Good for long-duration timings since it responds to NNTP, but a non-starter for short-duration timings.
+
+I think nstm needs to have a "choose best" selection that uses CLOCK_MONOTONIC_RAW for Mac and CLOCK_MONOTONIC for Linux
+
+
 == Macbook Pro, 2017, 3.1 GHz Dual=Core Intel Core i5 ==
 
 (Big Sur, 11.4)
