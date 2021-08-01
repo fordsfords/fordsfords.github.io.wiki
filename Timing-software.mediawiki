@@ -1,0 +1,71 @@
+I've been updating some of my earlier work on timing software - i.e. taking timestamps in code to determine the time duration between two points.
+
+For now, this is just random notes that will someday maybe be made into a blog post.
+
+https://github.com/fordsfords/nstm
+
+__TOC__
+
+
+== Macbook Pro, 2017, 3.1 GHz Dual=Core Intel Core i5 ==
+
+(Big Sur, 11.4)
+
+<pre>
+./tst.sh
+start_ns=463050112063000
+t1==463050112063000
+usleep(100)=136000, raw=135567, rt=136000
+null=0, raw=184, rt=0
+10M nstm_get calls=758895000, raw=758881516, rt=758895000        --- uses monotonic
+10M nstm_get raw calls=396588000, raw=396580244, rt=396588000    --- uses monotonic raw
+10M nstm_get rt calls=309383000, raw=309377980, rt=309383000     --- uses monotonic realtime
+</pre>
+
+
+== Macbook Air, 2015, 1.6 GHz Dual-Core Intel Core i5 ==
+
+(Catalina, 10.15.7)
+
+<pre>
+./tst.sh
+start_ns=4927455088923000
+t1==4927455088924000
+usleep(100)=185000, raw=185738, rt=186000
+null=11000, raw=10370, rt=11000
+10 nstm_get calls=819944000, raw=819919143, rt=819943000
+10 nstm_get raw calls=496523000, raw=496508132, rt=496523000
+10 nstm_get rt calls=394989000, raw=394977923, rt=394990000
+</pre>
+
+
+== Smash, Dell, 1.38 GHz Intel ==
+
+(/etc/centos-release: CentOS Linux release 8.0.1905 (Core))
+
+<pre>
+./tst.sh
+start_ns=0, start_ts.tv_sec=1456936
+t1==870168008
+usleep(100)=155356, raw=155353, rt=155327
+null=386, raw=351, rt=363
+10M nstm_get calls=196773627, raw=196772185, rt=196773879
+10M nstm_get raw calls=2630356848, raw=2630335694, rt=2630356590
+10M nstm_get rt calls=196032770, raw=196031272, rt=196032889
+</pre>
+
+
+== Crush, Dell, 1.38 GHz Intel ==
+
+(/etc/centos-release: CentOS Linux release 7.3.1611 (Core))
+
+<pre>
+./tst.sh
+start_ns=0, start_ts.tv_sec=1456911
+t1==223829810
+usleep(100)=160586, raw=160512, rt=160388
+null=875, raw=848, rt=829
+10M nstm_get calls=295498507, raw=295495649, rt=295498291
+10M nstm_get raw calls=2485423913, raw=2485399966, rt=2485423714
+10M nstm_get rt calls=239707258, raw=239705043, rt=239707424
+</pre>
