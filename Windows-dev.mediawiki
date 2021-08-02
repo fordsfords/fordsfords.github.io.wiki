@@ -1,6 +1,14 @@
 I'm Unix-oriented. But I have access to a Windows system with VS 2013, and I sometimes like to try code out there. But man, it is hard to take a command-line programmer and throw them into a GUI environment. The problem is that I do it so rarely that I don't remember how to do it, and I and up wasting time re-familiarizing myself with some of the startup costs.
 
-This is for C code. I use cygwin for my command-line (big surprise).
+This is for C code. I use cygwin for my command-line (big surprise). But note that GitHub Desktop tries to do the right thing with line endings. So when you clone a project onto Windows, source file line endings are converted to cr/lf, and when you clone it onto Mac, the line endings are lf. For the most part, this is fine, BUT THIS INCLUDES SHELL SCRIPTS, WHICH MAKES CYGWIN VERY UNHAPPY! Change the .gitattributes file to be:
+<pre>
+# Auto detect text files and perform LF normalization
+* text=auto
+
+*.sh text eol=lf
+</pre>
+
+Of course, this means you have to name all your shell scripts to end with ".sh", which I do anyway, so that's fine.
 
 * Start VS
 * File -> New -> Project
