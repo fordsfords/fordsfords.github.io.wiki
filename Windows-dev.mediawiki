@@ -1,0 +1,21 @@
+I'm Unix-oriented. But I have access to a Windows system with VS 2013, and I sometimes like to try code out there. But man, it is hard to take a command-line programmer and throw them into a GUI environment. The problem is that I do it so rarely that I don't remember how to do it, and I and up wasting time re-familiarizing myself with some of the startup costs.
+
+This is for C code. I use cygwin for my command-line (big surprise).
+
+* Start VS
+* File -> New -> Project
+* on left: expand "Visual C++", select Win32
+** Win32 Console Application
+** Name: nstm_test
+** Location (leave at c:\users\sford\documents\visual studio 2013\Projects)
+** Check: Create directory for solution.
+** "OK"
+*** Next
+*** Uncheck precompiled header
+*** Uncheck SDK checks
+*** Finish
+* "X" out the "nstm_test.cpp" file
+* From Cygwin, copy C files into /cygdrive/c/users/sford/Documents/Visual\ Studio\ 2013/Projects/nstm_test/nstm_test
+* From VS: on right: right-click nstm_test, Add -> Existing Item
+** control-click the .c and .h files
+** Add
