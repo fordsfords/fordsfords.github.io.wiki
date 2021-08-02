@@ -9,6 +9,7 @@ __TOC__
 
 == Conclusions ==
 
+* Microsoft [https://docs.microsoft.com/en-us/windows/win32/sysinfo/acquiring-high-resolution-time-stamps wants you to use QueryPerformanceTimer()], which has 100 ns resolution.
 * CLOCK_MONOTONIC_RAW totally sucks on CentOS, and probably on other Linuxes too ([http://btorpey.github.io/blog/2014/02/18/clock-sources-in-linux/ Bill Torpey agrees]).
 ** Which is too bad since _RAW is the only one on Mac that resolves to the nanosecond.
 * CLOCK_REALTIME is fast on Linux and Mac, but on Mac only resolves to microsecond. Good for long-duration timings since it responds to NNTP, but a non-starter for short-duration timings.
