@@ -16,6 +16,13 @@ This is for C code. I use cygwin for my command-line (big surprise).
 *** Finish
 * "X" out the "nstm_test.cpp" file
 * From Cygwin, copy C files into /cygdrive/c/users/sford/Documents/Visual\ Studio\ 2013/Projects/nstm_test/nstm_test
-* From VS: on right: right-click nstm_test, Add -> Existing Item
+* From VS: If "solution explorer" is not displayed on right, View -> Solution Explorer
+* From solution explorer on right: right-click nstm_test, Add -> Existing Item
 ** control-click the .c and .h files
 ** Add
+* From solution explorer on right: right-click "nstm_test.cpp", remove
+** Delete
+* From solution explorer on right: right-click "stdafx.cpp", remove
+** Delete
+* File -> Save all
+* From solution explorer on right: right-click nstm_test, rebuild
