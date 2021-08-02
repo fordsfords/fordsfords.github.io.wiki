@@ -1,4 +1,4 @@
-I've been updating some of my earlier work on timing software - i.e. taking timestamps in code to determine the time duration between two points.
+I've been updating some of my earlier work on timing software - i.e. taking timestamps in code to determine the time duration between two points. I want a nanosecond resolution timer module that is portable across OSes.
 
 For now, this is just random notes that will someday maybe be made into a blog post.
 
