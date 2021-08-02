@@ -43,6 +43,9 @@ This procedure assumes your GitHub project name is "nstm", and that the C files 
 * From solution explorer on right: right-click nstm, rebuild
 * From Cygwin: tstvs.sh (runs the executable)
 
+Later, when restarting VS:
+* File -> Recent projects and solutions -> .../nstm.sln
+
 Here's cpvs.sh:
 <pre>
 #!/bin/sh
