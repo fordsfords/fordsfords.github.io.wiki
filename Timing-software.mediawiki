@@ -10,7 +10,7 @@ __TOC__
 == Conclusions ==
 
 * Microsoft [https://docs.microsoft.com/en-us/windows/win32/sysinfo/acquiring-high-resolution-time-stamps wants you to use QueryPerformanceTimer()], which has 100 ns resolution.
-* CLOCK_MONOTONIC_RAW totally sucks on CentOS, and probably on other Linuxes too ([http://btorpey.github.io/blog/2014/02/18/clock-sources-in-linux/ Bill Torpey agrees]).
+* CLOCK_MONOTONIC_RAW totally sucks on CentOS (over 10x the execution time of CLOCK_MONOTONIC), and probably on other Linuxes too ([http://btorpey.github.io/blog/2014/02/18/clock-sources-in-linux/ Bill Torpey agrees]).
 ** Which is too bad since _RAW is the only one on Mac that resolves to the nanosecond.
 * CLOCK_REALTIME is fast on Linux and Mac, but on Mac only resolves to microsecond. Good for long-duration timings since it responds to NNTP, but a non-starter for short-duration timings.
 
@@ -78,4 +78,18 @@ null=875, raw=848, rt=829
 10M nstm_get calls=295498507, raw=295495649, rt=295498291
 10M nstm_get raw calls=2485423913, raw=2485399966, rt=2485423714
 10M nstm_get rt calls=239707258, raw=239705043, rt=239707424
+</pre>
+
+
+== Windows 10 v 20H2, 2.90 GHz Intel Core i7-3520M ==
+
+<pre>
+frequency=10000000, start_ticks=3674900702943
+t1==1600, t1_raw=1200, t1_rt=900
+Sleep(1)=8072500, raw=8072400, rt=8072600
+null=500, raw=400, rt=300
+10M nstm_get calls=777035200, raw=777035100, rt=777035200
+10M nstm_get raw calls=763979100, raw=763979300, rt=763979200
+10M nstm_get rt calls=786151200, raw=786151100, rt=786151200
+10M nstm_get best calls=771959900, raw=771960000, rt=771960000
 </pre>
