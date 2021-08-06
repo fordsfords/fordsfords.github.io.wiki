@@ -96,7 +96,8 @@ docker push/pull...         # docker hub repo stuff
 == C Stuff ==
 
 uint64_t
-* literal: UINT64_C(1000000000)
+* literal: uint64_t i = UINT64_C(1000000000)
+* sscanf(str, "%" SCNu64 ", &i);
 * printf("%"PRIu64"\n", i);
 
 == Python Stuff ==
