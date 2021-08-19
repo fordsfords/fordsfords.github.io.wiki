@@ -100,6 +100,14 @@ uint64_t
 * sscanf(str, "%" SCNu64 ", &i);
 * printf("%"PRIu64"\n", i);
 
+=== GDB ===
+
+<pre>
+gdb --args program -a -b -c
+run
+bt -- backtrace
+</pre>
+
 == Python Stuff ==
 
 === PDB ===
