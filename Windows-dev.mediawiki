@@ -55,7 +55,7 @@ DIR=`pwd`
 PROJ=`basename $DIR`
 VSPATH="/cygdrive/c/users/sford/Documents/Visual Studio 2013/Projects/$PROJ"
 SRCPATH="$VSPATH/$PROJ"
-EXEPATH="$VSPATH/Debug/nstm.exe"
+EXEPATH="$VSPATH/Debug/$PROJ.exe"
 
 if [ ! -d "$SRCPATH" ]; then echo "cpvs.sh: ERROR, SRCPATH not found: '$SRCPATH'"; exit 1; fi
 
