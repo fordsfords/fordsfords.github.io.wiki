@@ -110,15 +110,22 @@
 * Enter dancing dojo.
 * On right, talk to son.
 * Left, up, upper house, talk to ghost.
-* Warp to marathon. Second house. "Discipline"
+* Warp to marathon. Second house. Sister: "Discipline"
 * Right, up, secret beach, talk to crab, "secret opportunity", "family home"
 * Warp to mountain. Left, up, behind dojo, up, right behind falls, into cave.
-* up, left, up, "money".
+* up, left, up, sister: "money".
 * Warp to rugby. Up, right, to upper house, Talk to wanna-be baker.
 * Down, left, talk to 3 guys.
 * Up, give book to little guy.
 * Warp to skateboard, left, up, left, bakery. Talk to baker.
 * Down, right, to skate dojo, talk to fox upper left.
 * Up to train crossing, secret password.
+* Far right, up, secret passage to get further right, house, sister: "I heard...", "respect you"
 * Warp to artistic swimming. Far left house, sell house to crab.
-* Warp to ping-pong. 
+* Far left, island, talk to lower turtle.
+* Warp to mountain climbing, go down to trophy house. All but one should be there. Read the missing one. "What's this?"
+* Exit trophy house. Talk to little guys to right.
+* Warp to rugby. Right, up. Wake cat.
+* Warp to archery. Back dock, left house. Whirlpool.
+* Warp to mountain climbing, go down to trophy house. Talk to them.
+* Down all the way to exit.
