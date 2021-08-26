@@ -68,7 +68,9 @@
 * Secret beach.
 * Down, right, get stick.
 * Left to crab. Talk to him.
-* Back to main beach. Left to left-most house.
+* Back to main beach.
+* Right to fox. Give paddle.
+* Left to left-most house.
 * Warp to skateboard.
 * Right, up, noodle shop. Give shores to noodle glutton. Needs water.
 * Down, left, convenience store.
@@ -78,3 +80,45 @@
 * Warp to climbing.
 * Right and up to climbing dojo, second room.
 * Give book to scared owl, lower right.
+* Warp to ping-pong.
+* Play ping-pong.
+* Far right, first house, talk to fox. Needs fan.
+* Up and further right. Hidden frog, talk. Needs strange boy.
+* Left, up, behind dojo, strange boy needs ticket.
+* Warp to skate boarding.
+* Left, up, ticket counter. Talk to cashier.
+* Down, right, noodle shop. Talk to cashier.
+* Warp to ping-pong. Right, up, behind dojo.
+* Give ticket to strange boy.
+* Right, lower right, talk to fox. Needs lanterns lit.
+* To ping-pong table. Light lanterns. Talk to fox.
+* Up to ping-pong dojo. "Beautiful fan". Needs invisibility cloak.
+* Down, to left, behind house, sparkles.
+* Right, up, ping-pong dojo, fan.
+* Left, second house with ramp, needs super girl.
+* Right, to lower-right of climbing game, peach.
+* Up, peach.
+* Up, right, peach.
+* Right, down, house with 3 people. Talk.
+* Far left, climb mountain, to first landing, right, super girl.
+* Warp to artistic swimming, but first change game control: klj;.
+* Play artistic swimming. Back to game controls, "default"
+* Left, last house on left, moose needs buyer.
+* Up, upper house, ghost needs son.
+* Up, left, talk to turtle. Needs 3 sisters.
+* Down, right, between two stone lanterns a scroll.
+* Enter dancing dojo.
+* On right, talk to son.
+* Left, up, upper house, talk to ghost.
+* Warp to marathon. Second house. "Discipline"
+* Right, up, secret beach, talk to crab, "secret opportunity", "family home"
+* Warp to mountain. Left, up, behind dojo, up, right behind falls, into cave.
+* up, left, up, "money".
+* Warp to rugby. Up, right, to upper house, Talk to wanna-be baker.
+* Down, left, talk to 3 guys.
+* Up, give book to little guy.
+* Warp to skateboard, left, up, left, bakery. Talk to baker.
+* Down, right, to skate dojo, talk to fox upper left.
+* Up to train crossing, secret password.
+* Warp to artistic swimming. Far left house, sell house to crab.
+* Warp to ping-pong. 
