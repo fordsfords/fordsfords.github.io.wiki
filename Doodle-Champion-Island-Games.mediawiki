@@ -1,0 +1,80 @@
+* Do the ping-pong match at the very start.
+* Try to read the initial leaderboard.
+* Choose a team.
+* Warp to 
+* Play marathon. Use spacebar to be able to run through obstacles.
+* First house: sculptor: find 3 sticks (one is in the secret beach).
+* Stick to right of sculptor's house.
+* Stick at lower-right end of beach.
+* Jumpy kid.
+* Jumpy kid father. Kid runs away.
+* Jumpy kid at entrance to beach.
+* Jumpy kid behind big banyan tree.
+* Jumpy kid in tree, to right of path leading to beach.
+* Back to jumpy kid father.
+* Talk to fighting pair in big banyan tree. ***
+* Fox outside of big banyan tree wants missing paddle. ***
+* Crab in front of big banyan tree gives clue about fighting pair. Needs baked goods.
+* Warp to skateboarding.
+* Play skateboarding. Rack up points skidding on rails, with steering to stay on. Also get the teapot guy.
+* Left (book store), up (noodle shop), (house), (ticket booth), (secret skatepark), (construction barrier)
+* Go in house. Cat needs missing book.
+* Back to book store. Missing book upper-right. Return to cat.
+* To right to construction barrier. Talk to worker. Needs water.
+* Warp to mountain climbing.
+* Play climbing.
+* Right and up, to climbing dojo, second room. Talk to little owl at lower right. Scared.
+* Exit Dojo, right, snow blocking way to hot springs. Talk to rabbit. Needs fire arrow.
+* Warp to archery.
+* Left. First house. Needs lock (at rugby).
+* Fish needs arrow.
+* Back row (left to right): magic pool, arrow shop. Talk to arrow seller. Needs lava.
+* Enter dojo, go to top floor, get lucky arrow.
+* Talk to pig outside dojo. Needs 5 arrows.
+* First arrow: before dojo stairway.
+* Left to second arrow.
+* Up to back dock, far left for third arrow.
+* Down: Give lucky arrow back to fish.
+* Up to back dock, far right for forth arrow.
+* Down, right of archery game for fifth arrow.
+* Back to pig outside archery dojo.
+* Warp to rugby.
+* Play rugby. Use fire masks to scare away opponents, lightening to speed past them.
+* Down, far right. Talk to sleeping cat.
+* First house: lock smith. Get lock.
+* Up to next house: wanna-be baker.
+* Left, take lava. talk to little guy guarding extra game. "Who cares?" Needs book.
+* Warp to archery. First house boat. Give locks.
+* Up to back dock, far right, give lava to cat, gat fire arrow.
+* Warp to mountain climbing.
+* Right and up to snow-blockage.
+* Go into first pool. Get bottle of water.
+* Warp to skateboard.
+* Right, up, right to construction. Give water.
+* Enter bakery. Talk to cashier. "He's an Oni." Needs replacement baker.
+* Talk to rabbit. "Save it."
+* Down, right, into gym.
+* Talk to coach. Needs noodle glutton.
+* Down, right, up, into bookstore.
+* Talk to cashier for clue. Book at climbing dojo.
+* Up to noodle shop.
+* Talk to noodle glutton.
+* Needs shoes (at marathon beach).
+* Warp to marathon beach.
+* Get paddle on left.
+* Far right: get shoes.
+* Up, Enter big banyon tree.
+* Talk to fighting pair.
+* Secret beach.
+* Down, right, get stick.
+* Left to crab. Talk to him.
+* Back to main beach. Left to left-most house.
+* Warp to skateboard.
+* Right, up, noodle shop. Give shores to noodle glutton. Needs water.
+* Down, left, convenience store.
+* Talk to cashier. Get water.
+* Left, up to noodle shop. Give water to noodle glutton. "Give bandana".
+* Up and left to gym. Talk to coach.
+* Warp to climbing.
+* Right and up to climbing dojo, second room.
+* Give book to scared owl, lower right.
