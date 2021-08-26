@@ -1,19 +1,19 @@
 * Do the ping-pong match at the very start.
 * Try to read the initial leaderboard.
 * Choose a team.
-* Warp to 
+* Warp to marathon.
 * Play marathon. Use spacebar to be able to run through obstacles.
 * First house: sculptor: find 3 sticks (one is in the secret beach).
 * Stick to right of sculptor's house.
 * Stick at lower-right end of beach.
+* Up. Fox outside of big banyan tree wants missing paddle.
 * Jumpy kid.
 * Jumpy kid father. Kid runs away.
 * Jumpy kid at entrance to beach.
 * Jumpy kid behind big banyan tree.
 * Jumpy kid in tree, to right of path leading to beach.
 * Back to jumpy kid father.
-* Talk to fighting pair in big banyan tree. ***
-* Fox outside of big banyan tree wants missing paddle. ***
+* Talk to fighting pair in big banyan tree.
 * Crab in front of big banyan tree gives clue about fighting pair. Needs baked goods.
 * Warp to skateboarding.
 * Play skateboarding. Rack up points skidding on rails, with steering to stay on. Also get the teapot guy.
