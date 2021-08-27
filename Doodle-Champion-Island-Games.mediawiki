@@ -25,7 +25,8 @@ https://www.google.com/doodles/doodle-champion-island-games-begin
 * To right to construction barrier. Talk to worker. Needs water.
 * Warp to mountain climbing.
 * Play climbing.
-* Right, snow blocking way to hot springs. Talk to rabbit. Needs fire arrow.
+* Right and up, to climbing dojo, second room. Talk to little owl at lower right. Scared.
+* Exit Dojo, right, snow blocking way to hot springs. Talk to rabbit. Needs fire arrow.
 * Warp to archery.
 * Left. First house. Needs lock (at rugby).
 * Fish needs arrow.
