@@ -10,13 +10,14 @@
 * Jumpy kid.
 * Jumpy kid father. Kid runs away.
 * Jumpy kid at entrance to beach.
-* Jumpy kid behind big banyan tree.
-* Jumpy kid in tree, to right of path leading to beach.
-* Back to jumpy kid father.
+* Right, up, enter big banyan tree.
 * Talk to fighting pair in big banyan tree.
+* Jumpy kid behind big banyan tree.
 * Crab in front of big banyan tree gives clue about fighting pair. Needs baked goods.
+* Left, up, Jumpy kid in tree, to right of path leading to beach.
+* Back to jumpy kid father.
 * Warp to skateboarding.
-* Play skateboarding. Rack up points skidding on rails, with steering to stay on. Also get the teapot guy.
+* Play skateboarding. Rack up points skidding back and forth on electric wires. Also get the teapot guy.
 * Left (book store), up (noodle shop), (house), (ticket booth), (secret skatepark), (construction barrier)
 * Go in house. Cat needs missing book.
 * Back to book store. Missing book upper-right. Return to cat.
@@ -37,15 +38,16 @@
 * Down: Give lucky arrow back to fish.
 * Up to back dock, far right for forth arrow.
 * Down, right of archery game for fifth arrow.
-* Back to pig outside archery dojo.
+* Back to pig outside archery dojo. Give arrows.
 * Warp to rugby.
 * Play rugby. Use fire masks to scare away opponents, lightening to speed past them.
-* Down, far right. Talk to sleeping cat.
+* Down, right, down. Talk to 3 guys.
+* Right, up. Talk to sleeping cat, repeatedly.
 * First house: lock smith. Get lock.
 * Up to next house: wanna-be baker.
 * Left, take lava. talk to little guy guarding extra game. "Who cares?" Needs book.
 * Warp to archery. First house boat. Give locks.
-* Up to back dock, far right, give lava to cat, gat fire arrow.
+* Up to back dock, far right, give lava to cat, get fire arrow.
 * Warp to mountain climbing.
 * Right and up to snow-blockage.
 * Go into first pool. Get bottle of water.
@@ -82,9 +84,15 @@
 * Give book to scared owl, lower right.
 * Warp to ping-pong.
 * Play ping-pong.
-* Far right, first house, talk to fox. Needs fan.
+* Far right, in house, talk to fox. Needs fan.
 * Up and further right. Hidden frog, talk. Needs strange boy.
 * Left, up, behind dojo, strange boy needs ticket.
+* Left, second house with ramp, needs super girl.
+* Right, to lower-right of climbing game, peach.
+* Up, peach.
+* Up, right, peach.
+* Right, down, house with 3 people. Talk.
+* Far left, climb mountain, to first landing, right, super girl.
 * Warp to skate boarding.
 * Left, up, ticket counter. Talk to cashier.
 * Down, right, noodle shop. Talk to cashier.
@@ -95,12 +103,6 @@
 * Up to ping-pong dojo. "Beautiful fan". Needs invisibility cloak.
 * Down, to left, behind house, sparkles.
 * Right, up, ping-pong dojo, fan.
-* Left, second house with ramp, needs super girl.
-* Right, to lower-right of climbing game, peach.
-* Up, peach.
-* Up, right, peach.
-* Right, down, house with 3 people. Talk.
-* Far left, climb mountain, to first landing, right, super girl.
 * Warp to artistic swimming, but first change game control: klj;.
 * Play artistic swimming. Back to game controls, "default"
 * Left, last house on left, moose needs buyer.
@@ -115,7 +117,6 @@
 * Warp to mountain. Left, up, behind dojo, up, right behind falls, into cave.
 * up, left, up, sister: "money".
 * Warp to rugby. Up, right, to upper house, Talk to wanna-be baker.
-* Down, left, talk to 3 guys.
 * Up, give book to little guy.
 * Warp to skateboard, left, up, left, bakery. Talk to baker.
 * Down, right, to skate dojo, talk to fox upper left.
