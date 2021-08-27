@@ -25,7 +25,7 @@ https://www.google.com/doodles/doodle-champion-island-games-begin
 * To right to construction barrier. Talk to worker. Needs water.
 * Warp to mountain climbing.
 * Play climbing.
-* Right and up, to climbing dojo, second room. Talk to little owl at lower right. Scared.
+* Right and up, to climbing dojo, second room. Talk to little owl at lower right. Scared. ???????????????
 * Exit Dojo, right, snow blocking way to hot springs. Talk to rabbit. Needs fire arrow.
 * Warp to archery.
 * Left. First house. Needs lock (at rugby).
@@ -46,7 +46,7 @@ https://www.google.com/doodles/doodle-champion-island-games-begin
 * Right, up. Talk to sleeping cat, repeatedly.
 * First house: lock smith. Get lock.
 * Up to next house: wanna-be baker.
-* Left, take lava. talk to little guy guarding extra game. "Who cares?" Needs book.
+* Left, take lava. talk to little guy guarding extra game. "Who cares?" Needs book. ???????????????
 * Warp to archery. First house boat. Give locks.
 * Up to back dock, far right, give lava to cat, get fire arrow.
 * Warp to mountain climbing.
@@ -59,21 +59,21 @@ https://www.google.com/doodles/doodle-champion-island-games-begin
 * Down, right, into gym.
 * Talk to coach. Needs noodle glutton.
 * Down, right, up, into bookstore.
-* Talk to cashier for clue. Book at climbing dojo.
+* Talk to cashier for clue. Book at climbing dojo.   ????????????????
 * Up to noodle shop.
 * Talk to noodle glutton.
-* Needs shoes (at marathon beach).
+* Needs shoes.
 * Warp to marathon beach.
 * Get paddle on left.
 * Far right: get shoes.
 * Up, Enter big banyon tree.
 * Talk to fighting pair.
-* Secret beach.
+* Up to secret beach.
 * Down, right, get stick.
-* Left to crab. Talk to him.
+* Left to crab. Talk to him.          ???????????
 * Back to main beach.
 * Right to fox. Give paddle.
-* Left to left-most house.
+* Left to left-most house of sculptor. Give sticks. 
 * Warp to skateboard.
 * Right, up, noodle shop. Give shores to noodle glutton. Needs water.
 * Down, left, convenience store.
@@ -82,18 +82,18 @@ https://www.google.com/doodles/doodle-champion-island-games-begin
 * Up and left to gym. Talk to coach.
 * Warp to climbing.
 * Right and up to climbing dojo, second room.
-* Give book to scared owl, lower right.
-* Warp to ping-pong.
-* Play ping-pong.
-* Far right, in house, talk to fox. Needs fan.
-* Up and further right. Hidden frog, talk. Needs strange boy.
-* Left, up, behind dojo, strange boy needs ticket.
 * Left, second house with ramp, needs super girl.
 * Right, to lower-right of climbing game, peach.
 * Up, peach.
 * Up, right, peach.
 * Right, down, house with 3 people. Talk.
 * Far left, climb mountain, to first landing, right, super girl.
+* Give book to scared owl, lower right.   ???????????????
+* Warp to ping-pong.
+* Play ping-pong.
+* Far right, in house, talk to fox. Needs fan.
+* Up and further right. Hidden frog, talk. Needs strange boy.
+* Left, up, behind dojo, strange boy needs ticket.
 * Warp to skate boarding.
 * Left, up, ticket counter. Talk to cashier.
 * Down, right, noodle shop. Talk to cashier.
