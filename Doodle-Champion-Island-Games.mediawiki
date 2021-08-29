@@ -182,6 +182,12 @@ DEPENDENCIES: none
 Table tennis: Far east, house, talk to fox (needs fan). Far north, enter dojo, second room, behind guy, fan, "Beautiful fan" (needs cloak). Exit dojo, south, west, behind house, talk to sparkle. East, far north, enter dojo, second room behind guy, fan.
 
 
+=== Super Mountain Rescue ===
+
+DEPENDENCIES: None.
+
+Far wast, north, enter house with ramp, talk to people. Far west, north, climb to first landing, east under falls, talk to rabbit.
+
 === Hot Spring Savior ===
 
 DEPENDENCIES: None.
