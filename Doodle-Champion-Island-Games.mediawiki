@@ -136,18 +136,55 @@ https://www.google.com/doodles/doodle-champion-island-games-august-26
 
 === Paddle Fetcher ===
 
-DEPENDENCIES:
+DEPENDENCIES: none
 
-Marathon: far east beach, talk to fox (wants paddle). Go to far west beach, take paddle. Go to far east beach, talk to fox (give paddle).
+Marathon: Far east beach, talk to fox (needs paddle). Far west beach, take paddle. Far east beach, talk to fox (give paddle).
+
+
+=== Peach Hunter ===
+
+DEPENDENCIES: none
+
+Rugby: east, south, talk to 3 guys (needs Momotaro).
+Climbing: take peach. North, east, take peach. East, south, take peach. South, in front of house talk to first guy.
+
+
+=== Little Motivator ===
+
+DEPENDENCIES: none
+
+Rugby: East, far north, west, talk to little guy (needs confidence) "Who cares?".
+Skateboarding: West, book store. Talk to clerk.
+Climbing: East, north, climbing dojo. Second room. Talk to lower-right owl.
+Rugby: East, far north, west, talk to little guy.
+
 
 === Hot Spring Savior ===
 
 DEPENDENCIES:
 
+
 === Construction Employee of the Year ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
 
+
+=== Bakery Real Estate Agent ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Rugby: Far east, north to second house, talk to Oni (wants to bake).
+Skateboard: East, north, east, bakery. Talk to cashier (wants baker).
+Rugby: Far east, north to second house, talk to Oni (becomes baker).
+
+
 === Race Tie Breaker ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+
+=== Artist's Apprentice ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
+
+Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take stick. North banyan tree, secret beach, far south, take stick. North banyan tree, south beach, east first house, talk to sculptor.
