@@ -141,6 +141,13 @@ DEPENDENCIES: none
 Marathon: Far east beach, talk to fox (needs paddle). Far west beach, take paddle. Far east beach, talk to fox (give paddle).
 
 
+=== Marathon Babysitter ===
+
+DEPENDENCIES: none
+
+Marathon: East, north, talk to father next to jumpy kid (need kid). East, north, at beach entrance, talk to kid. South, west, north, behind banyon tree, talk to kid. South, west, north east, talk to kid in tree. West, south, east, talk to father next to jumpy kid.
+
+
 === Peach Hunter ===
 
 DEPENDENCIES: none
@@ -234,6 +241,20 @@ Scateboarding: North, east along hidden sidewalk, north, enter house, talk to tu
 Artistic Swimming: Far west, north, more west, talk to bottom turtle.
 
 
+=== Secret Skatepark Membership ===
+
+DEPENDENCIES: none.
+
+Skateboarding: West, north, west, talk to crossing guard. East, far south, west, enter dojo, second room, talk to fox at upper right. Exit dojo, south, east, north, west, talk to crossing guard.
+
+
+=== Book Enthusiast ===
+
+DEPENDENCIES: none.
+
+Skateboarding: West, north, enter house, talk to cat. Exit house, south, east, enter bookstore, take green book on right. Exit bookstore, west, north, enter house, talk to cat.
+
+
 === Construction Employee of the Year ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
@@ -247,12 +268,6 @@ Skateboarding: Far west, north, enter gym, talk to coach (needs Daichi). South, 
 Marathon: Far east, far south, take shoes.
 Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, south, east, enter store, talk to clerk. South, west, north, enter noodle shop, talk to cat on left.
 
-
-=== Secret Skatepark Membership ===
-
-DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
-
-Skateboarding: West, north, west, talk to crossing guard. East, far south, west, enter dojo, second room, talk to fox at upper right. Exit dojo, south, east, north, west, talk to crossing guard.
 
 
 === Bakery Real Estate Agent ===
