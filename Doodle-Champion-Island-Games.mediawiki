@@ -192,12 +192,14 @@ DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
 Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take stick. North banyan tree, secret beach, far south, take stick. North banyan tree, south beach, east first house, talk to sculptor.
 
 
-=== Momo
+=== Trophy Master Locator ===
 
 DEPENDENCIES: all of the above
 
 Trophy house: read missing trophy ("what's this?"). Exit trophy house. Talk to two guys on right.
 Rugby: Far east, north, talk to sleepy cat again.
 Archery: Far west, far north, east, enter first house, enter whirlpool, talk to Momo.
+
+=== Play all games ===
 
 When playing artistic swimming, best to set controls to: K L J ; (set them back when done).
