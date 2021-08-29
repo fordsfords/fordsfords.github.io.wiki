@@ -133,3 +133,21 @@ https://www.google.com/doodles/doodle-champion-island-games-august-26
 * Warp to archery. Back dock, left house. Whirlpool.
 * Warp to mountain climbing, go down to trophy house. Talk to them.
 * Down all the way to exit.
+
+=== Paddle Fetcher ===
+
+DEPENDENCIES:
+
+Marathon: far east beach, talk to fox (wants paddle). Go to far west beach, take paddle. Go to far east beach, talk to fox (give paddle).
+
+=== Hot Spring Savior ===
+
+DEPENDENCIES:
+
+=== Construction Employee of the Year ===
+
+DEPENDENCIES: [[#Hot Spring Savior]]
+
+=== Race Tie Breaker ===
+
+DEPENDENCIES: [[#construction employee of the year]]
