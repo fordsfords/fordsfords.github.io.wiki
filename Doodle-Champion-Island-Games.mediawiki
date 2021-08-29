@@ -146,8 +146,8 @@ DEPENDENCIES:
 
 === Construction Employee of the Year ===
 
-DEPENDENCIES: [#hot-spring-savior]
+DEPENDENCIES: [[#Hot_Spring_Savior]]
 
 === Race Tie Breaker ===
 
-DEPENDENCIES: [#construction-employee-of-the-year]
+DEPENDENCIES: [[#Construction_Employee_of_the_Year]]
