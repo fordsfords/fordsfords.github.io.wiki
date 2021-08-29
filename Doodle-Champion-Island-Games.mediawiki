@@ -239,6 +239,22 @@ Artistic Swimming: Far west, north, more west, talk to bottom turtle.
 DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
 
 
+=== Gym Motivator ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Skateboarding: Far west, north, enter gym, talk to coach (needs Daichi). South, east, north, enter noodle shop, talk to cat on left.
+Marathon: Far east, far south, take shoes.
+Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, south, east, enter store, talk to clerk. South, west, north, enter noodle shop, talk to cat on left.
+
+
+=== Secret Skatepark Membership ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Skateboarding: West, north, west, talk to crossing guard. East, far south, west, enter dojo, second room, talk to fox at upper right. Exit dojo, south, east, north, west, talk to crossing guard.
+
+
 === Bakery Real Estate Agent ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
