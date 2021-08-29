@@ -155,7 +155,7 @@ DEPENDENCIES: none
 
 Rugby: East, far north, west, talk to little guy (needs confidence) "Who cares?".
 Skateboarding: West, book store. Talk to clerk.
-Climbing: East, north, climbing dojo. Second room. Talk to lower-right owl.
+Climbing: East, north, dojo. Second room. Talk to lower-right owl.
 Rugby: East, far north, west, talk to little guy.
 
 
@@ -186,11 +186,52 @@ Table tennis: Far east, house, talk to fox (needs fan). Far north, enter dojo, s
 
 DEPENDENCIES: None.
 
-Far wast, north, enter house with ramp, talk to people. Far west, north, climb to first landing, east under falls, talk to rabbit.
+Climbing: Far wast, north, enter house with ramp, talk to people. Far west, north, climb to first landing, east under falls, talk to rabbit.
 
 === Hot Spring Savior ===
 
 DEPENDENCIES: None.
+
+
+=== Royal Arrow Collector Intern ===
+
+DEPENDENCIES: None.
+
+Archery: West, talk to pig in front of dojo (needs arrows). To east, get arrow. Little bit west and north, get arrow. Far north and west, get arrow. Far east (still far north), get arrow. South, far east, north, get arrow. West to dojo, talk to pig.
+
+
+=== Lucky Arrow Retriever ===
+
+DEPENDENCIES: None.
+
+Archery: Far west, north, west, talk to fish (needs lucky arrow). South, east, enter dojo, second room, third room, west, take arrow. Exit dojo, far west, north, west, talk to fish.
+
+
+=== Hermit Enabler ===
+
+DEPENDENCIES: None.
+
+Archery: West to first house, talk to porcupine.
+Rugby: Far west to first house, talk to oni.
+Archery: West to first house, talk to porcupine.
+
+
+=== Ghostly Delivery ===
+
+DEPENDENCIES: None.
+
+Artistic Swimming: West, North, second house, talk to ghost. South, east, scroll next to pond. North into castle. Talk to son to right of throne. West, North, second house, talk to ghost.
+
+
+=== Sister Reunion Organizer ===
+
+DEPENDENCIES: None.
+
+Artistic Swimming: Far west, north, more west, talk to turtle.
+Marathon beach: East, second house, talk to turtle ("Discipline").
+Climbing: Far west, north, climb, first landing, second landing, east under falls, enter cave, east, north to exit cave, west, climb, talk to turtle ("money").
+Scateboarding: North, east along hidden sidewalk, north, enter house, talk to turtle ("I heard", "respect").
+Artistic Swimming: Far west, north, more west, talk to bottom turtle.
 
 
 === Construction Employee of the Year ===
@@ -210,6 +251,15 @@ Rugby: Far east, north to second house, talk to Oni (becomes baker).
 === Race Tie Breaker ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+
+=== Crabby Realtor ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
+
+Artistic Swimming: West, north, first house, talk to moose.
+Marathon: East, north to banyan tree, north to secret beach, south, west, talk to crab ("secret opportunity", "family home").
+Artistic Swimming: West, north, first house, talk to moose.
 
 
 === Artist's Apprentice ===
