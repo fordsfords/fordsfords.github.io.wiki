@@ -156,6 +156,14 @@ Rugby: east, south, talk to 3 guys (needs Momotaro).
 Climbing: take peach. North, east, take peach. East, south, take peach. South, in front of house talk to first guy.
 
 
+=== Cat Nap Enabler ===
+
+DEPENDENCIES: none
+
+Rugby: east, north, talk to sleeping cat. Repeatedly.
+
+
+
 === Little Motivator ===
 
 DEPENDENCIES: none
@@ -298,3 +306,12 @@ Artistic Swimming: West, north, first house, talk to moose.
 DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
 
 Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take stick. North banyan tree, secret beach, far south, take stick. North banyan tree, south beach, east first house, talk to sculptor.
+
+
+=== Momo
+
+DEPENDENCIES: all of the above
+
+Trophy house: read missing trophy ("what's this?"). Exit trophy house. Talk to two guys on right.
+Rugby: Far east, north, talk to sleepy cat again.
+Archery: Far west, far north, east, enter first house, enter whirlpool, talk to Momo.
