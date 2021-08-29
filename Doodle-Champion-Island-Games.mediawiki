@@ -288,7 +288,6 @@ Marathon: Far east, far south, take shoes.
 Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, south, east, enter store, talk to clerk. South, west, north, enter noodle shop, talk to cat on left.
 
 
-
 === Bakery Real Estate Agent ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
@@ -301,6 +300,10 @@ Rugby: Far east, north to second house, talk to Oni (becomes baker).
 === Race Tie Breaker ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Marathon: Far east, north, enter banyan tree, talk to fighting pair. Exit banyan tree, south, talk to crab (need baked goods).
+Skateboard: East, north, far east, enter bakery, talk to rabbit ("save it").
+Marathon: Far east, north, enter banyan tree, talk to fighting pair.
 
 
 === Crabby Realtor ===
