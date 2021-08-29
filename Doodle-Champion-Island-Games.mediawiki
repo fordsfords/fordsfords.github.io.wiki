@@ -207,6 +207,13 @@ Climbing: Far wast, north, enter house with ramp, talk to people. Far west, nort
 
 DEPENDENCIES: None.
 
+Climbing: North, east, north, talk to rabbit (needs fire arrow).
+Archery: West, north, enter arrow shop, talk to cat.
+Rugby: South, east, north, take lava bottle.
+Archery: West, north, enter arrow shop, talk to cat.
+Climbing: North, east, north, talk to rabbit.
+
+
 
 === Royal Arrow Collector Intern ===
 
@@ -266,6 +273,10 @@ Skateboarding: West, north, enter house, talk to cat. Exit house, south, east, e
 === Construction Employee of the Year ===
 
 DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
+
+Skateboarding: West, north, west, talk to construction worker (needs water).
+Climbing: West, north, west, north, into hot springs, take bottle.
+Skateboarding: West, north, west, talk to construction worker (needs water).
 
 
 === Gym Motivator ===
