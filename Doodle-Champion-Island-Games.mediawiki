@@ -146,8 +146,8 @@ DEPENDENCIES:
 
 === Construction Employee of the Year ===
 
-DEPENDENCIES: [[#Hot_Spring_Savior]]
+DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
 
 === Race Tie Breaker ===
 
-DEPENDENCIES: [[#Construction_Employee_of_the_Year]]
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
