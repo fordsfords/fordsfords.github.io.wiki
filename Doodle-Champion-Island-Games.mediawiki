@@ -159,9 +159,32 @@ Climbing: East, north, climbing dojo. Second room. Talk to lower-right owl.
 Rugby: East, far north, west, talk to little guy.
 
 
+=== Lighter of Lanterns ===
+
+DEPENDENCIES: none
+
+Table tennis: Far east, far south, talk to fox. North, light four lanterns. Talk to fox.
+
+
+=== Rain Stopper ===
+
+DEPENDENCIES: none
+
+Table tennis: Far east, north, east, talk to frog (needs strange boy). West, far north, go in back of table tennis dojo, talk to strange boy.
+Skateboarding: West, north, west, enter ticket office. Talk to clerk. South, east, talk to octopus.
+Table tennis: East, far north, behind dojo, talk to strange boy.
+
+
+=== Wind Stopper ===
+
+DEPENDENCIES: none
+
+Table tennis: Far east, house, talk to fox (needs fan). Far north, enter dojo, second room, behind guy, fan, "Beautiful fan" (needs cloak). Exit dojo, south, west, behind house, talk to sparkle. East, far north, enter dojo, second room behind guy, fan.
+
+
 === Hot Spring Savior ===
 
-DEPENDENCIES:
+DEPENDENCIES: None.
 
 
 === Construction Employee of the Year ===
