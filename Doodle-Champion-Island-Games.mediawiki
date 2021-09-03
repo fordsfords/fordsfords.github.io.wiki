@@ -22,6 +22,7 @@ Marathon: East, north, talk to father next to jumpy kid (need kid). East, north,
 DEPENDENCIES: none
 
 Rugby: east, south, talk to 3 guys (needs Momotaro).
+
 Climbing: take peach. North, east, take peach. East, south, take peach. South, in front of house talk to first guy.
 
 
@@ -38,8 +39,11 @@ Rugby: east, north, talk to sleeping cat. Repeatedly.
 DEPENDENCIES: none
 
 Rugby: East, far north, west, talk to little guy (needs confidence) "Who cares?".
+
 Skateboarding: West, book store. Talk to clerk.
+
 Climbing: East, north, dojo. Second room. Talk to lower-right owl.
+
 Rugby: East, far north, west, talk to little guy.
 
 
@@ -55,7 +59,9 @@ Table tennis: Far east, far south, talk to fox. North, light four lanterns. Talk
 DEPENDENCIES: none
 
 Table tennis: Far east, north, east, talk to frog (needs strange boy). West, far north, go in back of table tennis dojo, talk to strange boy.
+
 Skateboarding: West, north, west, enter ticket office. Talk to clerk. South, east, talk to octopus.
+
 Table tennis: East, far north, behind dojo, talk to strange boy.
 
 
@@ -78,9 +84,13 @@ Climbing: Far wast, north, enter house with ramp, talk to people. Far west, nort
 DEPENDENCIES: None.
 
 Climbing: North, east, north, talk to rabbit (needs fire arrow).
+
 Archery: West, north, enter arrow shop, talk to cat.
+
 Rugby: South, east, north, take lava bottle.
+
 Archery: West, north, enter arrow shop, talk to cat.
+
 Climbing: North, east, north, talk to rabbit.
 
 
@@ -104,7 +114,9 @@ Archery: Far west, north, west, talk to fish (needs lucky arrow). South, east, e
 DEPENDENCIES: None.
 
 Archery: West to first house, talk to porcupine.
+
 Rugby: Far west to first house, talk to oni.
+
 Archery: West to first house, talk to porcupine.
 
 
@@ -120,9 +132,13 @@ Artistic Swimming: West, North, second house, talk to ghost. South, east, scroll
 DEPENDENCIES: None.
 
 Artistic Swimming: Far west, north, more west, talk to turtle.
+
 Marathon beach: East, second house, talk to turtle ("Discipline").
+
 Climbing: Far west, north, climb, first landing, second landing, east under falls, enter cave, east, north to exit cave, west, climb, talk to turtle ("money").
+
 Scateboarding: North, east along hidden sidewalk, north, enter house, talk to turtle ("I heard", "respect").
+
 Artistic Swimming: Far west, north, more west, talk to bottom turtle.
 
 
@@ -145,7 +161,9 @@ Skateboarding: West, north, enter house, talk to cat. Exit house, south, east, e
 DEPENDENCIES: [[Doodle Champion Island Games#Hot Spring Savior]]
 
 Skateboarding: West, north, west, talk to construction worker (needs water).
+
 Climbing: West, north, west, north, into hot springs, take bottle.
+
 Skateboarding: West, north, west, talk to construction worker (needs water).
 
 
@@ -154,7 +172,9 @@ Skateboarding: West, north, west, talk to construction worker (needs water).
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
 
 Skateboarding: Far west, north, enter gym, talk to coach (needs Daichi). South, east, north, enter noodle shop, talk to cat on left.
+
 Marathon: Far east, far south, take shoes.
+
 Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, south, east, enter store, talk to clerk. South, west, north, enter noodle shop, talk to cat on left.
 
 
@@ -163,7 +183,9 @@ Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, s
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
 
 Rugby: Far east, north to second house, talk to Oni (wants to bake).
+
 Skateboard: East, north, east, bakery. Talk to cashier (wants baker).
+
 Rugby: Far east, north to second house, talk to Oni (becomes baker).
 
 
@@ -172,7 +194,9 @@ Rugby: Far east, north to second house, talk to Oni (becomes baker).
 DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
 
 Marathon: Far east, north, enter banyan tree, talk to fighting pair. Exit banyan tree, south, talk to crab (need baked goods).
+
 Skateboard: East, north, far east, enter bakery, talk to rabbit ("save it").
+
 Marathon: Far east, north, enter banyan tree, talk to fighting pair.
 
 
@@ -181,7 +205,9 @@ Marathon: Far east, north, enter banyan tree, talk to fighting pair.
 DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
 
 Artistic Swimming: West, north, first house, talk to moose.
+
 Marathon: East, north to banyan tree, north to secret beach, south, west, talk to crab ("secret opportunity", "family home").
+
 Artistic Swimming: West, north, first house, talk to moose.
 
 
@@ -197,7 +223,9 @@ Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take 
 DEPENDENCIES: all of the above
 
 Trophy house: read missing trophy ("what's this?"). Exit trophy house. Talk to two guys on right.
+
 Rugby: Far east, north, talk to sleepy cat again.
+
 Archery: Far west, far north, east, enter first house, enter whirlpool, talk to Momo.
 
 === Play all games ===
