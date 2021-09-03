@@ -17,6 +17,24 @@ DEPENDENCIES: none
 Marathon: East, north, talk to father next to jumpy kid (need kid). East, north, at beach entrance, talk to kid. South, west, north, behind banyon tree, talk to kid. South, west, north east, talk to kid in tree. West, south, east, talk to father next to jumpy kid.
 
 
+=== Race Tie Breaker ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Marathon: Far east, north, enter banyan tree, talk to fighting pair. Exit banyan tree, south, talk to crab (need baked goods).
+
+Skateboard: East, north, far east, enter bakery, talk to rabbit ("save it").
+
+Marathon: Far east, north, enter banyan tree, talk to fighting pair.
+
+
+=== Artist's Apprentice ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
+
+Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take stick. North banyan tree, secret beach, far south, take stick. North banyan tree, south beach, east first house, talk to sculptor.
+
+
 === Peach Hunter ===
 
 DEPENDENCIES: none
@@ -33,7 +51,6 @@ DEPENDENCIES: none
 Rugby: east, north, talk to sleeping cat. Repeatedly.
 
 
-
 === Little Motivator ===
 
 DEPENDENCIES: none
@@ -45,6 +62,17 @@ Skateboarding: West, book store. Talk to clerk.
 Climbing: East, north, dojo. Second room. Talk to lower-right owl.
 
 Rugby: East, far north, west, talk to little guy.
+
+
+=== Bakery Real Estate Agent ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
+
+Rugby: Far east, north to second house, talk to Oni (wants to bake).
+
+Skateboard: East, north, east, bakery. Talk to cashier (wants baker).
+
+Rugby: Far east, north to second house, talk to Oni (becomes baker).
 
 
 === Lighter of Lanterns ===
@@ -142,6 +170,17 @@ Scateboarding: North, east along hidden sidewalk, north, enter house, talk to tu
 Artistic Swimming: Far west, north, more west, talk to bottom turtle.
 
 
+=== Crabby Realtor ===
+
+DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
+
+Artistic Swimming: West, north, first house, talk to moose.
+
+Marathon: East, north to banyan tree, north to secret beach, south, west, talk to crab ("secret opportunity", "family home").
+
+Artistic Swimming: West, north, first house, talk to moose.
+
+
 === Secret Skatepark Membership ===
 
 DEPENDENCIES: none.
@@ -176,46 +215,6 @@ Skateboarding: Far west, north, enter gym, talk to coach (needs Daichi). South, 
 Marathon: Far east, far south, take shoes.
 
 Skateboarding: West, north, enter noodle shop, talk to cat on left. Exit shop, south, east, enter store, talk to clerk. South, west, north, enter noodle shop, talk to cat on left.
-
-
-=== Bakery Real Estate Agent ===
-
-DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
-
-Rugby: Far east, north to second house, talk to Oni (wants to bake).
-
-Skateboard: East, north, east, bakery. Talk to cashier (wants baker).
-
-Rugby: Far east, north to second house, talk to Oni (becomes baker).
-
-
-=== Race Tie Breaker ===
-
-DEPENDENCIES: [[Doodle Champion Island Games#Construction Employee of the Year]]
-
-Marathon: Far east, north, enter banyan tree, talk to fighting pair. Exit banyan tree, south, talk to crab (need baked goods).
-
-Skateboard: East, north, far east, enter bakery, talk to rabbit ("save it").
-
-Marathon: Far east, north, enter banyan tree, talk to fighting pair.
-
-
-=== Crabby Realtor ===
-
-DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
-
-Artistic Swimming: West, north, first house, talk to moose.
-
-Marathon: East, north to banyan tree, north to secret beach, south, west, talk to crab ("secret opportunity", "family home").
-
-Artistic Swimming: West, north, first house, talk to moose.
-
-
-=== Artist's Apprentice ===
-
-DEPENDENCIES: [[Doodle Champion Island Games#Race Tie Breaker]]
-
-Marathon: First house, talk to sculptor. Exit house, take stick. Far east, take stick. North banyan tree, secret beach, far south, take stick. North banyan tree, south beach, east first house, talk to sculptor.
 
 
 === Trophy Master Locator ===
