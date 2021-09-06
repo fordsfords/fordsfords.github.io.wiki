@@ -243,3 +243,28 @@ Archery: Far west, far north, east, enter first house, enter whirlpool, talk to 
 === Play all games ===
 
 When playing artistic swimming, best to set controls to: K L J ; (set them back when done).
+
+== Efficient Run ==
+
+* Skateboard: Talk to house cat, talk to crossing guard, talk to construction worker
+* Climbing: Talk to hot spring rabbit
+* Archery: Talk to pig, get arrow, talk to hermit, talk to fish, get arrow, talk to arrow seller, get arrow.
+* Rugby: Talk to threesome, talk to cat repeatedly, talk to locksmith, talk to dreamer oni, take lava, talk to little guy.
+* Archery: get arrow on right, get arrow on roof, talk to pig, talk to hermit, talk to fish, talk to arrow seller.
+* Climbing; take peach, take peach, talk to hot spring rabbit, take water, take peach, talk to threesome.
+* Skateboard: talk to book shop owner, take book, talk to fox in dojo, talk to construction worker, talk to gym coach, talk to baker, talk to crossing guard, talk to house cat, talk to glutton.
+* Marathon: talk to sculptor, get stick, talk to father, talk to fox, get stick and shoes, talk to fighting pair, talk to crab.
+* Skateboard: talk to glutton, talk to baker helper, talk to shop keeper, talk to glutton.
+* Marathon: get paddle, talk to jumpy kid, talk to sculptor, talk to fox, talk to fighting pair, talk to crab, get stick, talk to jumpy kid.
+* Swimming: talk to real estate moose, talk to ghost, talk to turtle.
+* Marathon: talk to jumpy kid, talk to sculptor, talk to turtle, talk to father, talk to crab.
+* Climbing: talk to owl, talk to party, talk to super mountain girl, talk to turtle.
+* Rugby: talk to little guy, talk to oni baker.
+* Skateboarding: talk to turtle.
+* Swimming: take scroll, talk to son, talk to real estate moose, talk to ghost, talk to turtle.
+* Table tennis: talk to fox, talk to fox in house, talk to frog, light lanterns, talk to fox, talk to fan, talk to strange boy, talk to sparkle.
+* Skateboarding: talk to train ticket, talk to noodle vendor.
+* Table tennis: talk to fan, talk to strange boy.
+* Trophy room: read trophy, talk to two guys outside trophy room.
+* Rugby: talk to cat.
+* Archery: talk to momo.
