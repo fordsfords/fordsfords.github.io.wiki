@@ -263,7 +263,7 @@ When playing artistic swimming, best to set controls to: K L J ; (set them back 
 * Skateboarding: Talk to turtle.
 * Swimming: Take scroll, talk to son, talk to real estate moose, talk to ghost, talk to turtle.
 * Table tennis: Play game, talk to fox, talk to fox in house, talk to frog, light lanterns, talk to fox, talk to fan, talk to strange boy, talk to sparkle.
-* Skateboarding: Talk to glutton, talk to shop keeper, talk to glutton, talk to train ticket, talk to noodle vendor.
+* Skateboarding: Talk to glutton, talk to shop keeper, talk to train ticket, talk to glutton, talk to noodle vendor.
 * Table tennis: Talk to fan, talk to strange boy.
 * Trophy room: Read trophy, talk to two guys outside trophy room.
 * Rugby: Talk to cat.
