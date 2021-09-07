@@ -1,0 +1,5 @@
+My work rolled out a new version of Outlook for Mac that I hate.
+
+# I can't paste without formatting. Oh sure, there's an "edit"->"Paste and match style", which goes part-way there (gets rid of font size and style and some other things), but if the text if bold, it retains the bold. If the text is a link, it retains the link. The old Outlook had "keep text only", which is almost always what I want.
+
+# If an email embeds remote images, you can't turn off downloading and rendering those images. This is a privacy issue.
