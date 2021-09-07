@@ -255,7 +255,7 @@ When playing artistic swimming, best to set controls to: K L J ; (set them back 
 * Skateboard: talk to bookshop owner, take book, talk to fox in dojo, talk to construction worker, talk to gym coach, talk to baker, talk to crossing guard, talk to house cat, talk to glutton.
 * Marathon: Play game, talk to sculptor, get stick, talk to father, talk to fox, get stick and shoes, talk to fighting pair, talk to crab.
 * Skateboard: Talk to baker helper.
-* Marathon: Get paddle, talk to jumpy kid, talk to sculptor, talk to fox, talk to fighting pair, talk to crab, get stick, talk to jumpy kid.
+* Marathon: Get paddle, talk to jumpy kid, talk to fox, talk to fighting pair, talk to crab, get stick, talk to jumpy kid.
 * Swimming: Play game, talk to real estate moose, talk to ghost, talk to turtle.
 * Marathon: Talk to jumpy kid, talk to sculptor, talk to turtle, talk to father, talk to crab.
 * Climbing: Talk to owl, talk to party, talk to super mountain girl, talk to turtle.
