@@ -261,7 +261,7 @@ When playing artistic swimming, best to set controls to: K L J ; (set them back 
 * Climbing: Talk owl, talk party, talk super mountain girl, talk turtle.
 * Rugby: Talk little guy, talk oni baker.
 * Skateboarding: Talk turtle.
-* Swimming: Take scroll, talk son, talk real estate moose, talk ghost, talk turtle.
+* Swimming: Take scroll, talk son, go through back door, talk real estate moose, talk ghost, talk turtle.
 * Table tennis: Play game, talk fox, talk fox in house, talk frog, light lanterns, talk fox, talk strange boy, talk fan.
 * Skateboarding: Talk shop keeper, talk train ticket, talk glutton, talk noodle vendor.
 * Table tennis: Talk sparkle, talk strange boy, talk tofan.
