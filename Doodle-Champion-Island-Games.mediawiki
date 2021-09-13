@@ -246,25 +246,25 @@ When playing artistic swimming, best to set controls to: K L J ; (set them back 
 
 == Efficient Run ==
 
-* Skateboard: Play game, talk to house cat, talk to crossing guard, talk to construction worker
-* Climbing: Play game, talk to hot spring rabbit
-* Archery: Talk to pig, get arrow, get arrow, talk to hermit, talk to fish, get arrow, get arrow, talk to arrow seller.
-* Rugby: Play game, talk to threesome, talk to cat repeatedly, talk to locksmith, talk to oni baker, take lava, talk to little guy.
-* Archery: get arrow on right, get arrow on roof, talk to pig, talk to hermit, talk to fish, talk to arrow seller.
-* Climbing: take peach, take peach, talk to hot spring rabbit, take water, take peach, talk to threesome.
-* Skateboard: talk to bookshop owner, take book, talk to fox in dojo, talk to construction worker, talk to gym coach, talk to crossing guard, talk to house cat, talk to glutton.
-* Marathon: Play game, talk to sculptor, get stick, talk to father, talk to fighting pair, talk to crab, talk to fox, get stick, get shoes.
-* Skateboard: Talk to gutton, talk to baker, talk to baker helper.
-* Marathon: Get paddle, talk to jumpy kid, talk to fox, talk to jumpy kid, talk to fighting pair, get hidden stick.
-* Swimming: Play game, talk to real estate moose, talk to ghost, talk to turtle.
-* Marathon: Talk to jumpy kid, talk to sculptor, talk to turtle, talk to father, talk to rude crab.
-* Climbing: Talk to owl, talk to party, talk to super mountain girl, talk to turtle.
-* Rugby: Talk to little guy, talk to oni baker.
-* Skateboarding: Talk to turtle.
-* Swimming: Take scroll, talk to son, talk to real estate moose, talk to ghost, talk to turtle.
-* Table tennis: Play game, talk to fox, talk to fox in house, talk to frog, light lanterns, talk to fox, talk to strange boy, talk to fan.
-* Skateboarding: Talk to shop keeper, talk to train ticket, talk to glutton, talk to noodle vendor.
-* Table tennis: Talk to sparkle, talk to strange boy, talk to fan.
-* Trophy room: Read trophy, talk to two guys outside trophy room.
-* Rugby: Talk to cat.
-* Archery: Play game, talk to momo.
+* Skateboard: Play game, talk house cat, talk crossing guard, talk construction worker
+* Climbing: Play game, talk hot spring rabbit
+* Archery: Talk pig, get arrow, get arrow, talk hermit, talk fish, get arrow, get arrow, talk arrow seller.
+* Rugby: Play game, talk threesome, talk cat repeatedly, talk locksmith, talk oni baker, take lava, talk little guy.
+* Archery: get arrow on right, get arrow on roof, talk pig, talk hermit, talk fish, talk arrow seller.
+* Climbing: take peach, take peach, talk hot spring rabbit, take water, take peach, talk threesome.
+* Skateboard: talk bookshop owner, take book, talk fox in dojo, talk construction worker, talk gym coach, talk crossing guard, talk house cat, talk glutton.
+* Marathon: Play game, talk sculptor, get stick, talk father, talk fighting pair, talk crab, talk fox, get stick, get shoes.
+* Skateboard: Talk gutton, talk baker, talk baker helper.
+* Marathon: Get paddle, talk jumpy kid, talk fox, talk jumpy kid, talk fighting pair, get hidden stick.
+* Swimming: Play game, talk real estate moose, talk ghost, talk turtle.
+* Marathon: Talk jumpy kid, talk sculptor, talk turtle, talk father, talk rude crab.
+* Climbing: Talk owl, talk party, talk super mountain girl, talk turtle.
+* Rugby: Talk little guy, talk oni baker.
+* Skateboarding: Talk turtle.
+* Swimming: Take scroll, talk son, talk real estate moose, talk ghost, talk turtle.
+* Table tennis: Play game, talk fox, talk fox in house, talk frog, light lanterns, talk fox, talk strange boy, talk fan.
+* Skateboarding: Talk shop keeper, talk train ticket, talk glutton, talk noodle vendor.
+* Table tennis: Talk sparkle, talk strange boy, talk tofan.
+* Trophy room: Read trophy, talk two guys outside trophy room.
+* Rugby: Talk cat.
+* Archery: Play game, talk momo.
