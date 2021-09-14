@@ -8,7 +8,7 @@ __TOC__
 * Red: Rugby, far lower-right.
 * Green: Swimming, upper-center.
 * Blue: Skateboarding, far left, down from center.
-* 
+* Yellow: Table tennis, far right, above frog.
 
 == Marathon ==
 
