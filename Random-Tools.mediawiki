@@ -1,0 +1,1 @@
+* miro.com - collaboration whiteboard tool. I played just a bit with flow chart (non-collaboratively) and I like the drawing UI. Lowest cost paid version is a bit expensive ($8 per month per team member), but I like that they offer (undisclosed) discounts for non-profits.
