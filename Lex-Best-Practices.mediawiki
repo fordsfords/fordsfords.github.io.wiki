@@ -42,9 +42,9 @@ That third rule matches anything not matched above. With the input "ifIwereKing"
 
 So, what about the input string "if "? Once again, both the first and the third rules match the "if". But they both consume the same amount of input. So the first one in the rule set is used.
 
-== A Few More Rules ==
+= A Few More Rules =
 
-=== Comments ===
+== Comments ==
 
 Yacc and lex do not have comment specifiers in their syntax. So, if you want to comment your lex and yacc input files, you'll need to place those comments in areas that lex and yacc expect C code to be. Those comments will just be handed to the C compiler as-is.
 
