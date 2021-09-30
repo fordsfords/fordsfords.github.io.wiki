@@ -10,7 +10,7 @@ So this is recording my discoveries that smoothed my way to using the tool. The 
 
 # You want your lex program to deal with the entire input file, and exit if it encounters something that doesn't scan right. (This is usually accomplished by having a "catch-all" error handler as the last rule.)
 # If an input sequence matches more than one rule, Lex will select the rule that results in the *greatest* consumption (longest match). This is true even if the shorter matching rules appear earlier in the rule set.
-# If an input sequence matches more than one rule with the same number of characters consumed, Lex will select the rule that is defined earliest in the rule set.
+# If an input sequence matches more than one rule with the same number of characters consumed, Lex will select the rule that appears earliest in the rule set.
 
 None of the tutorials I read emphasized the importance of these items.
 
