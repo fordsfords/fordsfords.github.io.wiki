@@ -1,0 +1,41 @@
+This page contains some best practices and basic concepts for users of the Unix-centric "lex" tool for generating lexical scanners. It assumes that you have tried to read an introduction/tutorial, or you are about to.
+
+= DISCLAIMER =
+
+I am not an expert with Yacc and Lex. In fact, I am literally just a beginner, having starting reading about it yesterday.
+
+So this is recording my discoveries that smoothed my way to using the tool. The tutorials out there vary in quality (some are HORRIBLE), but few of them come right out and say some things that I think are critical to understanding how to use "lex".
+
+= The Three Basics =
+
+# You want your lex program to deal with the entire input file, and exit if it encounters something that doesn't scan right. (This is usually accomplished by having a "catch-all" error handler as the last rule.)
+# If an input sequence matches more than one rule, Lex will select the rule that results in the *greatest* consumption (longest match). This is true even if the shorter matching rules appear earlier in the rule set.
+# If an input sequence matches more than one rule with the same number of characters consumed, Lex will select the rule that is defined earliest in the rule set.
+
+None of the tutorials I read emphasized the importance of these items.
+
+== Example ==
+
+The Lex scanner has a default behavior of printing things that don't match any rules, and then continuing on as if nothing had happened. But for the rules to work as expected, you should be confident that the scanner's input pointer is always at the start of something that should be the start of a token.
+
+For example, consider the rule set:
+<pre>
+%%
+"if" printf("IF ");
+[ \t\n]+ ;    /* Ignore (consume) whitespace. */
+</pre>
+
+Let's say the input stream consists of "ifIwereKing". The scanner would successfully match the "if", leaving the pointer at "IwereKing". But this is not what most of us would consider the start of a token. It's the middle of an invalid token. At least most of us see it that way.
+
+So if we want to restrict the input to only the words "if" separated by whitespace, use this:
+
+<pre>
+%%
+"if" print("IF ");
+[ \t\n]+ ;    /* Ignore (consume) whitespace. */
+[^ \t\n]+ printf("error at '%s'\n", yytext);  /* Catch-all for bad tokens. */
+</pre>
+
+That third rule matches anything not matched above. With the input "ifIwereKing", the first rule matches the "if" and the third rule matches "ifIwereKing". Since the third rule consumes more input, that's what Lex uses, even though the "if" rule comes first.
+
+So, what about the input string "if "? Once again, both the first and the third rules match the "if". But they both consume the same amount of input. So the first one in the rule set is used.
