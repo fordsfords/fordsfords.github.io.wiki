@@ -143,3 +143,15 @@ To emulate middle button:
 # Center Mouse Button: Modifier Click
 
 (Thanks [https://jerinjoseph.wordpress.com/2014/06/01/enabling-middle-button-paste-in-real-vnc-for-mac/ Jerin]!)
+
+== Hardware ==
+
+* See brand of NICs:
+<pre>
+lspci | grep -i ethernet
+</pre>
+
+* Basic CPU/NUMA info:
+<pre>
+lscpu
+</pre>
