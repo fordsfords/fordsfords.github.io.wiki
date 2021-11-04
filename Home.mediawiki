@@ -4,6 +4,8 @@ In other words, this wiki is not documentation *about* the fordsfords.github.io 
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
+* [[Things I forget]]
+
 * [[What's this wiki for?]] - Answers the question: why a personal wiki?
 
 * [[Wiki cheat sheet]]
@@ -11,8 +13,6 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 * [[Git and GitHub Notes]]
 
 * [[Docker and Docker Hub Notes]]
-
-* [[Things I forget]]
 
 * [[Blunjo]]
 
