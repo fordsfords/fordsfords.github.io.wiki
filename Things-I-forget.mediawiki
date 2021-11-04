@@ -1,6 +1,5 @@
 Things I forget. This is the sequel to http://www.geeky-boy.com/w/Sford_cheat_sheets.html
 
-Related: http://www.geeky-boy.com/rstone/
 
 __TOC__
 
@@ -128,14 +127,21 @@ docker login                # log into docker hub
 docker push/pull...         # docker hub repo stuff
 </pre>
 
-== C Stuff ==
+
+== Language Stuff ==
+
+See: http://www.geeky-boy.com/rstone/
+
+See: https://github.com/fordsfords/skeleton
+
+=== C Stuff ===
 
 uint64_t
 * literal: uint64_t i = UINT64_C(1000000000)
 * sscanf(str, "%" SCNu64 ", &i);
 * printf("%"PRIu64"\n", i);
 
-=== GDB ===
+==== GDB ====
 
 <pre>
 gdb --args program -a -b -c
@@ -143,9 +149,9 @@ run
 bt -- backtrace
 </pre>
 
-== Python Stuff ==
+=== Python Stuff ===
 
-=== PDB ===
+==== PDB ====
 
 * To shell out:
 <pre>
@@ -153,9 +159,11 @@ import os
 os.system("sh")
 </pre>
 
+
 == POSIX ==
 
 https://pubs.opengroup.org/onlinepubs/9699919799/
+
 
 == Sockets ==
 
@@ -168,6 +176,7 @@ I've seen complaints that SO_RCVTIMEO is not consistently and/or reliably implem
 
 (emphasis mine)
 
+
 == Chicken of the VNC ==
 
 To emulate middle button:
@@ -176,6 +185,7 @@ To emulate middle button:
 # Center Mouse Button: Modifier Click
 
 (Thanks [https://jerinjoseph.wordpress.com/2014/06/01/enabling-middle-button-paste-in-real-vnc-for-mac/ Jerin]!)
+
 
 == Hardware ==
 
