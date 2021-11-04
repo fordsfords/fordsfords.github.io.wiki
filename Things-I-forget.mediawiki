@@ -62,6 +62,39 @@ yum provides '*/javac'
 </pre>
 
 
+=== Shell Stuff ===
+
+* Functions
+<pre>
+usage() {
+  echo $1
+}
+</pre>
+
+* Background process PID:
+<pre>
+blah &
+BLAH_PID=$!
+</pre>
+
+* Getopts:
+<pre>
+while getopts "ht:" OPTION; do :
+  case $OPTION in
+    h) help ;;
+    t) echo $OPTARG ;;
+    \?) usage ;;
+  esac
+done
+shift `expr $OPTIND - 1`  # Remove options leaving $1 as the first positional parameter
+</pre>
+
+* Catch interrupt/failures
+<pre>
+trap "kill $BLAH_PID; exit 1" 1 2 3 15
+</pre>
+
+
 == Docker Stuff ==
 
 See also [[Docker and Docker Hub Notes]].
