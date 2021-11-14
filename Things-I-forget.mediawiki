@@ -172,6 +172,14 @@ https://pubs.opengroup.org/onlinepubs/9699919799/
 
 == Sockets ==
 
+=== Increase max socket buffer size ===
+
+<pre>
+# sysctl -w net.core.rmem_max=262144
+# vi /etc/sysctl.conf
+net.core.rmem_max=128000000
+</pre>
+
 === SO_RCVTIMEO vs O_NONBLOCK ===
 
 I've seen complaints that SO_RCVTIMEO is not consistently and/or reliably implemented everywhere. For example, from
