@@ -14,4 +14,4 @@ According to https://www.nytimes.com/2022/01/03/technology/wordle-word-game-crea
 [They] narrowed down the list of Wordle words to about 2,500, which should last for a few years. 
 </ul>
 
-I'll note that frise and stire do not show up in Moby's "common.txt" (which has 4060 5-letter words), but they do show up in "single.txt" (which has 14,847 5-letter words). I suspect that those words are not candidates for the 
+I'll note that frise and stire do not show up in Moby's "common.txt" (which has 4060 5-letter words), but they do show up in "single.txt" (which has 14,847 5-letter words). I suspect that those words are not challenge candidates 
