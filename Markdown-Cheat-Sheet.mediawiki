@@ -26,4 +26,6 @@ generic {
 First Header | Second Header
 ------------ | -------------
 Content from cell 1 | Content from cell 2
+
+![latency chart](lat_test1.png)
 </pre>
