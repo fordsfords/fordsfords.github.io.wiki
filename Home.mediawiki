@@ -24,7 +24,11 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Random Tools]] - random tools I've been impressed with.
 
+* [[Doc Stuff]]
+
 
 Here are some sites I often refer to:
 
 * [https://perldoc.perl.org]
+
+* [https://docs.oracle.com/javase/7/docs/api/java/lang/String.html]
