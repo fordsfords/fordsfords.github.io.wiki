@@ -1,5 +1,21 @@
 I use Java very rarely, and my memory isn't great. So instead of googling 30 different things, I'll just dump a lot of info here.
 
+__TOC__
+
+
+== Doc ==
+
+[https://docs.oracle.com/javase/8/docs/api/index-files/index-1.html Oracle doc index for Java 8.]
+* [https://docs.oracle.com/javase/8/docs/api/java/lang/String.html String]
+* [https://docs.oracle.com/javase/8/docs/api/java/nio/ByteBuffer.html ByteBuffer]
+
+
+== length() vs. length ==
+
+* array.length is a property (not method) of an array that tells how many elements it has.
+* string.length() is a method of a string that tells how many characters it has.
+
+
 == ByteBuffer ==
 
 Mostly from https://howtodoinjava.com/java/nio/java-nio-2-0-working-with-buffers/
