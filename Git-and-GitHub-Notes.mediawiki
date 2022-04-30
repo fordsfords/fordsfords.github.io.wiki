@@ -51,12 +51,17 @@ git status -s    (or --short)
 
 Check diffs.
 <pre>
-git diff             (unstaged changes)
-git diff --staged    (staged changes)
+git diff [file]            (unstaged changes)
+git diff --staged [file]   (staged changes)
 </pre>
 Commit files.
 <pre>
 git commit
 git commit -m "Commit message"
 git commit -a                     (commits unstaged changes)
+</pre>
+
+Stage untracking a file and remove file from working directory.
+<pre>
+git rm file          (need to commit later)
 </pre>
