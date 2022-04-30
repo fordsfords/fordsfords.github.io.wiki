@@ -31,7 +31,7 @@ git revert commit-id
 * [https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners]
 
 
-== My Intro ==
+== My Cheatsheet ==
 
 Take a directory and put it under version control. Note: does not start <i>tracking</i> any files.
 <pre>
