@@ -38,6 +38,11 @@ Take a directory and put it under version control. Note: does not start <i>track
 git init
 </pre>
 
+Check out an existing repo.
+<pre>
+git clone https://...
+</pre>
+
 Track and stage files.
 <pre>
 git add *.c
