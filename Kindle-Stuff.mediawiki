@@ -1,5 +1,24 @@
 A few Kindle notes.
 
+
+__TOC__
+
+
+== Set Up Email ==
+
+(Thanks to [https://www.techradar.com/how-to/pdf-to-kindle Tom Bedford] for guidance.)
+
+This is so that you can email yourself non-Kindle content, like PDFs.
+
+# Log into amazon account.
+# Hover over "account and lists" (upper, right), select "Content and Devices"
+# Select "Preferences" tab
+# Scroll down and select "Personal Document Settings"
+# Select "Add a new approved e-mail address"
+
+
+== Send Content ==
+
 Find the raw files for PDFs imported into iBook:
 <pre>
 cd ~/Library/Containers/com.apple.BKAgentService/Data/Documents/iBooks/Books
