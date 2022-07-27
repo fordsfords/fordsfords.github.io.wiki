@@ -11,7 +11,7 @@ __TOC__
 
 == Unux stuff ==
 
-=== Network tools ===
+=== Troubleshooting tools ===
 
 Being an old guy, I tend to use tools like "netstat", "ifconfig", etc. But there has been a migration (at least on Linux, which is increasingly becoming the only relevant Unix) to a new toolset.
 
@@ -21,6 +21,23 @@ Being an old guy, I tend to use tools like "netstat", "ifconfig", etc. But there
 * Replacement for netstat -g is ip maddr.
 * Replacement for ifconfig is ip addr. See https://www.redhat.com/sysadmin/ifconfig-vs-ip
 * Replacement for arp -v is ip -s neigh.
+
+Enter "ip help" to get list of objects, then "ip OBJECT help" to get detailed help.
+
+Other network tools:
+* tcpdump
+* wireshark
+* ethtool
+* ping
+* traceroute
+* route
+* lsof
+
+General tools:
+* strace - system calls.
+* ltrace - all library calls (not just system).
+* gstack (a.k.a. pstack) - stack trace of a running process (actually a shell script that invokes gdb).
+* gcore - get a core fore file of a running process, but lets the program continue running (shell script that invokes gdb).
 
 === Shared ssh keys ===
 
