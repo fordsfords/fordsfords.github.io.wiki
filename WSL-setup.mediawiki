@@ -20,6 +20,8 @@ sudo apt-get install apt-file
 sudo apt-file update
 sudo apt-file search cmake >x - ugh, didn't help!
 sudo apt install cmake
+sudo apt install autopoint
+sudo apt install fswatch
 </pre>
 
 
@@ -30,6 +32,8 @@ Used GitHub to fork/clone https://github.com/emcrisostomo/fswatch
 <pre>
 ./autogen.sh
 </pre>
+
+Problems, problems. Then found out all I needed to do is "sudo apt install fswatch"
 
 == Cron ==
 
