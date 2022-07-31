@@ -15,13 +15,14 @@ __TOC__
 
 Being an old guy, I tend to use tools like "netstat", "ifconfig", etc. But there has been a migration (at least on Linux, which is increasingly becoming the only relevant Unix) to a new toolset.
 
-* Replacement for netstat is ss. See https://www.redhat.com/sysadmin/ss-command
-* Replacement for netstat -r is ip route.
-* Replacement for netstat -i is ip -s link.
-* Replacement for netstat -g is ip maddr.
-* Replacement for ifconfig is ip addr. See https://www.redhat.com/sysadmin/ifconfig-vs-ip
-* Replacement for arp -v is ip -s neigh.
-
+Replacement for:
+* netstat is ss. See https://www.redhat.com/sysadmin/ss-command
+* netstat -r is ip route.
+* netstat -i is ip -s link.
+* netstat -g is ip maddr.
+* ifconfig is ip addr. See https://www.redhat.com/sysadmin/ifconfig-vs-ip
+* arp -v is ip -s neigh.
+* traceroute is tracepath
 Enter "ip help" to get list of objects, then "ip OBJECT help" to get detailed help.
 
 Other network tools:
@@ -29,7 +30,7 @@ Other network tools:
 * wireshark
 * ethtool
 * ping
-* traceroute
+* traceroute/tracepath
 * route
 * lsof
 
