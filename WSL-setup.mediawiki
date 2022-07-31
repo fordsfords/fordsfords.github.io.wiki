@@ -1,3 +1,25 @@
+Tips on setting up Ubuntu WSL on my new Winders work laptop.
+
+__TOC__
+
+
+== Basic Setup ==
+
+<pre>
+export EDITOR="vi"
+sudo apt purge nano
+https://github.com/fordsfords/fordsfords.github.io/wiki/WSL-setup
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install gcc
+sudo apt-get install gdb
+sudo apt-get install autotools-dev
+sudo apt-get install autoconf
+</pre>
+
+
+== Cron ==
+
 Using a combination of https://blog.snowme34.com/post/schedule-tasks-using-crontab-on-windows-10-with-wsl/index.html and https://askubuntu.com/questions/1165969/ubuntu-18-04-on-wsl-cron-daemon-not-running-after-reboot
 
 I couldn't get taskmanager to work.
