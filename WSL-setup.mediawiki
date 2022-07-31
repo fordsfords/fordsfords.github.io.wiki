@@ -23,18 +23,13 @@ sudo apt install cmake
 </pre>
 
 
-== Cron ==
+== fswatch ==
 
-Using a combination of https://blog.snowme34.com/post/schedule-tasks-using-crontab-on-windows-10-with-wsl/index.html and https://askubuntu.com/questions/1165969/ubuntu-18-04-on-wsl-cron-daemon-not-running-after-reboot
+Used GitHub to fork/clone https://github.com/emcrisostomo/fswatch
 
-I couldn't get taskmanager to work.
-
-In WSL:
 <pre>
-$ ls -l /usr/local/bin/cronstart.sh
--rwxr-xr-sudo apt-file search cmake
+./autogen.sh
 </pre>
-
 
 == Cron ==
 
