@@ -15,6 +15,24 @@ sudo apt-get install gcc
 sudo apt-get install gdb
 sudo apt-get install autotools-dev
 sudo apt-get install autoconf
+sudo apt-get install build-essential
+sudo apt-get install apt-file
+sudo apt-file update
+sudo apt-file search cmake >x - ugh, didn't help!
+sudo apt install cmake
+</pre>
+
+
+== Cron ==
+
+Using a combination of https://blog.snowme34.com/post/schedule-tasks-using-crontab-on-windows-10-with-wsl/index.html and https://askubuntu.com/questions/1165969/ubuntu-18-04-on-wsl-cron-daemon-not-running-after-reboot
+
+I couldn't get taskmanager to work.
+
+In WSL:
+<pre>
+$ ls -l /usr/local/bin/cronstart.sh
+-rwxr-xr-sudo apt-file search cmake
 </pre>
 
 
@@ -28,6 +46,14 @@ In WSL:
 <pre>
 $ ls -l /usr/local/bin/cronstart.sh
 -rwxr-xr-x 1 root root 119 Jul 30 13:40 /usr/local/bin/cronstart.sh
+$ cat /usr/local/bin/cronstart.sh
+#!/bin/sh
+
+echo "chronstart.sh: `date` cron start" >/tmp/chronstart.log
+
+service cron start >>/tmp/chronstart.log 2>&1
+$
+</pre>x 1 root root 119 Jul 30 13:40 /usr/local/bin/cronstart.sh
 $ cat /usr/local/bin/cronstart.sh
 #!/bin/sh
 
