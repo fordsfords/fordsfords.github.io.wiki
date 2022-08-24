@@ -22,6 +22,7 @@ sudo apt-file search cmake >x - ugh, didn't help!
 sudo apt install cmake
 sudo apt install autopoint
 sudo apt install fswatch
+sudo apt install net-tools
 </pre>
 
 
