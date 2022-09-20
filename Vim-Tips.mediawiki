@@ -1,4 +1,4 @@
-
+<pre>
 vim [+loc] [file]  (loc=num or loc=/pat/)
 :[size ]split [+loc][file]    :only
 :res n - resize          ^W^W next window
@@ -12,3 +12,4 @@ RE: s/a\nb/a\rb/
   *, \+, \= (0 or 1), {1} (minimal *)
   ^, \_^ (mid-pat), $, \_$ (mid-pat)
   \c ignore case
+</pre>
