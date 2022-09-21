@@ -1,7 +1,51 @@
-My wife and I have a new hobby: lock picking.
+My wife and I have a new hobby: lock picking. Yes, it's legal and [https://www.youtube.com/watch?v=IH0GXWQDk0Q ethical].
+
+__TOC__
+
+
+== My Gear ==
 
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
 I got CI's [https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick Genisis set], designed by [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer]. I also added his [https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools top of keyway turning tools]. I also got [https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d UHS Hardware's pinning mat] and a few [https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook .022 hooks] (.56 mm).
 
 I'm drooling over [https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm this Multipick set], reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper).
+
+
+== Toool ==
+
+Meetups
+* TOOOL: 2nd Wed / month at Hack NY: 34 W 37th St. 
+
+
+== Random Videos ==
+
+Tutorials
+* https://www.youtube.com/watch?v=_Fw1aGGY8Tw - noob’s half diamond pick
+* https://www.youtube.com/watch?v=dg6k4pWHSTk - noob’s 101 tips
+* https://www.youtube.com/watch?v=YnW7dilY1I8 - noob’s top 10 reasons you can’t pick
+* https://www.youtube.com/watch?v=pd_77po2iXY - Bill’s everything about tension tools
+* https://www.youtube.com/watch?v=9O-CJEwcQnY - LPL’s approach to tension
+
+Example picks.
+* https://www.youtube.com/watch?v=2yl-EIEJhgs
+* https://www.youtube.com/watch?v=APdWVrd3m3k
+* https://www.youtube.com/watch?v=kVEjPVeIRP4
+* https://www.youtube.com/watch?v=UpBzr1898k0
+* https://www.youtube.com/watch?v=3Cpo8S-sC34
+* https://www.youtube.com/watch?v=Yykt4ruT0jo
+* https://www.youtube.com/watch?v=2UB9j-P6JSk
+* https://www.youtube.com/watch?v=x0Mct77ZqoI
+* https://www.youtube.com/watch?v=03CMxs-JLVI pick AND comb (and why)
+* https://www.youtube.com/watch?v=x_dWcmezdeE - serrated pins
+* https://www.youtube.com/watch?v=rP9sYgT7Q4I - beveled pins
+* https://www.youtube.com/watch?v=R2r07NN21vM - unknown lock
+* https://www.youtube.com/watch?v=cVgfkzUewwk - pick spools and shim
+* https://www.youtube.com/watch?v=8_rvEg3snSs - evil lock
+
+LPL - not picking, but fun
+* https://www.youtube.com/watch?v=eXQqdkY0IBg
+* https://www.youtube.com/watch?v=bbYxr7-HZ4E - comb pick
+
+MISC
+* https://www.toool.us/lockpicking-laws.php - laws by state
