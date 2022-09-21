@@ -9,7 +9,7 @@ We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've
 
 I got CI's [https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick Genisis set], designed by [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer]. I also added his [https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools top of keyway turning tools]. I also got [https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d UHS Hardware's pinning mat] and a few [https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook .022 hooks] (.56 mm).
 
-I'm drooling over [https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm this Multipick set], reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper).
+I'm drooling over [https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm this Multipick set], reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
 
 
 == Organizations ==
@@ -36,7 +36,7 @@ Example picks.
 * https://www.youtube.com/watch?v=Yykt4ruT0jo
 * https://www.youtube.com/watch?v=2UB9j-P6JSk
 * https://www.youtube.com/watch?v=x0Mct77ZqoI
-* https://www.youtube.com/watch?v=03CMxs-JLVI pick AND comb (and why)
+* https://www.youtube.com/watch?v=03CMxs-JLVI - pick AND comb (and why)
 * https://www.youtube.com/watch?v=x_dWcmezdeE - serrated pins
 * https://www.youtube.com/watch?v=rP9sYgT7Q4I - beveled pins
 * https://www.youtube.com/watch?v=R2r07NN21vM - unknown lock
@@ -44,7 +44,7 @@ Example picks.
 
 Not picking, but fun
 * https://www.youtube.com/watch?v=8_rvEg3snSs - Rukos are evil locks
-* https://www.youtube.com/watch?v=eXQqdkY0IBg
-* https://www.youtube.com/watch?v=bbYxr7-HZ4E - comb pick
+* https://www.youtube.com/watch?v=eXQqdkY0IBg - Bent bicycle spoke (snapper)
+* https://www.youtube.com/watch?v=bbYxr7-HZ4E - Comb pick
 
 Hack to make GitHub wikimedia emulator linkify the links at the end.
