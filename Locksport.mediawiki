@@ -7,7 +7,7 @@ __TOC__
 
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
-I got CI's [https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick Genisis set], designed by [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer]. I also added his [https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools top of keyway turning tools]. I also got [https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d UHS Hardware's pinning mat] and a few [https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook .022 hooks] (.56 mm).
+I started with CI's [https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick Genisis set], designed by [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer]. I've added his [https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools top of keyway turning tools]. I also got [https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d UHS Hardware's pinning mat] and a few [https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook .022 hooks] (.56 mm).
 
 I'm drooling over [https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm this Multipick set], reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
 
@@ -48,4 +48,17 @@ Not picking, but fun
 * https://www.youtube.com/watch?v=eXQqdkY0IBg - Bent bicycle spoke (snapper)
 * https://www.youtube.com/watch?v=bbYxr7-HZ4E - Comb pick
 
-Hack to make GitHub wikimedia emulator linkify the links at the end.
+
+== Why ==
+
+Why lockpicking?
+
+My main hobby is software development. The problem with coding as a hobby is that it requires sustained focus, often for many hours straight. This is pretty much impossible when you have a full-time job, and you want to spend much of your non-working time with your family. So I probably won't really dive into my coding hobby until I retire.
+
+Lockpicking is something I can do when I have 10 minutes to spare. Or while watching TV. Or while setting in a Zoom meeting.
+
+I can do it while only paying half attention to the lock. Granted, I probably won't open the lock if I'm not paying much attention, but sometimes I surprise myself.
+
+It's also a multi-faceted hobby. Not only are there many different kinds of locks to learn to pick, you can also get into tool making, lock modifying, and who knows, maybe someday I'll become a YouTuber and make vidoes.
+
+But for now, I'll just continue trying to get good at single-pin picking.
