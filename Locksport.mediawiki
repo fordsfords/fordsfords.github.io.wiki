@@ -41,10 +41,10 @@ Example picks.
 * https://www.youtube.com/watch?v=rP9sYgT7Q4I - beveled pins
 * https://www.youtube.com/watch?v=R2r07NN21vM - unknown lock
 * https://www.youtube.com/watch?v=cVgfkzUewwk - pick spools and shim
-* https://www.youtube.com/watch?v=8_rvEg3snSs - evil lock
 
-LPL - not picking, but fun
+Not picking, but fun
+* https://www.youtube.com/watch?v=8_rvEg3snSs - Rukos are evil locks
 * https://www.youtube.com/watch?v=eXQqdkY0IBg
 * https://www.youtube.com/watch?v=bbYxr7-HZ4E - comb pick
 
-Test
+Hack to make GitHub wikimedia emulator linkify the links at the end.
