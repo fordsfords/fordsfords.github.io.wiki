@@ -1,4 +1,4 @@
-My wife and I have a new hobby: lock picking. Yes, it's legal and [https://www.youtube.com/watch?v=IH0GXWQDk0Q ethical].
+My wife and I have a new hobby: lock picking. Yes, it's [https://www.toool.us/lockpicking-laws.php legal] and [https://www.youtube.com/watch?v=IH0GXWQDk0Q ethical].
 
 __TOC__
 
@@ -43,6 +43,7 @@ Example picks.
 * https://www.youtube.com/watch?v=cVgfkzUewwk - pick spools and shim
 
 Not picking, but fun
+* https://www.youtube.com/watch?v=IH0GXWQDk0Q - LPL's keynote at a security conference (53 min)
 * https://www.youtube.com/watch?v=8_rvEg3snSs - Rukos are evil locks
 * https://www.youtube.com/watch?v=eXQqdkY0IBg - Bent bicycle spoke (snapper)
 * https://www.youtube.com/watch?v=bbYxr7-HZ4E - Comb pick
