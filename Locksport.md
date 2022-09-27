@@ -1,4 +1,4 @@
-My wife and I have a new hobby: lock picking. Yes, it's [https://www.toool.us/lockpicking-laws.php legal] and [https://www.youtube.com/watch?v=IH0GXWQDk0Q ethical].
+My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.toool.us/lockpicking-laws.php) and [ethical](https://www.youtube.com/watch?v=IH0GXWQDk0Q).
 
 __TOC__
 
@@ -7,14 +7,14 @@ __TOC__
 
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
-I started with CI's [https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick Genisis set], designed by [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer], and a nice [https://covertinstruments.com/collections/training-gear/products/ci-practice-lock practice lock]. I've added his [https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools top of keyway turning tools]. I also got [https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d UHS Hardware's pinning mat] and a few [https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook .022 hooks] (.56 mm).
+I started with CI's [Genisis set](https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick), designed by [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos), and a nice [practice lock](https://covertinstruments.com/collections/training-gear/products/ci-practice-lock). I've added his [top of keyway turning tools](https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools). I also got [UHS Hardware's pinning mat](https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d) and a few [.022 hooks](https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook) (.56 mm).
 
-I'm drooling over [https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm this Multipick set], reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
+I'm drooling over [this Multipick set](https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm), reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
 
 
 == How to Get Started ==
 
-I dunno. I'll tell you what I did. I started watching the [https://www.youtube.com/c/lockpickinglawyer/videos LockPickingLawyer]'s videos. They are short, and the ones that are critical of a poor lock are fun to watch (he has a dry sense of humor that I like). Anyway, after watching a bunch of them over a couple of weeks, I started to think, "Hey, I bet I could do that." He makes it look easy.
+I dunno. I'll tell you what I did. I started watching the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos)'s videos. They are short, and the ones that are critical of a poor lock are fun to watch (he has a dry sense of humor that I like). Anyway, after watching a bunch of them over a couple of weeks, I started to think, "Hey, I bet I could do that." He makes it look easy.
 
 Naturally, it's not nearly as easy as he makes it look.
 
@@ -68,8 +68,8 @@ By this, I do not mean tips for other people. There are TONS of learning resourc
 
 == Organizations ==
 
-* [https://www.toool.us/ TOOOL]: meetup every 2nd Wed / month at [https://hackny.org/ Hack NY]: 34 W 37th St. 
-* [https://www.toool.us/lockpicking-laws.php laws by state]
+* [TOOOL](https://www.toool.us/): meetup every 2nd Wed / month at [Hack NY](https://hackny.org/): 34 W 37th St. 
+* [laws by state](https://www.toool.us/lockpicking-laws.php)
 
 
 == Random Videos ==
