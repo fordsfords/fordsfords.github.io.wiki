@@ -37,20 +37,24 @@ The thickness of tools. (mi = milli inch = thousandths inch)
 
 == Vocabulary ==
 
+This is one of the better glossaries I've found: https://www.sopl.us/locksmith-dictionary.html
+
 * Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book:
 ::[[https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg]]
 ::Other times it is embedded inside the housing:
 ::Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
 
-* Cylinder - as far as I can tell, this word ambiguously refers to either the plug or the housing of a lock, possibly both. I avoid this word when I want to be precise, and instead refer to the plug and the housing.
+* Cylinder - the entire lock assembly including the plug and the shell. I've heard some people way "cylinder" to refer only to the plug (the part that turns), but it usually refers to the whole shebang.
 
-* Housing - the part of the lock that the plug fits into.
+* Pin - top pin = driver pin, bottom pin = key pin, master pin = master wafer (optional, in the middle).
 
 * Plug - the inner cylinder that turns when the key is inserted. I sometimes hear this called the "cylinder".
 
 * Set - a key pin is "set" when the top of the key pin is at the shear line and the plug turns enough that it blocks the pin from being further raised. The pin can drop when the pick is removed, but the driver pin stays above the shear line. Raise the key pin again and it will stop at the shear line.
 
 * Shear line - the interface between the plug and the housing.
+
+* Warding
 
 
 == My Tips ==
