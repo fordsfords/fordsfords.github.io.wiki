@@ -39,7 +39,10 @@ The thickness of tools. (mi = milli inch = thousandths inch)
 
 This is one of the better glossaries I've found: https://www.sopl.us/locksmith-dictionary.html
 
+The glossary below is tailored to the kind of lock-picking that my wife and I do.
+
 * Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book:
+::<img src="https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg" width="200" height="250" />
 ::[[https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg]]
 ::Other times it is embedded inside the housing:
 ::Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
@@ -61,7 +64,7 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 By this, I do not mean tips for other people. There are TONS of learning resources for lock picking, and I'm not nearly good enough yet to contribute meaningfully to them. These tips are things that I tend to forget and need to remind myself of.
 
-* Once a pin is "set", 
+* When a pin is "set", it should be difficult to raise it further. If you force it, you overset.
 
 
 == Organizations ==
