@@ -1,9 +1,6 @@
 My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.toool.us/lockpicking-laws.php) and [ethical](https://www.youtube.com/watch?v=IH0GXWQDk0Q).
 
-__TOC__
-
-
-== My Gear ==
+# My Gear
 
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
@@ -12,7 +9,7 @@ I started with CI's [Genisis set](https://covertinstruments.com/collections/lock
 I'm drooling over [this Multipick set](https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm), reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
 
 
-== How to Get Started ==
+# How to Get Started
 
 I dunno. I'll tell you what I did. I started watching the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos)'s videos. They are short, and the ones that are critical of a poor lock are fun to watch (he has a dry sense of humor that I like). Anyway, after watching a bunch of them over a couple of weeks, I started to think, "Hey, I bet I could do that." He makes it look easy.
 
@@ -25,7 +22,7 @@ I found these much later, but they give a good introduction:
 * https://www.youtube.com/watch?v=TjRj69P5rKM - learn how lock picking works.
 
 
-== Gages ==
+# Gages
 
 The thickness of tools. (mi = milli inch = thousandths inch)
 * .4 mm (15.7 mi) - very thin Multipick
@@ -35,7 +32,7 @@ The thickness of tools. (mi = milli inch = thousandths inch)
 * .635 mm (25 thousandths inch) - CI and Sparrows standard width
 
 
-== Vocabulary ==
+# Vocabulary
 
 This is one of the better glossaries I've found: https://www.sopl.us/locksmith-dictionary.html
 
@@ -59,20 +56,20 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 * Warding
 
 
-== My Tips ==
+# My Tips
 
 By this, I do not mean tips for other people. There are TONS of learning resources for lock picking, and I'm not nearly good enough yet to contribute meaningfully to them. These tips are things that I tend to forget and need to remind myself of.
 
 * When a pin is "set", it should be difficult to raise it further. If you force it, you overset.
 
 
-== Organizations ==
+# Organizations
 
 * [TOOOL](https://www.toool.us/): meetup every 2nd Wed / month at [Hack NY](https://hackny.org/): 34 W 37th St. 
 * [laws by state](https://www.toool.us/lockpicking-laws.php)
 
 
-== Random Videos ==
+# Random Videos
 
 Tutorials
 * https://www.youtube.com/watch?v=_Fw1aGGY8Tw - noob’s half diamond pick
@@ -104,7 +101,7 @@ Not picking, but fun
 * https://www.youtube.com/watch?v=bbYxr7-HZ4E - Comb pick
 
 
-== Why ==
+# Why
 
 Why lockpicking?
 
