@@ -39,9 +39,11 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 The glossary below is tailored to the kind of lock-picking that my wife and I do.
 
 * Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book:
-::[[https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg]]
-::Other times it is embedded inside the housing:
-::Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
+<img src="https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg" width="100">
+
+    Other times it is embedded inside the housing:
+
+    Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
 
 * Cylinder - the entire lock assembly including the plug and the shell. I've heard some people way "cylinder" to refer only to the plug (the part that turns), but it usually refers to the whole shebang.
 
