@@ -35,6 +35,32 @@ The thickness of tools. (mi = milli inch = thousandths inch)
 * .635 mm (25 thousandths inch) - CI and Sparrows standard width
 
 
+== Vocabulary ==
+
+* Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book:
+
+Other times it is embedded inside the housing:
+
+Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
+
+* Cylinder - as far as I can tell, this word ambiguously refers to either the plug or the housing of a lock, possibly both. I avoid this word when I want to be precise, and instead refer to the plug and the housing.
+
+* Housing - the part of the lock that the plug fits into. It contains the bible.
+
+* Plug - the inner cylinder that turns when the key is inserted. I sometimes hear this called the "cylinder".
+
+* Set - a key pin is "set" when the top of the key pin is at the shear line and the plug turns enough that it blocks the pin from being further raised. The pin can drop when the pick is removed, but the driver pin stays above the shear line. Raise the key pin again and it will stop at the shear line.
+
+* Shear line - the interface between the plug and the housing.
+
+
+== My Tips ==
+
+By this, I do not mean tips for other people. There are TONS of learning resources for lock picking, and I'm not nearly good enough yet to contribute meaningfully to them. These tips are things that I tend to forget and need to remind myself of.
+
+* Once a pin is "set", 
+
+
 == Organizations ==
 
 * [https://www.toool.us/ TOOOL]: meetup every 2nd Wed / month at [https://hackny.org/ Hack NY]: 34 W 37th St. 
