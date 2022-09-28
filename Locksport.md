@@ -38,8 +38,8 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 The glossary below is tailored to the kind of lock-picking that my wife and I do.
 
-* Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book:
-<img src="https://user-images.githubusercontent.com/7671908/192610264-d2288cdc-d001-47d6-9073-b852b6b8a01d.jpg" width="100">
+* Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book (is there where it got its name?):
+<img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
 
     Other times it is embedded inside the housing:
 
