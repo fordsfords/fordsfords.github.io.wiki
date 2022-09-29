@@ -54,39 +54,41 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
   - Other times it is embedded inside the _housing_:
   - Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
 
-* Counter-Rotation - With the plug under gentle pressure and you're trying to raise a pin, the plug wants to rotate against the direction you're pressuring. This is usually due to a spool pin. You have to allow the plug to rotate backward a bit to allow the bottom of the spool to get past the shear line.
+* Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the plug to rotate backward a bit to allow the bottom of the spool to get past the shear line.
 
-* Cylinder - the entire lock assembly including the plug and the shell. I've heard some people way "cylinder" to refer only to the plug (the part that turns), but it usually refers to the whole shebang.
+* Cylinder - the entire lock assembly including the _plug_ and the housing. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
 
-* Driver Pin (or Top Pin) - the topmost pin in a pin stack. NOT the pin that touches the key. (See Key Pin and Master Pin.)
+* Driver Pin (or Top Pin) - the topmost pin in a _pin stack_. (See _Key Pin_ and _Master Pin_.)
 
-* Key Pin (or Bottom Pin) - the bottommost pin in a pin stack. The pin that touches the key. (See Driver Pin and Master Pin.)
+* Key Pin (or Bottom Pin) - the bottommost pin in a _pin stack_. The pin that touches the key. (See _Driver Pin_ and _Master Pin_.)
 
-* Master pin (or Master Wafer) - a third pin (optional) that is added to a pin stack *between* the driver and key pins. It enables the use of a master key which can open multiple locks that have different regular keys. (See Driver Pin and Key Pin.)
+* Master pin (or Master Wafer) - a third _pin_ (optional) that is added to a _pin stack_ between the _driver_ and _key pins_. It enables the use of a master key which can open multiple locks that have different regular keys. (See _Driver Pin_ and _Key Pin_.)
 
-* Housing - the part of the lock that the plug slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far.
+* Housing - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far.
 
-* Overset - when a _key pin_ is lifted so far so that it is obstructing the shear line, preventing the plug from turning. You pushed it up too far, and will typically require dropping the pins and starting over.
+* Overset - when a _key pin_ is lifted so far so that it is obstructing the shear line, preventing the plug from turning. You pushed it up too far, and will typically require dropping the _pins_ and starting over.
 
 * Paracentric Keyway - A keyway where the _warding_ intrudes past the center of the keyway, making it impossible for a pick placed at the bottom of the keyway to lift the _pins_. You can have a keyway that is slightly paracentric, where a thin pick can sometimes bend its way around the warding, or heavily paracentric, where you need to pick from much higher in the keyway to avoid the _warding_. Very challenging _warding_ can make a lock almost pick-proof, although it also greatly increases the cost of manufacturing the lock and key.
 
-* Pin - top pin = driver pin, bottom pin = key pin, master pin = master pin (optional, in the middle).
+* Pin - usually a pin in the _pin stack_, one of _driver pin_ (or top pin), _key pin_ (or bottom pin), optional _master pin_ (or master wafer). But there can be other pins, like the cap pin (in some locks to prevent the cap on the back of the plug from coming unscrewed).
 
-* Pin Stack - the collection of a _key pin_, a _master pin_ (if any), a _driver pin_, and a spring.
+* Pin Stack - the collection of a _key pin_, an optional _master pin_, a _driver pin_, and a spring.
 
-* Plug - the inner cylinder that turns when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the shell and everything else.
+* Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the housing and everything else.
 
-* Set - a key pin is "set" when the top of the key pin is at the shear line and the plug turns enough that it blocks the pin from being further raised. The pin can drop when the pick is removed, but the driver pin stays above the shear line. Raise the key pin again and it will stop at the shear line.
+* Set - a _pin_ is "set" when the top of the _key pin_ is at the _shear line_ (and the bottom of the _driver pin_ is also at the shear line) so that the _plug_ turns a tiny bit, enough that it blocks the _key pin_ from being further raised. When the pick is lowered, the _key pin_ can drop, but the _driver pin_ stays above the shear line. Raising the _key pin_ again doesn't seem "springy", again and it will stop at the shear line. (See _overset_.)
 
-* Shear line - the interface between the plug and the housing. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
+* Shear line - the interface between the _plug_ and the _housing_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
 
-* Tension - the force applied to the tensioner to try to turn the plug. Torque. Can be light, moderate, or heavy.
+* Spool Pin - a _driver pin_ (usually) shaped like a thread spool, or a capital letter "I" with serefs.
 
-* Tensioner (or Tensioning Wrench) - the part of a lock pick set that is used to apply tension to or turn the plug.
+* Tension - the force applied to the _tensioner_ to try to turn the plug. Torque. Can be light, moderate, or heavy.
 
-* Warding - the metallic obstructions placed in the keyway to ensure only the right-shaped key can be inserted. The zig-zags. Sometimes you have to rest the pick on a piece of warding to be able to reach the pins (see paracentric keyway).
+* Tensioner (or Tensioning Wrench) - the part of a lock pick set that is used to apply torque to turn the _plug_.
 
-* Wrench - see Tensioner.
+* Warding - the metallic obstructions placed in the keyway to ensure only the right-shaped key can be inserted. The zig-zags. Sometimes you have to rest the pick on a piece of warding to be able to reach the pins (see _paracentric keyway_).
+
+* Wrench - see _Tensioner_.
 
 
 # My Tips
