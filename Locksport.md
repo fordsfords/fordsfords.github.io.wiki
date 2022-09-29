@@ -8,6 +8,7 @@ My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.tooo
 - [Organizations](#organizations)
 - [Random Videos](#random-videos)
 - [Why](#why)
+
 <sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
 
 # My Gear
@@ -112,6 +113,7 @@ Tutorials
 * https://www.youtube.com/watch?v=n_1MNVNWJwA - Medeco lock
 
 Example picks.
+* https://www.youtube.com/watch?v=k8eJtgpCz2w - really good one with paracentric keyway
 * https://www.youtube.com/watch?v=2yl-EIEJhgs
 * https://www.youtube.com/watch?v=APdWVrd3m3k
 * https://www.youtube.com/watch?v=kVEjPVeIRP4
