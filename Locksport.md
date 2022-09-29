@@ -38,18 +38,22 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 The glossary below is tailored to the kind of lock-picking that my wife and I do.
 
-* Bible - the part of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book (is there where it got its name?):
+* Bible - the area of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book (is there where it got its name?):
 <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
 
-    Other times it is embedded inside the housing:
+  - Other times it is embedded inside the housing:
 
-    Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
+  - Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
+
+* Counter-rotation
 
 * Cylinder - the entire lock assembly including the plug and the shell. I've heard some people way "cylinder" to refer only to the plug (the part that turns), but it usually refers to the whole shebang.
 
+* Paracentric keyway
+
 * Pin - top pin = driver pin, bottom pin = key pin, master pin = master wafer (optional, in the middle).
 
-* Plug - the inner cylinder that turns when the key is inserted. I sometimes hear this called the "cylinder".
+* Plug - the inner cylinder that turns when the key is inserted. I sometimes hear this called the "core", but others consider the "core" to include the shell and everything else.
 
 * Set - a key pin is "set" when the top of the key pin is at the shear line and the plug turns enough that it blocks the pin from being further raised. The pin can drop when the pick is removed, but the driver pin stays above the shear line. Raise the key pin again and it will stop at the shear line.
 
