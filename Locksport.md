@@ -51,10 +51,12 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Bible - the area of the lock that contains the springs and _driver pins_, but not including the plug.
   - Sometimes it is shaped a little like a book (is that where it got its name?):<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
-  - Other times it is a general area of the _body_:<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This is missing the pins and springs, which are generally thought of as being part of the body.)
+  - Other times it is a general area of the _body_:<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This pic is missing the pins and springs, which I think are considered part of the bible.)
   - Or does one say that the whole body plus pins and springs compose the bible? I don't know...
 
-* Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one youtuber say that body is the same as _bible_, but I'm not sure that's quite right either.
+* Bitting ("BIT-ing") - the cuts made in a key. Deep bitting means that the corresponding key pin is long and shouldn't be lifted very far to be _set_. See _Zero Cut_.
+
+* Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one YouTuber say that body is the same as _bible_, but I'm not sure that's quite right either.
 
 * Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the plug to rotate backward a bit to allow the bottom of the spool to get past the shear line.
 
@@ -93,6 +95,8 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 * Warding - the metallic obstructions placed in the keyway to ensure only the right-shaped key can be inserted. The zig-zags. Sometimes you have to rest the pick on a piece of warding to be able to reach the pins (see _paracentric keyway_).
 
 * Wrench - see _Tensioner_.
+
+* Zero Cut - the deepest possible valid cut in a key. It corresponds to the longest possible valid key pin. A zero cut means that the _key pin_ is already at the _shear line_ (is already _set_) and should not be lifted at all to get the lock open.
 
 
 # My Tips
