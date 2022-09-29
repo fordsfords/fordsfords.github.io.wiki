@@ -62,6 +62,8 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Driver Pin (or Top Pin) - the topmost pin in a _pin stack_. (See _Key Pin_ and _Master Pin_.)
 
+* False Set - a click, usually combined with a tiny movement of the plug, that makes you think a _pin_ is _set_, but it's not. (See _Spool Pin_ and _Serrated Pin_.)
+
 * Key Pin (or Bottom Pin) - the bottommost pin in a _pin stack_. The pin that touches the key. (See _Driver Pin_ and _Master Pin_.)
 
 * Master pin (or Master Wafer) - a third _pin_ (optional) that is added to a _pin stack_ between the _driver_ and _key pins_. It enables the use of a master key which can open multiple locks that have different regular keys. (See _Driver Pin_ and _Key Pin_.)
@@ -80,7 +82,9 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Shear line - the interface between the _plug_ and the _body_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
 
-* Spool Pin - a _driver pin_ (usually) shaped like a thread spool, or a capital letter "I" with serefs.
+* Serrated Pin - a _driver pin_ (usually) that has grooves milled into it. This makes the lock harder to pick by giving clicks and _false sets_.
+
+* Spool Pin - a _driver pin_ (usually) that is shaped like a thread spool, or a capital letter "`I`" with serifs. This makes the lock harder to pick by giving clicks and _false sets_.
 
 * Tension - the force applied to the _tensioner_ to try to turn the plug. Torque. Can be light, moderate, or heavy.
 
