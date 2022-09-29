@@ -49,10 +49,9 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 The glossary below is tailored to the kind of lock-picking that my wife and I do (and the kinds of videos we watch).
 
-* Bible - the area of the lock that contains the springs and _driver pins_. Sometimes it is shaped a little like a book (is there where it got its name?):
-  - <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
-  - Other times it is a general area of the _body_:
-  - <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This is missing the pins and springs, which are generally thought of as being part of the body.)
+* Bible - the area of the lock that contains the springs and _driver pins_, but not including the plug.
+  - Sometimes it is shaped a little like a book (is that where it got its name?):<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
+  - Other times it is a general area of the _body_:<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This is missing the pins and springs, which are generally thought of as being part of the body.)
   - Or does one say that the whole body plus pins and springs compose the bible? I don't know...
 
 * Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one youtuber say that body is the same as _bible_, but I'm not sure that's quite right either.
