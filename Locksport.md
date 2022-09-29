@@ -38,11 +38,8 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 The glossary below is tailored to the kind of lock-picking that my wife and I do.
 
-* Bible - the area of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book (is there where it got its name?):
-<img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
-
+* Bible - the area of the lock that contains the springs and driver pins. Sometimes it is shaped a little like a book (is there where it got its name?): <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
   - Other times it is embedded inside the housing:
-
   - Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
 
 * Counter-rotation
