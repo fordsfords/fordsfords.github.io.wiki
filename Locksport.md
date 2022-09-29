@@ -17,7 +17,7 @@ We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've
 
 I started with CI's [Genisis set](https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick), designed by [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos), and a nice [practice lock](https://covertinstruments.com/collections/training-gear/products/ci-practice-lock). I've added his [top of keyway turning tools](https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools). I also got [UHS Hardware's pinning mat](https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d) and a few [.022 hooks](https://www.uhs-hardware.com/products/hpc-steel-pick-w-stainless-steel-handle-022-hook) (.56 mm).
 
-I'm drooling over [this Multipick set](https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm), reviewed by [https://www.youtube.com/watch?v=WapTuvkkF2E LockNoob]. I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
+I'm drooling over [this Multipick set](https://shop.multipick.com/en/tools-locksmiths/multipick-elite-lock-pick-set-27-pcs.-0.5-mm), reviewed by [LockNoob](https://www.youtube.com/watch?v=WapTuvkkF2E). I would prefer if it had no rakes (and was a bit cheaper). If I stick with this hobby for a while, I'll probably break down and get it.
 
 
 # How to Get Started
