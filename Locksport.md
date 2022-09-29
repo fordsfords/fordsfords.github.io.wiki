@@ -1,5 +1,15 @@
 My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.toool.us/lockpicking-laws.php) and [ethical](https://www.youtube.com/watch?v=IH0GXWQDk0Q).
 
+- [My Gear](#my-gear)
+- [How to Get Started](#how-to-get-started)
+- [Gages](#gages)
+- [Vocabulary](#vocabulary)
+- [My Tips](#my-tips)
+- [Organizations](#organizations)
+- [Random Videos](#random-videos)
+- [Why](#why)
+<sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
+
 # My Gear
 
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
