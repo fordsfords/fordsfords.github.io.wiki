@@ -51,20 +51,20 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Bible - the area of the lock that contains the springs and _driver pins_. Sometimes it is shaped a little like a book (is there where it got its name?):
   - <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
-  - Other times it is embedded inside the _housing_:
-  - Or does one say that the whole housing is the bible? Or that this lock has no bible? I don't know...
+  - Other times it is embedded inside the _body_:
+  - Or does one say that the whole body is the bible? Or that this lock has no bible? I don't know...
+
+* Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one youtuber say that body is the same as _bible_, but I'm not sure that's quite right either.
 
 * Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the plug to rotate backward a bit to allow the bottom of the spool to get past the shear line.
 
-* Cylinder - the entire lock assembly including the _plug_ and the housing. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
+* Cylinder - the entire lock assembly including the _plug_ and the _body_. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
 
 * Driver Pin (or Top Pin) - the topmost pin in a _pin stack_. (See _Key Pin_ and _Master Pin_.)
 
 * Key Pin (or Bottom Pin) - the bottommost pin in a _pin stack_. The pin that touches the key. (See _Driver Pin_ and _Master Pin_.)
 
 * Master pin (or Master Wafer) - a third _pin_ (optional) that is added to a _pin stack_ between the _driver_ and _key pins_. It enables the use of a master key which can open multiple locks that have different regular keys. (See _Driver Pin_ and _Key Pin_.)
-
-* Housing - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far.
 
 * Overset - when a _key pin_ is lifted so far so that it is obstructing the shear line, preventing the plug from turning. You pushed it up too far, and will typically require dropping the _pins_ and starting over.
 
@@ -74,11 +74,11 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Pin Stack - the collection of a _key pin_, an optional _master pin_, a _driver pin_, and a spring.
 
-* Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the housing and everything else.
+* Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the _body_ and everything else.
 
 * Set - a _pin_ is "set" when the top of the _key pin_ is at the _shear line_ (and the bottom of the _driver pin_ is also at the shear line) so that the _plug_ turns a tiny bit, enough that it blocks the _key pin_ from being further raised. When the pick is lowered, the _key pin_ can drop, but the _driver pin_ stays above the shear line. Raising the _key pin_ again doesn't seem "springy", again and it will stop at the shear line. (See _overset_.)
 
-* Shear line - the interface between the _plug_ and the _housing_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
+* Shear line - the interface between the _plug_ and the _body_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
 
 * Spool Pin - a _driver pin_ (usually) shaped like a thread spool, or a capital letter "I" with serefs.
 
