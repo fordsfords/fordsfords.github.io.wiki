@@ -78,7 +78,7 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the _body_ and everything else.
 
-* Set - a _pin_ is "set" when the top of the _key pin_ is at the _shear line_ (and the bottom of the _driver pin_ is also at the shear line) so that the _plug_ turns a tiny bit, enough that it blocks the _key pin_ from being further raised. When the pick is lowered, the _key pin_ can drop, but the _driver pin_ stays above the shear line. Raising the _key pin_ again doesn't seem "springy", again and it will stop at the shear line. (See _overset_.)
+* Set - a _pin_ is "set" when the top of the _key pin_ is at the _shear line_ (and the bottom of the _driver pin_ is also at the shear line) so that the _plug_ turns a tiny bit, enough that it blocks the _key pin_ from being further raised. When the pick is lowered, the _key pin_ can drop, but the _driver pin_ stays above the shear line. Raising the _key pin_ again shouldn't seem "springy", and it will stop at the shear line again. (See _overset_.)
 
 * Shear line - the interface between the _plug_ and the _body_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
 
