@@ -47,10 +47,10 @@ This is one of the better glossaries I've found: https://www.sopl.us/locksmith-d
 
 The glossary below is tailored to the kind of lock-picking that my wife and I do (and the kinds of videos we watch).
 
-* Bible - the area of the lock that contains the springs and _driver pins_, but not including the plug.
+* Bible - the area of the lock that contains the springs and _driver pins_, but not including the _plug_.
   - Sometimes it is shaped a little like a book (is that where it got its name?):<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_1.png" width="100">
   - Other times it is a general area of the _body_:<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This pic is missing the pins and springs, which I think are considered part of the bible.)
-  - Or does one say that the whole body plus pins and springs compose the bible? I don't know...
+  - But I've also heard the entire body (plus pins and sprints) called the bible, not just the pin area. I don't know...
 
 * Bitting ("BIT-ing") - the cuts made in a key. Deep bitting means that the corresponding key pin is long and shouldn't be lifted very far to be _set_. See _Zero Cut_.
 
