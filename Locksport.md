@@ -56,9 +56,11 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one YouTuber say that body is the same as _bible_, but I'm not sure that's quite right either.
 
-* Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the plug to rotate backward a bit to allow the bottom of the spool to get past the shear line.
+* Core - I've heard this used to refer to just the _plug_ or the whole _cylinder_. Avoid using this term.
 
-* Cylinder - the entire lock assembly including the _plug_ and the _body_. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
+* Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the _plug_ to rotate backward a bit to allow the bottom of the _spool pin_ to get past the _shear line_.
+
+* Cylinder - the entire lock assembly including the _plug_, the _body_, and all the _pins_ and springs. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
 
 * Driver Pin (or Top Pin) - the topmost pin in a _pin stack_. (See _Key Pin_ and _Master Pin_.)
 
