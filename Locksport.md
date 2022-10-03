@@ -120,6 +120,7 @@ Tutorials
 * https://www.youtube.com/watch?v=YnW7dilY1I8 - noob’s top 10 reasons you can’t pick
 * https://www.youtube.com/watch?v=pd_77po2iXY - Bill’s everything about tension tools
 * https://www.youtube.com/watch?v=9O-CJEwcQnY - LPL’s approach to tension
+* https://www.youtube.com/watch?v=vTc1srjQUVw - LPL's approach to paracentric keyways
 * https://www.youtube.com/watch?v=n_1MNVNWJwA - Medeco lock
 
 Example picks.
