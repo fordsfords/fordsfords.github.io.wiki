@@ -39,8 +39,8 @@ The thickness of tools. (mi = milli inch = thousandths inch)
 * .5 mm (19.7 mi - thin-ish new Multipick thickness
 * .508 mm (20 mi) - thin-ish Sparrows picks
 * .559 mm (22 mi) - UHS hook
-* .6 mm (23.6 thousandths inch) - Multipick standard width
-* .635 mm (25 thousandths inch) - CI and Sparrows standard width
+* .6 mm (23.6 mi) - Multipick standard width
+* .635 mm (25 mi) - CI and Sparrows standard width
 
 
 # Vocabulary
