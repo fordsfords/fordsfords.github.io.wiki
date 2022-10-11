@@ -100,7 +100,7 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 * Wrench - see _Tensioner_.
 
-* Zero Cut (or Zero Bitted) - the deepest possible valid cut in a key. It corresponds to the longest possible valid key pin. A zero cut means that the _key pin_ is already at the _shear line_ (is already _set_) and should not be lifted at all to get the lock open.
+* Zero Cut (or Zero Bitted) - the deepest possible valid cut in a key. It corresponds to the longest possible valid key pin. A zero cut means that, when inserted, the key does not lift the _key pin_ at all because it rests at the _shear line_ (is already _set_). When picking, a zero cut _pin_ should not be lifted at all; any lift will _over set_ it and prevent the lock from opening.
 
 
 # My Tips
