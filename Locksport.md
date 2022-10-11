@@ -54,37 +54,39 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
   - Other times it is a general area of the _body_:<br><img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/lock_bible_2.jpg" width="100"><br>(This pic is missing the pins and springs, which I think are considered part of the bible.)
   - But I've also heard the entire body (plus pins and sprints) called the bible, not just the pin area. I don't know...
 
-* Bitting ("BIT-ing") - the cuts made in a key. Deep bitting means that the corresponding key pin is long and shouldn't be lifted very far to be _set_. See _Zero Cut_.
+* Bitting ("BIT-ing") - the cuts made in a key. Deep bitting means that the corresponding _key pin_ is long and shouldn't be lifted very far to be _set_. (See _Zero Cut_.)
 
-* Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a lockpicking dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one YouTuber say that body is the same as _bible_, but I'm not sure that's quite right either.
+* Body - the part of the lock that the _plug_ slides into. I'm not sure this is the right word. I've seen a locksmith dictionary call it the "shell" (or "cylinder shell"), but I've never heard "shell" used on any video I've watched so far. I have heard one YouTuber say that body is the same as _bible_, but I'm not sure that's quite right either. I'll stick with "body".
 
-* Core - I've heard this used to refer to just the _plug_ or the whole _cylinder_. Avoid using this term.
+* Core - I've heard this used to refer to just the _plug_ or the whole _cylinder_. Ambiguous. Avoid using this term.
 
-* Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _pin_, the _plug_ wants to rotate against the direction you're pushing. This is usually due to a _spool pin_. You have to allow the _plug_ to rotate backward a bit to allow the bottom of the _spool pin_ to get past the _shear line_.
+* Counter-Rotation - With the _plug_ under gentle _tension_ and you're trying to raise a _key pin_, the _plug_ wants to rotate against the direction you're tensioning. This is usually due to a _spool pin_. You have to allow the _plug_ to rotate backward a bit to allow the bottom of the _spool pin_ to get past the _shear line_. (This frequently drops other _pins_ that were _set_, so you have to re-set them.)
 
 * Cylinder - the entire lock assembly including the _plug_, the _body_, and all the _pins_ and springs. I've heard some people say "cylinder" to refer only to the _plug_ (the part that turns), but cylinder usually refers to the whole shebang.
 
-* Driver Pin (or Top Pin) - the topmost pin in a _pin stack_. (See _Key Pin_ and _Master Pin_.)
+* Driver Pin (or Top Pin) - the topmost _pin_ in a _pin stack_. (See also _Key Pin_ and _Master Pin_.)
 
 * False Set - a click, usually combined with a tiny movement of the plug, that makes you think a _pin_ is _set_, but it's not. (See _Spool Pin_ and _Serrated Pin_.)
 
-* Key Pin (or Bottom Pin) - the bottommost pin in a _pin stack_. The pin that touches the key. (See _Driver Pin_ and _Master Pin_.)
+* Key Pin (or Bottom Pin) - the bottommost _pin_ in a _pin stack_. The _pin_ that touches the key. (See also _Driver Pin_ and _Master Pin_.)
 
-* Master pin (or Master Wafer) - a third _pin_ (optional) that is added to a _pin stack_ between the _driver_ and _key pins_. It enables the use of a master key which can open multiple locks that have different regular keys. (See _Driver Pin_ and _Key Pin_.)
+* Master pin (or Master Wafer) - a third _pin_ (optional) that is added to a _pin stack_ between the _driver_ and _key pins_. It enables the use of a master key which can open multiple locks that have different regular keys. (See also _Driver Pin_ and _Key Pin_.)
 
-* Overset - when a _key pin_ is lifted so far so that it is obstructing the shear line, preventing the plug from turning. You pushed it up too far, and will typically require dropping the _pins_ and starting over.
+* Overset - when a _key pin_ is lifted so far so that it is obstructing the _shear line_, preventing the _plug_ from turning. You pushed it up too far, and will typically require dropping all the _pins_ and starting over.
 
 * Paracentric Keyway - A keyway where the _warding_ intrudes past the center of the keyway, making it impossible for a pick placed at the bottom of the keyway to lift the _pins_. You can have a keyway that is slightly paracentric, where a thin pick can sometimes bend its way around the warding, or heavily paracentric, where you need to pick from much higher in the keyway to avoid the _warding_. Very challenging _warding_ can make a lock almost pick-proof, although it also greatly increases the cost of manufacturing the lock and key.
 
-* Pin - usually a pin in the _pin stack_, one of _driver pin_ (or top pin), _key pin_ (or bottom pin), optional _master pin_ (or master wafer). But there can be other pins, like the cap pin (in some locks to prevent the cap on the back of the plug from coming unscrewed).
+* Pin - usually a pin in the _pin stack_, one of _driver pin_ (or top pin), _key pin_ (or bottom pin), or optional _master pin_ (or _master wafer_). But there can be other pins, like the cap pin (in some locks to prevent the cap on the back of the plug from coming unscrewed).
 
-* Pin Stack - the collection of a _key pin_, an optional _master pin_, a _driver pin_, and a spring.
+* Pin Stack - the collection of a _key pin_, zero or more _master pins_, a _driver pin_, and a spring.
 
-* Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the core and cylinder to include the _body_ and everything else.
+* Plug - the inner cylindrical part containing the keyway that can turn when the key is inserted. I sometimes hear this called the "core" or "cylinder", but others consider the _core_ and _cylinder_ to include the _body_ and everything else.
+
+* Security pin - usually a _driver pin_ that is modified to make picking harder. _Spools_ and _serrated pins_ are examples, but there can be other kinds too, like beveled pins, mushroom pins, "T" pins, etc.
 
 * Set - a _pin_ is "set" when the top of the _key pin_ is at the _shear line_ (and the bottom of the _driver pin_ is also at the shear line) so that the _plug_ turns a tiny bit, enough that it blocks the _key pin_ from being further raised. When the pick is lowered, the _key pin_ can drop, but the _driver pin_ stays above the shear line. Raising the _key pin_ again shouldn't seem "springy", and it will stop at the shear line again. (See _overset_.)
 
-* Shear line - the interface between the _plug_ and the _body_. When the lock is "locked", driver pins are positioned *in* the shear line, preventing the plug from turning.
+* Shear line - the interface between the _plug_ and the _body_. When the lock is "locked" with no key inserted, _driver pins_ are usually positioned *in* the shear line, preventing the plug from turning (although see _zero cut_).
 
 * Serrated Pin - a _driver pin_ (usually) that has grooves milled into it. This makes the lock harder to pick by giving clicks and _false sets_.
 
