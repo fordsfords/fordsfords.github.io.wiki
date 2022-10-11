@@ -32,15 +32,15 @@ I found these much later, but they give a good introduction:
 
 # Gages
 
-The thickness of tools. (mi = milli inch = thousandths inch)
-* .254 mm (10 mi) - very thin (not sure who sells, but I've seen them used)
-* .381 mm (15 mi) - thin Sparrows picks
-* .4 mm (15.7 mi) - thin Multipick
-* .5 mm (19.7 mi - thin-ish new Multipick thickness
-* .508 mm (20 mi) - thin-ish Sparrows picks
-* .559 mm (22 mi) - UHS hook
-* .6 mm (23.6 mi) - Multipick standard width
-* .635 mm (25 mi) - CI and Sparrows standard width
+The thickness of tools. (mil = thousandths of an inch)
+* .254 mm (10 mils) - very thin (not sure who sells, but I've seen them used)
+* .381 mm (15 mils) - thin Sparrows picks
+* .4 mm (15.7 mils) - thin Multipick
+* .5 mm (19.7 mils) - thin-ish new Multipick thickness
+* .508 mm (20 mils) - thin-ish Sparrows picks
+* .559 mm (22 mils) - UHS hook
+* .6 mm (23.6 mils) - Multipick standard width
+* .635 mm (25 mils) - CI and Sparrows standard width
 
 
 # Vocabulary
