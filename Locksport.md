@@ -158,7 +158,7 @@ My main hobby is software development. The problem with coding as a hobby is tha
 
 I got interested in lock picking when I was, maybe ... 14? 16? Somewhere in there. I discovered that many of the padlocks around then could be opened with a dental pick. They were "warded" Master locks, and required essentially zero skill to pick. I did some study of locks (mostly from the Worldbook Encyclopedia) and I kind of knew the general principles of picking more complex locks, but due to a lack of tools (and tool-making skill) and a lack of information, I never really progressed my skills.
 
-Fast 50-odd years. In the Spring of 2022, I "discovered" the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos) videos, and enjoyed them. Each one is short and sweet, and while he doesn't really have very many beginner's tutorials, my childhood experience gave me some good confidence that I could do it too. But who has time for a new hobby?
+Fast 50-odd years. In the Spring of 2022, I discovered the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos) videos, and enjoyed them. Each one is short and sweet, and while he doesn't really have any beginner tutorials, my childhood experience gave me some good confidence that I could do it too. But who has time for a new hobby? Not me.
 
 However, I had a feeling that my wife would also find the hobby interesting and fun. So I purchased CI's [Genisis set](https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick) and a nice [practice lock](https://covertinstruments.com/collections/training-gear/products/ci-practice-lock) for her as a surprise. And I was right - she saw its potential right away and is enjoying it. I said I would take the hobby up after I retire.
 
