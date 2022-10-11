@@ -156,15 +156,15 @@ Why lockpicking?
 
 My main hobby is software development. The problem with coding as a hobby is that it requires sustained focus, often for many hours straight. This is pretty much impossible when you have a full-time job, and you want to spend much of your non-working time with your family. So I probably won't really dive into my coding hobby until I retire.
 
-I got interested in lock picking when I was, maybe ... 14? 16? Somewhere in there. I discovered that many of the padlocks around then could be opened with a dental pick. They were "warded" Master locks, and required essentially zero skill to pick. I did some study of locks (mostly from the Worldbook Encyclopedia) and I kind of knew the general principles of picking more complex locks, but due to a lack of tools (and tool-making skill) and a lack of information, I never really progressed my skills.
+I got interested in lock picking when I was, maybe ... 14? 16? Somewhere in there. I discovered that many of the padlocks around then could be opened with a dental pick. They were "warded" Master locks, and required essentially zero skill to pick. I did some study of locks (mostly from the Worldbook Encyclopedia) and I kind of knew the general principles of picking more complex locks, but due to a lack of tools (and tool-making skills) and a lack of information, I never really progressed my skills.
 
-Fast 50-odd years. In the Spring of 2022, I discovered the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos) videos, and enjoyed them. Each one is short and sweet, and while he doesn't really have any beginner tutorials, my childhood experience gave me some good confidence that I could do it too. But who has time for a new hobby? Not me.
+Fast forward 50-ish years. In the Spring of 2022, I discovered the [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos) videos, and enjoyed them. Each one is short and sweet, and while he doesn't really have any beginner tutorials, my childhood experience gave me some good confidence that I could do it too. But who has time for a new hobby? Not me.
 
 However, I had a feeling that my wife would also find the hobby interesting and fun. So I purchased CI's [Genisis set](https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick) and a nice [practice lock](https://covertinstruments.com/collections/training-gear/products/ci-practice-lock) for her as a surprise. And I was right - she saw its potential right away and is enjoying it. I said I would take the hobby up after I retire.
 
 (pause for laughter)
 
-OK, that lasted about a week. Of course I started playing too (with my wife's encouragement) and of course I am putting more time into it than I probably should. But it's fun. It's a puzzle. Every lock is different, some are easy, some hard.
+OK, that lasted about a week. Of course I started playing too (with my wife's encouragement) and of course I am putting more time into it than I probably should. But it's fun. It's a puzzle. Every lock is different - some are easy, some hard.
 
 Lockpicking is something I can do when I have 10 minutes to spare. Or while watching TV. Or while setting in a Zoom meeting. I can do it while only barely paying attention to the lock. Granted, I probably won't open the lock if I'm not paying much attention, but sometimes I surprise myself.
 
