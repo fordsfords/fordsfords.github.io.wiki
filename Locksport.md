@@ -164,9 +164,9 @@ However, I had a feeling that my wife would also find the hobby interesting and 
 
 (pause for laughter)
 
-OK, that lasted about a week. Of course I started playing too (with my wife's encouragement) and of course I am putting more time into it than I probably should. But it's fun. It's a puzzle. Every lock is different, some are easy, other hard.
+OK, that lasted about a week. Of course I started playing too (with my wife's encouragement) and of course I am putting more time into it than I probably should. But it's fun. It's a puzzle. Every lock is different, some are easy, some hard.
 
-Lockpicking is something I can do when I have 10 minutes to spare. Or while watching TV. Or while setting in a Zoom meeting. I can do it while only paying half attention to the lock. Granted, I probably won't open the lock if I'm not paying much attention, but sometimes I surprise myself.
+Lockpicking is something I can do when I have 10 minutes to spare. Or while watching TV. Or while setting in a Zoom meeting. I can do it while only barely paying attention to the lock. Granted, I probably won't open the lock if I'm not paying much attention, but sometimes I surprise myself.
 
 It's also a multi-faceted hobby. Not only are there many different kinds of locks to learn to pick, you can also get into tool making, lock modifying, and who knows, maybe someday I'll become a YouTuber and make vidoes. (Not.)
 
