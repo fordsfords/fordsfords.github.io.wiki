@@ -106,7 +106,9 @@ The glossary below is tailored to the kind of lock-picking that my wife and I do
 
 By this, I do not mean tips for other people. There are TONS of learning resources for lock picking, and I'm not nearly good enough yet to contribute meaningfully to them. These tips are things that I tend to forget and need to remind myself of.
 
-* When a pin is "set", it should be difficult to raise it further. If you force it, you overset.
+* When a pin is "set", it should be difficult to raise it further. If you force it, you overset. ...
+* ... UNLESS it is a spool in a false set, in which case you *need* to raise it further to set it. Apparently, I will learn to tell the difference.
+  * I'm not sure, but I think that maybe a spool in a false set will exert more of a counter-rotational force than a properly set pin.
 
 
 # Organizations
