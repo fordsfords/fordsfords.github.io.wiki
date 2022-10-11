@@ -1,4 +1,5 @@
 My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.toool.us/lockpicking-laws.php) and [ethical](https://www.youtube.com/watch?v=IH0GXWQDk0Q).
+We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
 - [My Gear](#my-gear)
 - [How to Get Started](#how-to-get-started)
@@ -12,8 +13,6 @@ My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.tooo
 <sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
 
 # My Gear
-
-We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
 I started with CI's [Genisis set](https://covertinstruments.com/collections/lockpicks/products/genesis-lock-pick), designed by [LockPickingLawyer](https://www.youtube.com/c/lockpickinglawyer/videos), and a nice [practice lock](https://covertinstruments.com/collections/training-gear/products/ci-practice-lock). I've added his [top of keyway turning tools](https://covertinstruments.com/collections/lockpicks/products/top-of-the-key-way-turning-tools). I also got [UHS Hardware's pinning mat](https://www.uhs-hardware.com/account/orders/bcd79c4c1afb07e7c2d6587bbd05115d). I've gotten a variety of other picks, but my current favorite is [Sparrows' Monkey Paw](https://www.sparrowslockpicks.com/products/monkey-paw-classic-single-lock-pick). (Thanks [Lock Noob](https://www.youtube.com/watch?v=vA79ti-Z8Tc)!)
 
