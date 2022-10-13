@@ -1,57 +1,53 @@
-__TOC__
+# Table of contents
+
+- [New Pages](#new-pages)
+- [Local Editing](#local-editing)
+- [Github Desktop broken](#github-desktop-broken)
+- [Useful Resources](#useful-resources)
 
 
-== New Pages ==
+# New Pages
 
 There is a "New Page" button. Or can use the "make link to it first and click it" method.
 
-Needs to be changed to MediaWiki format before saving.
+In an earlier version of this page, I was using MediaWiki edit mode. But I've since moved away from it in favor of markdown. Why?
+1. I need to know markdown anyway for readme files, so using MediaWiki here doesn't decrease my cognitive load. If anything it keeps me in practice.
+1. The MediaWiki emulator had problems. I had them listed here, but I discovered another one that pushed me over the edge.
+
+I'll miss the automatic table of contents generator, but https://luciopaiva.com/markdown-toc/ is OK. 
 
 
-== Editing Existing pages ==
+# Local Editing
 
-Good news! It remembers that it's MediaWiki format.
-
-
-== Markup Differences ==
-
-The MediaWiki edit mode is not an ''exact'' implementation. Here are the differences:
-
-* '''Line Lengths''' - I think it needs to use very long lines for bullets to work right. I think paragraphs in general need to be long lines. Even now sometimes the paragraph spacing doesn't work right. For example, see [[Wiki-cheat-sheet#github-desktop-broken]], the paragraph starting, "In fact,". (Interestingly, the paragraph spacing is right in Preview, but not after save.)
-* '''Links''' - I have trouble using single square brackets for links. Sometimes it doesn't get it right and I have to switch to the html form.
-** Also, a bare URL is not automatically linkified. But putting the URL inside square brackets without a link text works, and uses the URL text as the link text. (I kind of wish MediaWiki did that.)
-* '''File Uploading''' - I used command-line git to add a file. Then used HTML link to point to it. It was a PDF file, but in stead of displaying it, it downloaded it. (Which is fine.)
-* '''Extra White Space''' - MediaWiki lets me add blank lines to add vertical white space. Not so much GitHub Wiki.
-
-== Local Editing ==
-
-<pre>
+````
 cd ~/Documents/GitHub
 git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
-</pre>
+````
 
 Make changes.
 
-<pre>
+````
 git add .
 git commit -m "message"
 git push
-</pre>
+````
 
 If you omit the '-m "message"' then it will pop you in an editor.
 
 To update with changes made from the web interface:
-<pre>
+````
 git pull
-</pre>
+````
 
-=== Github Desktop broken ===
+# Github Desktop broken
 
 Contrary to the doc, wiki's cannot be "cloned in desktop". But I was able to paste "x-github-client://openRepo/https://github.com/fordsfords/fordsfords.github.io.wiki" into the browser address bar and it seemed to work. But it didn't "fix" any of the issues below. The desktop app still needs to be de-focused and re-focused to refresh the screen and the repo still ends up in "other". Maybe the "clone in desktop" is disabled until the desktop is fixed?
 
 * Enter:
+````
   cd ~/Documents/GitHub
   git clone https://github.com/fordsfords/fordsfords.github.io.wiki.git
+````
 * Start github desktop and use "Add local repository".
 * Click "fetch". It doesn't say it is fetched.
 * Click some other application, then github desktop. That refreshes the screen. Now it says it is fetched. It still seems different -- when I show the list of local repos, it lists it under "other" instead of "fordsfords". I peeked in the .git directory and config to another repo and nothing looked different.
@@ -62,9 +58,9 @@ In fact, pretty much any action that interacts with the GitHub server doesn't ha
 
 Even worse: if exit the  desktop app and re-enter, it forgets information about the repo and you can't push to it any more.
 
-* [https://github.com/desktop/desktop/issues/2061]
-* [https://github.com/desktop/desktop/issues/3839]
+* https://github.com/desktop/desktop/issues/2061
+* https://github.com/desktop/desktop/issues/3839
 
-== Useful Resources ==
+# Useful Resources
 
-* [https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/]
+* https://grantwinney.com/5-things-you-can-do-with-a-locally-cloned-github-wiki/
