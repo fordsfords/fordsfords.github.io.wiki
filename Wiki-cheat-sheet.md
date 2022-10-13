@@ -1,5 +1,6 @@
 # Table of contents
 
+- [Edit Mode](#edit-mode)
 - [New Pages](#new-pages)
 - [Local Editing](#local-editing)
 - [Github Desktop broken](#github-desktop-broken)
@@ -8,15 +9,18 @@
 <sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
 
 
-# New Pages
-
-There is a "New Page" button. Or can use the "make link to it first and click it" method.
+# Edit Mode
 
 In an earlier version of this page, I was using MediaWiki edit mode. But I've since moved away from it in favor of markdown. Why?
 1. I need to know markdown anyway for readme files, so using MediaWiki here doesn't decrease my cognitive load. If anything it keeps me in practice.
 1. The MediaWiki emulator had problems. I had them listed here, but I discovered another one that pushed me over the edge.
 
 I'll miss the automatic table of contents generator, but https://luciopaiva.com/markdown-toc/ is OK. 
+
+
+# New Pages
+
+There is a "New Page" button. Or can use the "make link to it first and click it" method.
 
 
 # Local Editing
