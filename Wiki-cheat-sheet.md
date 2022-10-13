@@ -5,6 +5,8 @@
 - [Github Desktop broken](#github-desktop-broken)
 - [Useful Resources](#useful-resources)
 
+<sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
+
 
 # New Pages
 
