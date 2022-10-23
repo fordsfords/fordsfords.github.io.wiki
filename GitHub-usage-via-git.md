@@ -37,7 +37,7 @@ Resolving deltas: 100% (42/42), done.
 $ cd mon_demo
 ````
 
-# Modify, checkin
+# Modify, Commit
 ````
 $ vi README.md
 $ git status
@@ -80,6 +80,17 @@ remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
 To github.com:UltraMessaging/mon_demo.git
    cbe0ba9..d6bcf21  main -> main
 ````
+
+# Add New File, Remove Old File
+
+````
+$ mv lbm.sh lbm.sh.example
+$ vi lbm.sh.example
+$ git add lbm.sh.example
+$ git rm lbm.sh
+````
+
+If change mind and want the old lbm.sh back, use "get restore --staged lbm.sh".
 
 # Why?
 
