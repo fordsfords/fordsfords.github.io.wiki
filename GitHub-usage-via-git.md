@@ -1,6 +1,9 @@
-# Setup
 
-https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+# Thanks
+* https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+* https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/GitHub-SSH-Key-Setup-Config-Ubuntu-Linux
+
+# Setup
 
 ````
 $ cat ~/.ssh/id_rsa.pub
