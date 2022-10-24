@@ -5,11 +5,27 @@
 
 # Setup
 
+First need to get a newer version of "git" (so that "git init" has the "-b" flag, which I want).
+````
+$ sudo add-apt-repository ppa:git-core/ppa
+...
+$ sudo apt update
+...
+$ sudo apt install git
+...
+$ mkdir ~/GitHub
+$ cd ~/GitHub
+$ git config --global user.name "Steve Ford"
+$ git config --global user.email "sford@geeky-boy.com"
+````
+
+Now need to set up ssh connectivity between laptop and GitHub.
+
 ````
 $ cat ~/.ssh/id_rsa.pub
 ````
 
-Go to repo on GitHub. Pull down menu under user, "Settings". On right, "SSH and GPG keys". "New SSH Key". "Work laptop". "Authentication Key". Paste in public key. "Add SSH key".
+Go to repo on github.com. Pull down menu under user, "Settings". On right, "SSH and GPG keys". "New SSH Key". "Work laptop". "Authentication Key". Paste in public key. "Add SSH key".
 
 ````
 $ eval `ssh-agent`
@@ -19,12 +35,12 @@ Identity added: /home/sford/.ssh/id_rsa (sford)
 ...
 ````
 
+# Init New Repo
+
+Create it on github.com and then clone it. (Pull down "+" at top-right next to user avatar.) Be sure to check owner and public.
+
 # Clone
 ````
-$ mkdir ~/GitHub
-$ cd ~/GitHub
-$ git config --global user.name "Steve Ford"
-$ git config --global user.email "sford@geeky-boy.com"
 $ git clone git@github.com:UltraMessaging/mon_demo.git
 Cloning into 'mon_demo'...
 Warning: Permanently added the ECDSA host key for IP address '140.82.113.3' to the list of known hosts.
