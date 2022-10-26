@@ -108,6 +108,24 @@ $ git rm lbm.sh
 
 If change mind and want the old lbm.sh back, use "get restore --staged lbm.sh".
 
+# Branches
+
+Create new branch:
+````
+$ git branch test1
+$ git checkout test1
+Switched to branch 'test1'
+$ git --set-upstream origin test1
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+remote:
+remote: Create a pull request for 'test1' on GitHub by visiting:
+remote:      https://github.com/fordsfords/vti/pull/new/test1
+remote:
+To github.com:fordsfords/vti.git
+ * [new branch]      test1 -> test1
+branch 'test2' set up to track 'origin/test1'.
+````
+
 # Why?
 
 I've been a happy user of github desktop for some time. I like the GUI.
