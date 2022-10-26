@@ -137,7 +137,7 @@ Then restart it when done testing:
 sudo systemctl start firewalld
 </pre>
 
-It's also possible to disable it all-together:
+It's also possible to disable it altogether:
 <pre>
 sudo systemctl disable firewalld
 </pre>
