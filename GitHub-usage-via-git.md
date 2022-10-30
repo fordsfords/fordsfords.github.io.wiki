@@ -39,7 +39,8 @@ Identity added: /home/sford/.ssh/id_rsa (sford)
 
 Create it on github.com and then clone it. (Pull down "+" at top-right next to user avatar.) Be sure to check owner and public.
 
-# Clone
+# Clone a repo
+
 ````
 $ git clone git@github.com:UltraMessaging/mon_demo.git
 Cloning into 'mon_demo'...
@@ -54,6 +55,7 @@ $ cd mon_demo
 ````
 
 # Modify, Commit
+
 ````
 $ vi README.md
 $ git status
@@ -124,6 +126,27 @@ remote:
 To github.com:fordsfords/vti.git
  * [new branch]      test1 -> test1
 branch 'test2' set up to track 'origin/test1'.
+````
+
+Fetch a branch:
+
+````
+$ git fetch
+$ git checkout test3
+````
+
+# Merge parallel work
+
+Same branch (by somebody else):
+````
+$ git fetch
+$ git checkout test3  # if necessary
+$ git merge
+````
+
+Merge branches:
+````
+$ git merge test3
 ````
 
 # Why?
