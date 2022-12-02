@@ -17,6 +17,7 @@ $ mkdir ~/GitHub
 $ cd ~/GitHub
 $ git config --global user.name "Steve Ford"
 $ git config --global user.email "sford@geeky-boy.com"
+$ git config --global push.default simple
 ````
 
 Now need to set up ssh connectivity between laptop and GitHub.
