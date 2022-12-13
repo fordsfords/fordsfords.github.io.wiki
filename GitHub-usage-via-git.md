@@ -1,8 +1,4 @@
 
-# Thanks
-* https://docs.github.com/en/authentication/connecting-to-github-with-ssh
-* https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/GitHub-SSH-Key-Setup-Config-Ubuntu-Linux
-
 # Setup
 
 First need to get a newer version of "git" (so that "git init" has the "-b" flag, which I want).
@@ -161,3 +157,7 @@ As it happens, I've been irrationally embarrassed to have become so dependent on
 But I was never a great fan of git. It is unnecessarily complex for my purposes. But the GitHub's desktop app made it simple and avoided many rooky mistakes. Less to remember.
 
 But now it's broken, at least for my purposes. Rather than finding a usable hack (which I'm sure somebody has come up with), I think it's time for me to learn enough git to write a set of scripts to effectively create and maintain GitHub repos from the shell.
+
+# Thanks to
+* https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+* https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/GitHub-SSH-Key-Setup-Config-Ubuntu-Linux
