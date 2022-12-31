@@ -245,3 +245,24 @@ lspci | grep -i ethernet
 <pre>
 lscpu
 </pre>
+
+
+== Licensing Questions ==
+
+=== Npcap License and Wireshark ===
+
+When installing Wireshark, you have the option of also installing npcap. It gives a [licensing blurb](https://github.com/nmap/npcap/blob/master/LICENSE) which, as of 31-Dec-2022 says it is NOT openSource, and potentially requires purchase of a license. "The standard (free) version is usually limited to installation on five systems." But keep reading:
+
+"Copies of Npcap do not count toward the five copy, five computer, or
+five user limitations imposed by this section if they are installed
+and used solely in conjunction with any of the following software:
+
+o The Nmap Security Scanner, as distributed from https://nmap.org
+
+o The Wireshark network protocol analyzer, as distributed from
+  https://www.wireshark.org/
+  
+o Microsoft Defender for Identity, as distributed from
+  https://www.microsoft.com/en-us/microsoft-365/security/identity-defender"
+
+So Wireshark users, even corporate users, are OK to install npcap with Wireshark.
