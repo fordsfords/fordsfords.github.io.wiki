@@ -251,7 +251,7 @@ lscpu
 
 === Npcap License and Wireshark ===
 
-When installing Wireshark, you have the option of also installing npcap. It gives a [licensing blurb](https://github.com/nmap/npcap/blob/master/LICENSE) which, as of 31-Dec-2022 says it is NOT openSource, and potentially requires purchase of a license. "The standard (free) version is usually limited to installation on five systems." But keep reading:
+When installing Wireshark, you have the option of also installing npcap. It gives a [https://github.com/nmap/npcap/blob/master/LICENSE licensing blurb] which, as of 31-Dec-2022 says it is NOT openSource, and potentially requires purchase of a license. "The standard (free) version is usually limited to installation on five systems." But keep reading:
 
 "Copies of Npcap do not count toward the five copy, five computer, or
 five user limitations imposed by this section if they are installed
