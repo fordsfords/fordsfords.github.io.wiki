@@ -264,3 +264,10 @@ and used solely in conjunction with any of the following software:
 </blockquote>
 
 So Wireshark users, even corporate users, are OK to install npcap with Wireshark.
+
+== iptables ==
+
+
+* iptables -L -- list current tables.
+* iptables -F -- delete all rules.
+* iptables -A INPUT -p tcp --dport 12000 -j DROP -- Drop all incoming TCP packets with a destination port of 12000.
