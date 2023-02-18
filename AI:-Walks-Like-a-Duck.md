@@ -14,7 +14,7 @@ Many of the subfields of AI consist at least partially of simulating human chara
 
 At an implementation level, the answer is no. Human emotion is more than just neurons firing. There are chemical aspects, conscious thought, sub-conscious function (amygdala), and memories (especially "baggage").
 
-According to the duck test, if the net result is the same, then maybe those implementation details might be a [distinction without a difference](https://en.wikipedia.org/wiki/Distinction_without_a_difference).
+According to the duck test, if the net result is the same, then maybe those implementation details are a [distinction without a difference](https://en.wikipedia.org/wiki/Distinction_without_a_difference).
 
 But I'm not ready to take that step. Flight simulators are really really good at simulating the experience of flying. But they aren't flying. If we decide that emotions are an important characteristic for high moral status, then the implementation does matter. A statistical language model might do a good job of simulating emotions, but it's not the same as experiencing genuine emotion. 
 
