@@ -1,4 +1,4 @@
-I am wondering how close are we to being able to write an AI program that I would feel morally obligated to keep running.
+I am wondering: how close are we to being able to write an AI program that I would feel morally obligated to keep running?
 
 Parent article: [[AI: Moral Status]]
 
