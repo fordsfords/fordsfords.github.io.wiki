@@ -2,10 +2,12 @@ I am wondering how close are we to being able to write an AI program that I woul
 
 Parent article: [[AI: Moral Status]]
 
-In my opinion, one component to an AI having moral status is that it has consciousness. How close are we to creating a conscious AI?
+In my opinion, one component of an AI having moral status is that it has consciousness. But I have a problem with this measure: we don't know exactly what consciousness is. How can we figure out how to implement consciousness if we don't know what it is?
 
-There are several problems with trying to answer this question:
-1. We don't exactly know what consciousness is. We know that humans are conscious. We know that higher order animals have varying levels of consciousness. I.e. it is a continuum with Humans having the most complex level of conscious thinking. But until we understand what consciousness really is, how can we hope to write code to implement it?
-2. We are already doing a pretty good job of simulating the behavior of conscious thought. I consider ChatGPT as being very good at behaving as though it has conscious thought. If we have AIs that create a very believable simulation of conscious thought, how will we know if/when AI actually achieves it?
-3. Then again, if a simulation of consciousness is indistinguishable from actual consciousness, is it a distinction without a difference? I think there are still important differences. If I create a mechanical duck that fools everybody into thinking that it eats grain, digests, and defecates, do we say that it is really eating, digesting, and defecating? Not when I open it up and reveal that the grain is just stored and the feces were pre-loaded before the demo. No matter how convincing an AI is, we shouldn't assume it is unless we understand what consciousness is and can demonstrate that the AI is actually implementing it, acting like it.)
-4. If an AI's creator claims that they implemented consciousness but refuses to show the details, and if their demo is very convincing, do we have a duty to assume that it is? Or is it an example of an extraordinary claim requiring extraordinary evidence?
+I think some people are concerned that we might *accidentally* make a conscious AI and not realize it. I'm skeptical about this; I suspect we would have to program it intentionally, although without knowing what consciousness is, I can't really argue in favor of that opinion.
+
+I think consciousness is another continuum. Without nitpicking definitions, I think most people would agree that apes and dolphins are conscious. Dogs and cats too. Are mice? Less so. Ants? Yeah, a little. Trees? Some research suggests that trees have non-zero consciousness. Amoebas? You would have to really stretch the definition of consciousness.
+
+The degree of moral status we give to an entity depends partly on that entity's degree of consciousness. Do we have a moral obligation to apes and dolphins? Yes, although arguably with fewer obligations than to other humans. As we slide down the consciousness scale, our moral obligations tend to decrease.
+
+One concern I have about AIs is that we will apply a binary "yes/no" measure of consciousness to them, where they only get a "yes" if they have near-human consciousness. But an AI with, say, dog-level consciousness will just be considered a glorified game of pong, with no moral status at all.
