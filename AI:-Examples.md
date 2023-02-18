@@ -1,0 +1,9 @@
+I have been thinking a lot about AI recently.
+
+Parent article: [[AI: Thinking]]
+
+I read somewhere that your chatbot transcripts are like your dreams - you are the only one who finds them interesting.
+
+So with that caveat, here are some transcripts I find interesting.
+
+* [[AI: Zork]]
