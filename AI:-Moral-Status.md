@@ -1,4 +1,9 @@
-I am wondering how close are we to being able to write an AI program that I would feel morally obligated to keep running.
+I've been thinking a lot about AI recently.
+
+Parent article: [[AI: Thinking]]
+
+One of the most pressing questions in my mind is:
+how close are we to being able to write an AI program that I would feel morally obligated to keep running?
 
 I take that line apart a little bit in [[AI: My Morals]].
 
@@ -13,8 +18,8 @@ What about the AI "hosts" in the HBO series, "WestWorld?" One premise of the sho
 It seems obvious that WestWorld host robots deserve the same status as humans, because they are, in essence, human. But what about AIs that are less human-like? How will we decide when an AI program crosses the line?
 
 I tried to come up with a list of characteristics that an AI should be considered:
-* [[AI: Conscious]]
-* [[AI: Sentient]]
+* [[AI: Consciousness]]
+* [[AI: Sentience]]
 * [[AI: Independent Thought]]
 * [[AI: Sense of Time]]
 * [[AI: Anticipate the Future]]
