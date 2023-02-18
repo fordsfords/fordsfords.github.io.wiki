@@ -2,7 +2,7 @@ I am wondering how close are we to being able to write an AI program that I woul
 
 I take that line apart a little bit in [[AI: My Morals]].
 
-Basically, my question boils down to one of "moral status", i.e. is the AI worthy of moral consideration? Almost everybody would agree that a rock has no moral status. I can do what I want to the rock without being immoral towards the rock. Plants have some moral status - we should not harm plants without having a reason. Animals have more moral status, especially those with complex brains. Moral status is a continuum.
+Basically, my question boils down to one of "[moral status](https://www.cambridge.org/core/books/theory-of-bioethics/moral-status/0A0B4D7E1829D937C91CB456E5B27925#A-sec-32)", i.e. is the AI worthy of moral consideration? Almost everybody would agree that a rock has no moral status. I can do what I want to the rock without being immoral towards the rock. Plants have some moral status - we should not harm plants without having a reason. Animals have more moral status, especially those with complex brains. Moral status is a continuum.
 
 Moral status does not imply any specific moral rules should be applied. For example, saying a pig has moral status does not necessarily mean that humans have a moral obligation not to kill a pig. It simply means that morals must be considered and applied when dealing with a pig. For example, for many people, it is morally acceptable to kill pigs for food, but while alive, pigs should be treated humanely.
 
