@@ -1,6 +1,10 @@
-I played with Dr. Eliza in the 1970s. I thought it was cute and kind of fun, but I was at no risk of accidentally thinking I was talking to a person. Even though I didn't see the code, I could imagine what it might look like. In the 80s I even implemented a little Markov chain program to generate gibberish that looked *almost* like real text. And I saw more "poetry" written by more-complicated Markov-style code that was entertaining, but not mind-bending.
+I've been thinking a lot about AI recently.
 
-Then I played ChatGPT. And ... wow.
+Parent article: [[AI: Thinking]].
+
+I played with Dr. Eliza in the 1970s. I thought it was cute and kind of fun, but I was at no risk of accidentally thinking I was talking to a person. Even though I didn't see the code, I could imagine what it might look like. In the 80s I even implemented a little Markov chain program to generate gibberish that looked *almost* like real text. And I saw "poetry" written by more-complicated Markov-style code that was entertaining, but not mind-bending.
+
+Then I played with ChatGPT, and ... wow.
 
 The thing that I'm having the most trouble with is the degree to which it seems to *understand* what I'm saying. The very (VERY) limited reading I've done suggests that it is all statistical in nature. I.e. it simply generates the most likely series of words in response to a statistical analysis of the input prompts compared to its training data. But I still can't see how that can do that good a job of simulating a  conceptual understanding of my prompts. At least, I assume it is simulating a conceptual understanding. Maybe there is some kind of abstraction engine in there that converts my prompts into abstract concepts, and the statistical analysis is done on a concept basis?
 
