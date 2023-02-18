@@ -2,7 +2,7 @@ I am wondering how close are we to being able to write an AI program that I woul
 
 Parent article: [[AI: Moral Status]]
 
-In my opinion, one component to an AI having moral worth is that it has consciousness. How close are we to creating a conscious AI?
+In my opinion, one component to an AI having moral status is that it has consciousness. How close are we to creating a conscious AI?
 
 There are several problems with trying to answer this question:
 1. We don't exactly know what consciousness is. We know that humans are conscious. We know that higher order animals have varying levels of consciousness. I.e. it is a continuum with Humans having the most complex level of conscious thinking. But until we understand what consciousness really is, how can we hope to write code to implement it?
