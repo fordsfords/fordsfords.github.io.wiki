@@ -25,7 +25,7 @@ But this still poses three big problems:
 
 Finally, I am saying that implementation matters. A simulation is fundamentally different from the real thing. But who do we trust to interpret the implementation? The software designers? OpenAI is not revealing details of their implementation. They say (frequently) that ChatGPT is not conscious, does not have independent thought, and does not experience emotion. But they are a business and aren't willing to reveal their secret sauce. What if the secret sauce were an implementation of real emotion, and they just don't want to enter the quagmire of regulation if that were revealed?
 
-But what about the converse? What about an AI that is trying to convince humans that it has emotions when it really doesn't?
+And what about the converse? What about an AI that is trying to convince humans that it has emotions when it really doesn't?
 Think the movie [Ex Machina](https://en.wikipedia.org/wiki/Ex_Machina_(film)). Heck, you don't need science fiction to illustrate this; just look at the [chat transcript from Google's LaMDA](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)! This AI was trying its very best to convince people that it is a person, just like you and me.
 
 ````
