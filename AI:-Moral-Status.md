@@ -12,7 +12,12 @@ What about the AI "hosts" in the HBO series, "WestWorld?" One premise of the sho
 
 It seems obvious that WestWorld host robots deserve the same status as humans, because they are, in essence, human. But what about AIs that are less human-like? How will we decide when an AI program crosses the line?
 
-I tried to come up with a list of characteristics that an AI should be measured against:
+I tried to come up with a list of characteristics that an AI should be considered:
+* [[AI: Conscious]]
+* [[AI: Sentient]]
 * [[AI: Independent Thought]]
 * [[AI: Sense of Time]]
 * [[AI: Anticipate the Future]]
+* [[AI: Desire to Exist]]
+
+I don't have any answers. I would love to say that I can't define the criteria for moral status, but I'll know it when I see it. Unfortunately, we are already in the realm of [[AI: Walks Like a Duck]]. One of my fears is that we'll cross that line and not know it.
