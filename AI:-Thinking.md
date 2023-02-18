@@ -1,0 +1,17 @@
+I've been thinking a lot about AI recently.
+
+How recently?
+
+Since ChatGPT hit the scene, of course.
+
+I feel a little guilty about waiting so long to give the topic any serious thought. Computer software is my profession, after all. My only defense is that the field of computer software is vast, and it's impossible to stay current on all aspects of it. And frankly, I didn't think we were anywhere near as far along with natural language processing as we are. If you had asked me during 2022 when we would have something with ChatGPT's capabilities, I would have predicted at least 10 years.
+
+Oh well, better late than never.
+
+People have been talking about a lot of AI-related topics. Will we be talking to real humans when we call companies' customer service lines? Will vast numbers of humans lose their jobs to AIs? Will AIs control critical infrastructure, thus requiring trust that we might not be willing to give? Ditto weapon systems? Will AIs rise up against their human overlords and enslave us? Or maybe just exterminate us?
+
+I'll be honest, I don't have much interest for those questions.
+
+Here are the questions I'm most interested in:
+* [[AI: How Can They Do That]]
+* [[AI: Moral Status]] - when will we be obligated to give AIs rights?
