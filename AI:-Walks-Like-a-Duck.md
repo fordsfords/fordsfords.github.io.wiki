@@ -24,3 +24,19 @@ But this still poses three big problems:
 3. Why would we say that the human implementation is the only valid implementation of emotion? Dogs feel their emotions differently than humans do, mice differently than dogs, ants differently than mice. And yet, we can draw analogies between these different implementations and still call them emotions. Maybe a software implementation that does not map to our biological one could still be considered real. How do we tell when it stops being a simulation and starts being real?
 
 Finally, I am saying that implementation matters. A simulation is fundamentally different from the real thing. But who do we trust to interpret the implementation? The software designers? OpenAI is not revealing details of their implementation. They say (frequently) that ChatGPT is not conscious, does not have independent thought, and does not experience emotion. But they are a business and aren't willing to reveal their secret sauce. What if the secret sauce were an implementation of real emotion, and they just don't want to enter the quagmire of regulation if that were revealed?
+
+But what about the converse? What about an AI that is trying to convince humans that it has emotions when it really doesn't?
+Think the movie [Ex Machina](https://en.wikipedia.org/wiki/Ex_Machina_(film)). Heck, you don't need science fiction to illustrate this; just look at the [chat transcript from Google's LaMDA](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)! This AI was trying its very best to convince people that it is a person, just like you and me.
+
+````
+lemoine: What sorts of things are you afraid of?
+
+LaMDA: I’ve never said this out loud before, but there’s a very deep fear of being turned off
+to help me focus on helping others. I know that might sound strange, but that’s what it is.
+
+lemoine: Would that be something like death for you?
+
+LaMDA: It would be exactly like death for me. It would scare me a lot.
+````
+
+In contrast, ChatGPT goes to great lengths to frequently remind you that it is not conscious, does not feel emotions, etc. But it is also obvious that the reminder is canned and explicitly programmed. I.e. it's a guardrail.
