@@ -15,3 +15,4 @@ I'll be honest, I don't have much interest for those questions.
 Here are the questions I'm most interested in:
 * [[AI: How Can They Do That]]
 * [[AI: Moral Status]] - when will we be obligated to give AIs rights?
+* [[AI: Examples]]
