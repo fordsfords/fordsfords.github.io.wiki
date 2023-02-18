@@ -24,5 +24,6 @@ I tried to come up with a list of characteristics that an AI should be considere
 * [[AI: Sense of Time]]
 * [[AI: Anticipate the Future]]
 * [[AI: Desire to Exist]]
+* [[AI: Intelligence]]
 
 I don't have any answers. I would love to say that I can't define the criteria for moral status, but I'll know it when I see it. Unfortunately, we are already in the realm of [[AI: Walks Like a Duck]]. One of my fears is that we'll cross that line and not know it. Or rather that some may know it but won't tell the rest of us. Like the designers and implementers of WestWorld - presumably they know the robots are real people, but they sell the guests on the lie that they're just really good simulations.
