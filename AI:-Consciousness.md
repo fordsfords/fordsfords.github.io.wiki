@@ -1,6 +1,6 @@
 I am wondering how close are we to being able to write an AI program that I would feel morally obligated to keep running.
 
-Parent article: [[AI: Moral Worth]]
+Parent article: [[AI: Moral Status]]
 
 In my opinion, one component to an AI having moral worth is that it has consciousness. How close are we to creating a conscious AI?
 
