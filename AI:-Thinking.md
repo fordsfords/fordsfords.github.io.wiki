@@ -14,7 +14,7 @@ People have been talking about a lot of AI-related topics. Will we be talking to
 
 I'll be honest, I don't have much interest for those questions.
 
-Here are the questions I'm most interested in:
+Here are the topics I'm most interested in:
 * [[AI: How Can They Do That]]
 * [[AI: Moral Status]] - when will we be obligated to give AIs rights?
 * [[AI: Examples]]
