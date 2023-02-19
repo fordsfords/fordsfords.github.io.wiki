@@ -18,3 +18,4 @@ Here are the topics I'm most interested in:
 * [[AI: How Can They Do That]]
 * [[AI: Moral Status]] - when will we be obligated to give AIs rights?
 * [[AI: Examples]]
+* [[AI: Are We Closer Than We Are Being Told]]
