@@ -7,4 +7,4 @@ I read somewhere that your chatbot transcripts are like your dreams - you are th
 So with that caveat, here are some transcripts I find interesting.
 
 * [[AI: Zork]]
-* [[AI: Play at Questions]]
+* [[AI: Play at Questions]] - not very insightful but I got a chuckle.
