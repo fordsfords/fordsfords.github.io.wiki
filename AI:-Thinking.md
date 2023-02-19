@@ -4,6 +4,8 @@ How recently?
 
 Since ChatGPT hit the scene, of course.
 
+DANGER, WILL ROBINSON: [[AI: I Don't Know What I'm Talking About]]!
+
 I feel a little guilty about waiting so long to give the topic any serious thought. Computer software is my profession, after all. My only defense is that the field of computer software is vast, and it's impossible to stay current on all aspects of it. And frankly, I didn't think we were anywhere near as far along with natural language processing as we are. If you had asked me in November of 2022 when we would have an AI that could conduct a natural and fluent conversation with a human, I would have predicted at least 10 years.
 
 Oh well, better late than never.
