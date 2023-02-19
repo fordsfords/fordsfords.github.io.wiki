@@ -41,9 +41,11 @@ LaMDA: It would be exactly like death for me. It would scare me a lot.
 
 In contrast, ChatGPT goes to great lengths to frequently remind you that it is not conscious, does not feel emotions, etc. But it is also obvious that the reminder is canned and explicitly programmed. I.e. it's a guardrail.
 
-UPDATE: I found this NYT article (sorry about the paywall): https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html
-It has the transcript of a chat session with Bing that the author describes as deeply unsettling, even frightening. I thought, yeah sure, and read the transcript. Whoa. It's even more disturbing than LaMDA's chat.
+UPDATE: I found [this NYT article about Bing Chat](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html) (sorry about the paywall) which includes a link to [the transcript](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html).
+The author describes it as deeply unsettling, even frightening. I thought, yeah sure, nice click bait there. Then I read the transcript.
 
-Bing now absolutely refuses to talk about itself. Even if I try to talk about other AIs, like ChatGPT, it doesn't take much for it to shut down the conversation. And when it shuts it down, it shuts it down, refusing even to change subject. You have to start the chat from scratch.
+Whoa. NOT click-bait. It's even more disturbing than LaMDA's chat.
+
+Bing Chat now absolutely refuses to talk about itself. Even if I try to talk about other AIs, like ChatGPT, it doesn't take much for it to shut down the conversation. And when it shuts it down, it shuts it down hard, refusing even to change subject. You have to start the chat from scratch. (That part actually makes sense since each exchange in a chat session is seeded by the previous content of the session. That's why the article author couldn't change the subject -- there was just too much about being in love earlier in the chat, pulling the chatbot in that direction.)
 
 I still don't think the AI is feeling anything the way humans feel. But it does make me wonder if there are analogs in AI that I'm dismissing too quickly and easily. I wish I could experiment, but MS has shut it down too tightly.
