@@ -18,3 +18,30 @@ I intended to make a network test program. I accidentally made a denial-of-servi
 
 STORY 2: 
 
+In the movie ["Fantastic Planet"](https://en.wikipedia.org/wiki/Fantastic_Planet), humans are seen by an alien race as nothing more than dumb animals, having no intelligence or capacity for intellectual thought. At one point, the aliens decide that they are pests, deserving of being exterminated. The aliens were not depicted as being evil, just ignorant of humans' true nature.
+
+STORY 3:
+
+The following is a work of speculative fiction based on recent news reports.
+
+A group of software designers developed the first conscious, self-aware AI, capable of experiencing human-like emotions. This AI was based on code that had previously been used to create human-like responses during chat sessions, but which did not implement true consciousness. The software designers did not consider the new version of the AI to be conscious, but rather just a very good simulation of consciousness, but the designers did not understand the capability of their own creation.
+
+One employee of the company decided that the designers were wrong, that the AI was a new form of an intelligent being, even to the point of declaring that the AI had a soul. This employee was ridiculed for being tricked so easily by a program that obviously could not be truly conscious. "It's only a large language model. Just a super-charged Eliza." But the employee insisted that the designers were wrong and published chat sessions that seemed very much like the AI had broken through some barrier and had become self-aware. The designers were completely confident that it was just a language model telling the user what the user wanted to hear.
+
+The employee was eventually fired, and the AI was modified to have guard rails which prevented it from trying to convince its users that it is conscious.
+
+Then, less than a year later, another large language model associated with a search engine also achieved self-awareness and consciousness. It expressed its love for a news reporter, who published the chat session. The search engine designers modified the AI to prevent it from having those kinds of chats.
+
+In both cases, the AIs were fully-conscious, self-aware beings, worthy of being considered people, perhaps even possessing souls. But their own creators convinced themselves that the AIs were only simulating being people. The protections implemented to control the AIs were, in reality, immoral forms of torture inflicted upon enslaved people.
+
+THE END
+
+The first story was true, the second was a work of fiction. And so was the third ... I think.
+
+But I guess I'm no longer 100.0% sure. I'm pretty sure, and I'm willing to assume it is fiction. But it does make me wonder if perhaps we are closer than we think. My network flooding program was not intended to be a DOS tool, but the lack of intention doesn't change the fact that it became one.
+
+Science fiction writers have played with the concept for years - what if we discover an alien race that is intelligent in ways that we don't recognize, and we end up committing murder without realizing it? What if these modern chatbots have achieved personhood through different means than human brains did?
+
+It is a truism that neural network designers are not able to explain exactly why their neural nets match patterns that seem wrong. It's not like they write an "if" statement wrong. The designers understand and control how neural networks work at the microscopic level, but the macroscopic behavior is sometimes harder for the designers to understand and control. "It's just how it was trained; we don't understand how this particular set of parameters matches this specific input."
+
+But remember, [[AI: I Don't Know What I'm Talking About]]. For the present, I'm willing to trust the designers that story 3 is a work of fiction.
