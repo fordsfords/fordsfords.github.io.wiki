@@ -20,4 +20,4 @@ The good news: I'm confident that I could achieve that knowledge (or at least ap
 
 The bad news: I'm just not that interested. Despite the tremendous advancements in the field, I don't find the profession appealing. Maybe it's like learning how magic tricks are done - it takes away some of that magic to know it. I don't have the time to study the field, and even if I did, there are other things I would rather do.
 
-So I'll have to live on in relative ignorance of how ChatGPT can do what it does.
+So I'll have to live on in relative ignorance of how ChatGPT can do what it does. Or, who knows? Maybe I'll try to make time for [some AI learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ).
