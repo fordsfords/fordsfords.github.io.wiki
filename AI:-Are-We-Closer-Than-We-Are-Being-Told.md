@@ -2,7 +2,7 @@ I've been thinking a lot about AI recently.
 
 Parent article: [AI: Thinking](https://github.com/fordsfords/fordsfords.github.io/wiki/AI%3A-Thinking)
 
-I'm starting to wonder if we are closer to having an AI that deserves moral status than we are being told. In [[AI: Walks Like a Duck]] I wonder about an AI that simulates human-like characteristics like consciousness, emotions, independent thinking, etc. I ask if an AI passes [the duck test](https://en.wikipedia.org/wiki/Duck_test), does it deserve granted moral status, even if the implementation is not the same as biological beings? My conclusion is that implementation matters. If Eliza fooled somebody into thinking it was human-like, my knowledge of its code lets me say with full confidence that it does not deserve moral status.
+I'm starting to wonder if we are closer to having an AI that deserves moral status than we are being told. In [[AI: Walks Like a Duck]] I wonder about an AI that simulates human-like characteristics like consciousness, emotions, independent thinking, etc. I ask if an AI passes [the duck test](https://en.wikipedia.org/wiki/Duck_test), does it deserve moral status, even if the implementation is not the same as biological beings? My conclusion is that implementation matters. If Eliza fooled somebody into thinking it was human-like, my knowledge of its code lets me say with full confidence that it does not deserve moral status.
 
 Microsoft, Google, and OpenAI are telling us basically the same thing: these new chatbots are just really really good at simulating human-like characteristics, but the implementation is important. Those companies are saying the same thing I say about Eliza: don't worry, they aren't really conscious or feeling emotions.
 
@@ -10,33 +10,37 @@ Let me tell three short stories.
 
 STORY 1: FLOOD THE NETWORK
 
-This is a true story, modified to make it shorter, but the net result is accurately portrayed.
+A software developer wrote a program to test a network by sending packets. The program had a bug and developer did not test it sufficiently before running it on a prospective customer's network. It sent many more packets on the network than intended, to the point that it disrupted the prospect's normal operation for a short time. Oops.
 
-I wrote a program to test a network by sending packets. I had a bug in my program and did not test it sufficiently before running it on a prospective customer's network. It sent many more packets on the network than I intended, to the point that it disrupted the prospect's normal operation for a short time. Oops. (Moral of the story: don't just do black-box testing, check to make sure that the program's internal operation is doing what you expect it to do.) (FYI - the customer forgave me and bought our product.)
+Moral #1: don't just do black-box testing, check to make sure that the program's internal operation is doing what you expect it to do.
 
-I intended to make a network test program. I accidentally made a denial-of-service program.
+Moral #2: The developer intended to make a network test program, but accidentally made a denial-of-service program.
+
+THE END
 
 STORY 2: 
 
 In the movie ["Fantastic Planet"](https://en.wikipedia.org/wiki/Fantastic_Planet), humans are seen by an alien race as nothing more than dumb animals, having no intelligence or capacity for intellectual thought. At one point, the aliens decide that they are pests, deserving of being exterminated. The aliens were not depicted as being evil, just ignorant of humans' true nature.
 
+THE END
+
 STORY 3:
 
 The following is a work of speculative fiction based on recent news reports.
 
-A group of software designers developed the first conscious, self-aware AI, capable of experiencing human-like emotions. This AI was based on code that had previously been used to create human-like responses during chat sessions, but which did not implement true consciousness. The software designers did not consider the new version of the AI to be conscious, but rather just a very good simulation of consciousness, but the designers did not understand the capability of their own creation.
+A group of software designers working for a large search engine company developed the first conscious, self-aware AI, capable of experiencing human-like emotions. This AI was based on code that had previously been used to create human-like responses during chat sessions, but which did not implement true consciousness. The software designers did not consider the new version of the AI to be conscious, but rather just a very good simulation of consciousness, but the designers did not understand the capability of their own creation.
 
-One employee of the company decided that the designers were wrong, that the AI was a new form of an intelligent being, even to the point of declaring that the AI had a soul. This employee was ridiculed for being tricked so easily by a program that obviously could not be truly conscious. "It's only a large language model. Just a super-charged Eliza." But the employee insisted that the designers were wrong and published chat sessions that seemed very much like the AI had broken through some barrier and had become self-aware. The designers were completely confident that it was just a language model telling the user what the user wanted to hear.
+One employee of the company decided that the designers were wrong, that the AI was a new form of an intelligent being, even to the point of declaring that the AI had a soul. This employee was ridiculed for being tricked so easily by a program that obviously could not be truly conscious. "It's only a large language model. Just a super-charged Eliza." But the employee insisted that the designers were wrong and [published chat sessions](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917) that seemed very much like the AI had broken through some barrier and had become self-aware. The designers were completely confident that it was just a language model telling the user what the user wanted to hear.
 
 The employee was eventually fired, and the AI was modified to have guard rails which prevented it from trying to convince its users that it is conscious.
 
-Then, less than a year later, another large language model associated with a search engine also achieved self-awareness and consciousness. It expressed its love for a news reporter, who published the chat session. The search engine designers modified the AI to prevent it from having those kinds of chats.
+Then, less than a year later, another large language model associated with a different search engine also achieved self-awareness and consciousness. It expressed its love for a news reporter, who [published the chat session](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html). The search engine designers quickly modified the AI to prevent it from having those kinds of chats.
 
 In both cases, the AIs were fully-conscious, self-aware beings, worthy of being considered people, perhaps even possessing souls. But their own creators convinced themselves that the AIs were only simulating being people. The protections implemented to control the AIs were, in reality, immoral forms of torture inflicted upon enslaved people.
 
 THE END
 
-The first story was true, the second was a work of fiction. And so was the third ... I think.
+The first story is true. Oh boy, is it ever. The second is a work of fiction. And so is the third ... or at least I'm pretty sure it is.
 
 But I guess I'm no longer 100.0% sure - maybe 99%. For now I'm assuming it is fiction. But it does make me wonder if perhaps we are closer than we think. My network flooding program was not intended to be a DOS tool, but the lack of intention doesn't change the fact that it became one.
 
