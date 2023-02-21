@@ -15,3 +15,5 @@ But I don't want to overly constrain the definition of independent thought. Dogs
 In a way, it is already doing this. A chat session is fed back into ChatGPT each time you add a prompt to it. So the software re-reads both your earlier prompts and its own responses. But it's still in response to the user's action of entering a new prompt. It's not an independent operation happening in real time. I.e. you won't see ChatGPT sit there for a while and then pop up with something like, "Hello? Did I upset you? Is that why you went quite? I upset you, didn't I? I'm always doing that. Ugh! I hate myself."
 
 But again, I don't really know what I'm talking about. Could a ChatGPT developer implement a feedback loop and a real-time clock and make the beginnings of independent thought?
+
+I'm not sure that independent thought is sufficient to elevate an AI to deserving moral status. But I'm leaning towards thinking it is a necessary component.
