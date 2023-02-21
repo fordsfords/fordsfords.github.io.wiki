@@ -8,7 +8,7 @@ Microsoft, Google, and OpenAI are telling us basically the same thing: these new
 
 Let me tell three short stories.
 
-STORY 1: FLOOD THE NETWORK
+**STORY 1: FLOOD THE NETWORK**
 
 A software developer wrote a program to test a network by sending packets. The program had a bug and developer did not test it sufficiently before running it on a prospective customer's network. It sent many more packets on the network than intended, to the point that it disrupted the prospect's normal operation for a short time. Oops.
 
@@ -18,13 +18,13 @@ Moral #2: The developer intended to make a network test program, but accidentall
 
 THE END
 
-STORY 2: 
+**STORY 2: FANTASTIC PLANET**
 
 In the movie ["Fantastic Planet"](https://en.wikipedia.org/wiki/Fantastic_Planet), humans are seen by an alien race as nothing more than dumb animals, having no intelligence or capacity for intellectual thought. At one point, the aliens decide that they are pests, deserving of being exterminated. The aliens were not depicted as being evil, just ignorant of humans' true nature.
 
 THE END
 
-STORY 3:
+**STORY 3: FANTASTIC CHAT**
 
 The following is a work of speculative fiction based on recent news reports.
 
