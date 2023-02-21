@@ -16,8 +16,7 @@ In my younger years, I had the ego to assume that my ill-informed opinions were 
 
 But I still form them. I can't help it.
 
-So I decided to put them here as a record of where my thoughts started. Maybe I'll actually do some reading and studying, and we can all have a laugh at how naive I was back in 2023.
+Chances are I'll lose interest in AI until the next big think gets everybody all excited. And these articles will just be an embarrassment to me.
 
-Or not. Chances are I'll lose interest in AI until the next big think gets everybody all excited. And these articles will just be an embarrassment to me.
-
+Or, who knows? Maybe I'll try to make time for [some AI learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ).
 We'll see.
