@@ -38,10 +38,10 @@ THE END
 
 The first story was true, the second was a work of fiction. And so was the third ... I think.
 
-But I guess I'm no longer 100.0% sure. I'm pretty sure, and I'm willing to assume it is fiction. But it does make me wonder if perhaps we are closer than we think. My network flooding program was not intended to be a DOS tool, but the lack of intention doesn't change the fact that it became one.
+But I guess I'm no longer 100.0% sure - maybe 99%. For now I'm assuming it is fiction. But it does make me wonder if perhaps we are closer than we think. My network flooding program was not intended to be a DOS tool, but the lack of intention doesn't change the fact that it became one.
 
 Science fiction writers have played with the concept for years - what if we discover an alien race that is intelligent in ways that we don't recognize, and we end up committing murder without realizing it? What if these modern chatbots have achieved personhood through different means than human brains did?
 
-It is a truism that neural network designers are not able to explain exactly why their neural nets match patterns that seem wrong. It's not like they write an "if" statement wrong. The designers understand and control how neural networks work at the microscopic level, but the macroscopic behavior is sometimes harder for the designers to understand and control. "It's just how it was trained; we don't understand how this particular set of parameters matches this specific input."
+It is a truism that neural network designers are not able to explain exactly why their neural nets match patterns that seem wrong. It's not like they wrote an "if" statement wrong. The designers understand and control how neural networks work at the microscopic level, but the macroscopic behavior is sometimes harder for the designers to understand and control, especially if the training datasets are large. "It's just how it was trained; we don't understand how this particular set of parameters matches this specific input." Journalists have interpreted this to mean that AI designers don't know how their own creations work, but that is a huge overstatement.
 
-But remember, [[AI: I Don't Know What I'm Talking About]]. For the present, I'm willing to trust the designers that story 3 is a work of fiction.
+But remember, [[AI: I Don't Know What I'm Talking About]]. For the present, I'm willing to trust the designers that story 3 is a work of fiction. And I'll try to make time for [some AI learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ).
