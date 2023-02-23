@@ -51,6 +51,8 @@ Then again, it did a so-so job of keeping track of the pong score (it didn't cou
 
 I'll have to devise a game where it makes a multi-step plan and see if it carries it out.
 
+UPDATE: I did and it did. See [[AI: Treasure Hunt]].
+
 
 # Full Transcript
 
