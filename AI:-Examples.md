@@ -9,4 +9,5 @@ So with that caveat, here are some transcripts I find interesting.
 * [[AI: Zork]]
 * [[AI: Play at Questions]] - not very insightful but I got a chuckle.
 * [[AI: Play some Games]] - some insight.
+* [[AI: Explore some Guardrails]]
 
