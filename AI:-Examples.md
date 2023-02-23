@@ -10,4 +10,4 @@ So with that caveat, here are some transcripts I find interesting.
 * [[AI: Play at Questions]] - not very insightful but I got a chuckle.
 * [[AI: Play some Games]] - some insight.
 * [[AI: Explore some Guardrails]] - also questions about questions.
-
+* [[AI: Treasure Hunt]] - also making and remembering a plan.
