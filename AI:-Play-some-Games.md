@@ -21,7 +21,9 @@ One funny thing:
 ````
 Human: You found me! You win!
 
-Chat: Congratulations on finding you! But as an AI language model, I don't have the capability to win or lose. However, I'm glad that you had fun playing the game with me. If you have any other questions or tasks, feel free to ask!
+Chat: Congratulations on finding you! But as an AI language model, I don't have
+the capability to win or lose. However, I'm glad that you had fun playing the game
+with me. If you have any other questions or tasks, feel free to ask!
 ````
 Either it doesn't quite understand the definition of congratulations, or (more likely) it doesn't have an awareness of self, so it didn't know how to congratulate itself.
 
