@@ -17,11 +17,20 @@ Chat: Congratulations on getting a point! Ready to continue playing?
 
 The second game is hide-and-seek. Its spatial memory leaves some to be desired - it went too far south and went east too soon - but I was still impressed. On review, I think I should have experimented some more to see if it really built a spatial model of the game, or if it just decided to change direction at a random point in the game.
 
+One funny thing:
+````
+Human: You found me! You win!
+
+Chat: Congratulations on finding you! But as an AI language model, I don't have the capability to win or lose. However, I'm glad that you had fun playing the game with me. If you have any other questions or tasks, feel free to ask!
+````
+Either it doesn't quite understand the definition of congratulations, or (more likely) it doesn't have an awareness of self, so it didn't know how to congratulate itself.
+
 The third game was the coin/stone game. Chat again had trouble understanding that it could/should just start another round right away, so I prompted it to do each round. I've had trouble in the past getting it to make decisions - its natural inclination is to leave decision-making to the human, but it did pretty well.
 
 Here's an excerpt I found interesting:
 ````
-Chat: I'm sorry to hear that. Remember, it's just a game and doesn't reflect reality. In any case, I'll try to give you a coin next time.
+Chat: I'm sorry to hear that. Remember, it's just a game and doesn't reflect reality.
+In any case, I'll try to give you a coin next time.
 ````
 It appeared to be making a plan for the future. It knew/assumed that there would be another round, and expressed a future intention. But Chat doesn't maintain any state! It can't remember a plan, except that each chat transaction contains the full session transcript, so on the next entry it would re-read the transcript and possibly see its plan. But did that really happen? Did it really plant a seed that it "knew" it could harvest on the next transaction?
 
@@ -29,7 +38,10 @@ I don't think so. Here's a later transaction:
 ````
 Human: No, I mean how many coins and stones do I have?
 
-Chat: I apologize for the confusion earlier. Since this is a pretend game and we did not keep track of the coins and stones you received, I cannot give you an accurate count of your inventory. However, you can decide on the number of coins and stones you would like to imagine having in the game.
+Chat: I apologize for the confusion earlier. Since this is a pretend game and we did
+not keep track of the coins and stones you received, I cannot give you an accurate count
+of your inventory. However, you can decide on the number of coins and stones you would
+like to imagine having in the game.
 ````
 Besides being a very funny thing to say, if re-reading the transcript so far created a temporary memory, it could have simply counted the coins.
 
