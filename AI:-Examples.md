@@ -11,3 +11,4 @@ So with that caveat, here are some transcripts I find interesting.
 * [[AI: Play some Games]] - some insight.
 * [[AI: Explore some Guardrails]] - also questions about questions.
 * [[AI: Treasure Hunt]] - also making and remembering a plan.
+* [[AI: SVP of GCS]] - a very scary chat session (scary in terms of reliability of information).
