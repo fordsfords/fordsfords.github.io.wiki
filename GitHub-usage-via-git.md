@@ -107,6 +107,16 @@ $ git rm lbm.sh
 
 If change mind and want the old lbm.sh back, use "get restore --staged lbm.sh".
 
+# gh-pages
+
+````
+$ git fetch
+$ git checkout gh-pages
+$ git merge main
+$ git push
+$ git checkout main
+````
+
 # Branches
 
 Create new branch:
