@@ -10,7 +10,9 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Wiki cheat sheet]]
 
-* [[Git and GitHub Notes]]
+* [[GitHub usage via git]]
+
+* [[Git and GitHub Notes]] - older
 
 * [[Docker and Docker Hub Notes]]
 
