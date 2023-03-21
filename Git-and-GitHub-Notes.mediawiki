@@ -1,5 +1,7 @@
 I usually use the GUI, but knowing git command line is important, so I should get better at it.
 
+[[GitHub usage via git]]
+
 
 __TOC__
 
