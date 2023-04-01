@@ -8,6 +8,8 @@ Recently I gained access to Google's LLM: "Bard". I was a little disappointed to
 
 I also tried posing Bard some coding questions, and it didn't do nearly as well as ChatGPT. Not even close. Although to be fair, the [https://bard.google.com/faq Bard FAQ] says, "Bard can’t help you with coding just yet. Bard is still learning to code, and responses about code aren’t officially supported for now."
 
+== Pointless Game Strategy ==
+
 Let’s compare ChatGPT to Bard on coming up with the best strategy to win a pointless game.
 
 Me:
@@ -55,6 +57,8 @@ Both are still stuck on the assumption that it is a game of chance, but Bard, WT
 
 I’ll give both of them a pass on not understanding the point of this pointless game – it’s certainly not the kind of game that would be well-represented in their training data. But Bard’s having trouble with basic math.
 
+== Spatial Reasoning ==
+
 Let’s compare ChatGPT and Bard in a test of spatial reasoning.
 
 Me:
@@ -83,6 +87,7 @@ Unfortunately, Bard had fancy radical symbols and superscripts that my cut-and-p
 
 So, in spite of Bard’s ability to show fancy radical signs and superscripts, it completely neglected my south movement.
 
+== Pizza Preference ==
 
 And now, for something silly.
 
