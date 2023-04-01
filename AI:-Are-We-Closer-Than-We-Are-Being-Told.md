@@ -1,6 +1,6 @@
 I've been thinking a lot about AI recently.
 
-Parent article: [AI: Thinking](https://github.com/fordsfords/fordsfords.github.io/wiki/AI%3A-Thinking)
+Parent article: [[AI: Thinking]]
 
 I'm starting to wonder if we are closer to having an AI that deserves moral status than we are being told. In [[AI: Walks Like a Duck]] I wonder about an AI that simulates human-like characteristics like consciousness, emotions, independent thinking, etc. I ask if an AI passes [the duck test](https://en.wikipedia.org/wiki/Duck_test), does it deserve moral status, even if the implementation is not the same as biological beings? My conclusion is that implementation matters. If Eliza fooled somebody into thinking it was human-like, my knowledge of its code lets me say with full confidence that it does not deserve moral status.
 
