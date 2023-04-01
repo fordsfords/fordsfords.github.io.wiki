@@ -1,3 +1,5 @@
+* [https://godbolt.org/] - compiler explorer. Compiles snippits of code using a wide variety of compilers and shows you the resulting assembly code. Great for exploring optimization levels.
+
 * [https://www.mcternan.me.uk//mscgen/] - Generator for Message Sequence Charts (MSCs), which are a way of representing entities and interactions over some time period. Integrates with Doxygen.
 
 * [https://www.doxygen.nl/index.html] - Good old Doxygen ([https://github.com/doxygen/doxygen]).
@@ -5,3 +7,5 @@
 * [https://github.com/nhorman/dropwatch] - I haven't played with dropwatch yet, but it sure sounds like something I should learn.
 
 * [https://miro.com Miro] - collaboration whiteboard tool. I played just a bit with flow chart (non-collaboratively) and I like the drawing UI. Lowest cost paid version is a bit expensive ($8 per month per team member), but I like that they offer (undisclosed) discounts for non-profits.
+
+* [https://www.wireshark.org/] - good old Wireshark. One of the more amazing free tools.
