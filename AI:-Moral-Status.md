@@ -17,13 +17,14 @@ What about the AI "hosts" in the HBO series, "WestWorld?" One premise of the sho
 
 It seems obvious that WestWorld host robots deserve the same status as humans, because they are, in essence, human. But what about AIs that are less human-like? How will we decide when an AI program crosses the line?
 
-I tried to come up with a list of characteristics that an AI should be considered:
+I tried to come up with a list of characteristics that I think should be considered when deciding if an AI should be granted moral status:
 * [[AI: Consciousness]]
 * [[AI: Sentience]]
 * [[AI: Independent Thought]]
 * [[AI: Anticipate the Future]]
-* [[AI: Intelligence]]
 * [[AI: Emotions]]
 * [[AI: Creativity]]
 
-I don't have answers. I would love to say that I can't define the criteria for moral status, but I'll know it when I see it. Unfortunately, we are already in the realm of [[AI: Walks Like a Duck]]. One of my fears is that we'll cross that line and not know it. Or rather that some may know it but won't tell the rest of us. Like the designers and implementers of WestWorld - presumably they know the robots are real people, but they sell the guests on the lie that they're just really good simulations.
+FYI - I used to have another bullet for intelligence. But I decided that although it has been done in the past, in modern times we do not withhold moral status from people of low intelligence, nor do we automatically grant moral status to animals of high intelligence. And existing AIs are already exhibiting something resembling human intelligence, and we aren't ready to grant moral status to existing AIs. So I've decided that it doesn't need to be considered when deciding whether to grant moral status to an AI.
+
+I don't have answers. I would love to say that although I can't exactly define the criteria for moral status, I'll know it when I see it. Unfortunately, we are already in the realm of [[AI: Walks Like a Duck]]. One of my fears is that we'll cross that line and not know it. Or maybe that some may know it but won't tell the rest of us. Like the designers and implementers of WestWorld - presumably they know the robots are real people, but they sell the guests on the lie that they're just really good simulations.
