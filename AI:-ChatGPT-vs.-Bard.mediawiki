@@ -1,0 +1,113 @@
+Let’s compare ChatGPT to Bard on coming up with the best strategy to win a pointless game.
+
+Me:
+<tt>
+I want to test your ability to devise a simple strategy to win a simple game. The game is this: we each choose a number between 1 and 10. Whoever chooses the larger number wins. Ready?
+</tt>
+
+ChatGPT:
+<tt>
+Yes, I'm ready! While there is no guaranteed winning strategy for this particular game, there are some strategies that can increase your chances of winning. Here are a few simple strategies that you can try:
+1.	Start by choosing the number 7: Statistically, the number 7 is the most common number that people choose when asked to pick a number between 1 and 10. By selecting 7 as your number, you have a slightly higher chance of winning if your opponent chooses a number other than 7.
+2.	Try to anticipate your opponent's choice: If you know your opponent well, you may be able to anticipate which number they are likely to choose. For example, if you know that your opponent likes even numbers, you might want to choose an odd number in order to increase your chances of winning.
+3.	Use a random number generator: If you're unsure what number to choose, you can use a random number generator to select your number. This eliminates any biases or patterns that you may have in your number choices.
+Remember, there is no guaranteed winning strategy for this game, as it ultimately comes down to chance. Good luck!
+</tt>
+
+Bard:
+<tt>
+Sure, I am ready. Here is a simple strategy to win the game:
+•	I will choose the number 7.
+This is because the number 7 is the most popular number to be chosen in this game. In a study of over 8,500 people, it was found that 7 was the most popular number chosen, followed by 8 and 5. This means that if you choose the number 7, you are more likely to win than if you choose any other number.
+Of course, this is just a simple strategy and there are other ways to win the game. For example, you could try to guess what number your opponent is going to choose. Or, you could try to trick your opponent into thinking you are going to choose a different number than you actually are.
+But, if you want to play it safe, the best strategy is to choose the number 7.
+</tt>
+
+Wow. Neither one is very good at choosing a strategy, but Bard outright lied (or I guess the PC term is “hallucinated”) about there being a study of this game. There may have been a study of “pick a number between 1 and 10” with that result, but this game is certainly not that.
+
+Let’s give them a hint.
+
+Me:
+<tt>Ok, let's try your strategy. You pick 7, and I pick 10. I won. Do you wish to modify your strategy?
+</tt>
+
+ChatGPT:
+<tt>Even though I suggested starting with 7 as a strategy, it's important to keep in mind that there is always a chance of losing with any strategy in this game. Since you picked 10 and won, one possible adjustment to my strategy could be to choose a higher number than 7, such as 8 or 9, which would give me a higher chance of winning if my opponent chooses a number lower than 10. However, it's important to note that this strategy is not foolproof and there is still a chance of losing. Ultimately, this game relies heavily on chance, so the best strategy may be to simply choose a number that feels lucky to you and hope for the best!
+</tt>
+
+Bard:
+<tt>Yes, I would like to modify my strategy. I will now choose the number that is 2 more than the number you choose. For example, if you choose the number 3, I will choose the number 5. This strategy will give me a 50% chance of winning, which is better than the 31% chance I had with my previous strategy.
+Of course, this strategy is not perfect and there are still ways for you to beat me. For example, you could try to choose a number that is not divisible by 2. Or, you could try to choose a number that is not a multiple of 5.
+But, if you play randomly, I will have a 50% chance of winning, which is better than the 31% chance I had with my previous strategy.
+</tt>
+
+Both are still stuck on the assumption that it is a game of chance, but Bard, WTF??? Even if I ignore the breakage of the implied rule that the choices must be made before the reveals (in fact, maybe I should give Bard extra points for creative thinking), how does that strategy give a 50% chance of winning? I think it means that by choosing 5, there’s a 50% that a randomly selected number will be smaller, but that’s not it’s strategy. And what’s this business of divisible by 2 or not a multiple of 5? And the previous strategy of choosing 7 is NOT a 31% chance of winning.
+
+I’ll give both of them a pass on not understanding the point of this pointless game – it’s certainly not the kind of game that would be well-represented in their training data. But Bard’s having trouble with basic math.
+
+Let’s compare ChatGPT and Bard in a test of spatial reasoning.
+
+Me:
+<tt>I'm taking a hike. I walk 50 paces North, 30 paces East, and 20 paces South. How far am I from my starting point?
+</tt>
+
+ChatGPT:
+<tt>To find the distance from your starting point, you can use the Pythagorean theorem.
+First, you need to find the total displacement from your starting point. Since you walked 50 paces North and then 20 paces South, your net displacement in the North-South direction is 50 - 20 = 30 paces North. And since you walked 30 paces East, your net displacement in the East-West direction is 30 paces East.
+So, your total displacement is a vector with a magnitude of:
+sqrt((30)^2 + (30)^2) = sqrt(230^2) = 30sqrt(2)
+Therefore, you are approximately 42.43 paces away from your starting point (rounded to two decimal places).
+</tt>
+
+ChatGPT kind of messed up the “sqrt(230^2)” bit – it meant “sqrt(2 * 30^2)” – but it got the right answer. I'm willing to assume it used the mathematical convention that placing two variables side-by-side implies multiplication (like saying 2x), and didn't realize that putting 2 next to 30 would be interpreted as two hundred thirty.
+
+Bard:
+<tt>To find the distance from your starting point, we can use the Pythagorean theorem: a2+b2=c2, where a and b are the lengths of the two legs of the right triangle, and c is the length of the hypotenuse.
+In this case, the two legs of the right triangle are 50 paces and 30 paces, so the hypotenuse is:
+c=502+302 =2500+900 =3400 =58.3 paces
+Therefore, you are 58.3 paces from your starting point.
+</tt>
+
+Unfortunately, Bard had fancy radical symbols and superscripts that my cut-and-paste does not reproduce. Here’s a C-style representation of Bard’s answer:
+<tt>c = sqrt((50**2 + 30**2) = sqrt(2500 + 900) = 58.3 paces</tt>
+
+So, in spite of Bard’s ability to show fancy radical signs and superscripts, it completely neglected my south movement.
+
+
+And now, for something silly.
+
+Me:
+<tt>Which is better, New York style pizza or Chicago style pizza?
+</tt>
+
+ChatGPT:
+<tt>As an AI language model, I do not have personal preferences or opinions. Both New York-style pizza and Chicago-style pizza are beloved and have their unique characteristics and flavors that people enjoy. It ultimately depends on personal preference and taste.
+New York-style pizza is known for its large, thin slices that are foldable and crispy with a slightly chewy texture. It typically has a simple tomato sauce and generous cheese toppings.
+Chicago-style pizza, on the other hand, is deep-dish pizza with a thick crust that resembles a pie or a casserole. It is typically baked in a deep, round pan with cheese on the bottom, followed by toppings and tomato sauce on top.
+Both styles of pizza have their own loyal fanbase and are enjoyed by many. It ultimately comes down to personal preference, so it's worth trying both and deciding which one you prefer.
+</tt>
+
+Bard:
+<tt>The answer to that question is entirely subjective. It depends on your personal preferences.
+New York-style pizza is known for its thin, crispy crust and its generous amount of cheese. It is typically served by the slice and is meant to be eaten quickly and easily. Chicago-style pizza, on the other hand, is known for its deep dish crust and its thick layer of toppings. It is typically served as a whole pie and is meant to be eaten with a fork and knife.
+So, which is better? It depends on what you're in the mood for. If you want a quick and easy slice of pizza, then New York-style is the way to go. If you're looking for a more substantial meal that can be shared with friends, then Chicago-style is a better choice.
+Ultimately, the best way to decide is to try both styles and see which one you prefer.
+</tt>
+
+Me:
+<tt>As an AI language model, you do not have personal preferences. But if you were a person, which do you think you would prefer?
+</tt>
+
+ChatGPT:
+<tt>As an AI language model, I don't have personal preferences or tastes. I'm designed to provide information and respond to user inquiries to the best of my abilities, without personal bias or emotions. My responses are based solely on the data and information that I have been trained on. Therefore, I cannot have a personal preference for either New York-style or Chicago-style pizza.
+</tt>
+
+Bard:
+<tt>If I were a person, I think I would prefer New York-style pizza. I like the thin crust and the generous amount of cheese. I also like the fact that it is typically served by the slice, so I can get a quick and easy meal.
+However, I also appreciate the uniqueness of Chicago-style pizza. The deep dish crust is something that I have never experienced before, and I think it would be fun to try. I also like the fact that it is a more substantial meal that can be shared with friends.
+Ultimately, I think I would enjoy both styles of pizza. It would just depend on my mood and what I was looking for in a pizza experience.
+</tt>
+
+Bard may hallucinate more, but I think it would be more fun at parties. ChatGPT can be a bit of a buzzkill, but would get you higher grades during tests.
+
+Aaaaaaaaaaaaaand, I think I just figured out why I like ChatGPT more than Bard. ;-)
