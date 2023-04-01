@@ -8,6 +8,8 @@ But scarier still was that throwing out random names caused Chat to agree with m
 
 And I thought \*I\* was suggestable!
 
+(These are examples of what people are calling [[AI: Hallucinating]].)
+
 
 <tt>
 Me: who is the senior vice president of global customer support at informatica?
