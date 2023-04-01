@@ -16,7 +16,7 @@ In my younger years, I had the ego to assume that my ill-informed opinions were 
 
 But I still form them. I can't help it.
 
-Chances are I'll lose interest in AI until the next big think gets everybody all excited. And these articles will just be an embarrassment to me.
+Chances are I'll lose interest in AI until the next big thing gets everybody all excited. And these articles will just be an embarrassment to me.
 
 Or, who knows? Maybe I'll try to make time for [some AI learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ).
 We'll see.
