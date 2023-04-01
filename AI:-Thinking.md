@@ -22,3 +22,6 @@ Here are the topics I'm most interested in:
 
 And now Google has released its LLM, Bard, into the wild.
 * [[AI: ChatGPT vs. Bard]] - the battle of the century!
+
+And here's some other content about AIs that I found interesting and relevant;
+* [Sabina Hossenfelder believes chatbots understand part of what they say](https://www.youtube.com/watch?v=cP5zGh2fui0) (Youtube, 22 min.)
