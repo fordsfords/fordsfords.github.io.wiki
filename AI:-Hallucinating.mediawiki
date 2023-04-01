@@ -1,6 +1,12 @@
+I have been thinking a lot about AI recently.
+
+Parent article: [[AI: Thinking]]
+
 AIs sometimes lie. No, that's not right since lying implies intent to deceive, and that's not what's going on. I guess it's just wrong. But that doesn't seem quite right either. There doesn't seem to be a good word that describes AIs that spout incorrect information as if it were fact.
 
-Fortunately, people smarter than me have decided that the correct word is "hallucination". Um ... ok. Sure. Why not.
+Fortunately, people smarter than me have decided that the correct word is "hallucination".
+
+... Um ... ok ... Sure. Why not.
 
 Here's what ChatGPT says about AIs hallucinating:
 
