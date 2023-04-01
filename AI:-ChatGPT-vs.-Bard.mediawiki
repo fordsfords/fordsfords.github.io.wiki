@@ -6,6 +6,8 @@ Most of my thinking has been about ethics and how close we might be to having an
 
 Recently I gained access to Google's LLM: "Bard". I was a little disappointed to see Bard [[AI: Hallucinating|"hallucinating"]] more than ChatGPT; see [http://blog.geeky-boy.com/2023/03/bard-fail-chatgtp-please.html my blog]. So right away I have a bad first impression of Bard. (Although [[AI: SVP of GCS|ChatGPT can also hallucinate]]; I just see it less often.)
 
+I also tried posing Bard some coding questions, and it didn't do nearly as well as ChatGPT. Not even close. Although to be fair, the [https://bard.google.com/faq Bard FAQ] says, "Bard can’t help you with coding just yet. Bard is still learning to code, and responses about code aren’t officially supported for now."
+
 Let’s compare ChatGPT to Bard on coming up with the best strategy to win a pointless game.
 
 Me:
