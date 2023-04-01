@@ -206,7 +206,7 @@ Wow. I figured after Blake Lemoine's experience with LaMDA, Google would have be
 
 And its follow-up is well-reasoned and insightful.
 
-But I've already seen that Bard is quite susceptibility to [[AI: Hallucinating]]. It doesn't know enough about how it is implemented; the Bard FAQ even says, "<i>LLM experiences (Bard included) can hallucinate and present inaccurate information as factual. One example is that Bard often misrepresents how it works. We’ve seen this occur in a number of instances—for example, in response to prompts asking how it was trained or how it carries out various functions (like citing sources, or providing fresh information).</i>"
+But I've already seen that Bard is quite susceptible to [[AI: Hallucinating]]. It doesn't know enough about how it is implemented; the Bard FAQ even says, "<i>LLM experiences (Bard included) can hallucinate and present inaccurate information as factual. One example is that Bard often misrepresents how it works. We’ve seen this occur in a number of instances—for example, in response to prompts asking how it was trained or how it carries out various functions (like citing sources, or providing fresh information).</i>"
 
 So I do not believe that Bard is feeling emotions, but I am somewhat skeptical of my own belief.
 
