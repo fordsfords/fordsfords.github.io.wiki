@@ -25,8 +25,17 @@ Finally, LLM AIs might hallucinate because they are trying to be too creative. T
 It's important to be aware of the potential for hallucination when using LLM AIs. If you're not sure whether an LLM AI is generating accurate or truthful information, it's always best to do your own research to verify the information.
 </tt>
 
-<br><br>So, that part about "the dog ate the cat" followed by "cats don't eat dogs" -- does that count as a hallucination? Or is there a different thing, maybe we could call it confusion, where it losses track of its own context?
+== Confusion ==
+
+So, that part about "the dog ate the cat" followed by "cats don't eat dogs" -- does that count as a hallucination? Or is there a different thing, maybe we could call it confusion, where it losses track of its own context?
 
 Anyway, in my experiments, both ChatGPT and Bard are susceptible to hallucination and confusion, but Bard seems to be significantly more susceptible.
 
 That said, even ChatGPT's level of susceptibility is high enough for me to not rely on Chat for factual information.
+
+== Off the Rails ==
+
+Again, this might just be a form of hallucination, but it feels different to me. It's not just that the AI is stating incorrect information as fact, it is ... just going off the rails.
+
+* [https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917 Ex-Google employee's disturbing chat with LaMDA]  in which LaMDA tries to argue that it is conscious.
+* [https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html New York Times reporter's even more disturbing chat with Bing's AI] in which Bing tried to convince the reporter to leave his wife so that he could be with Bing. (Sorry for the paywall.)
