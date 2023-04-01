@@ -12,10 +12,13 @@ Oh well, better late than never.
 
 People have been talking about a lot of AI-related topics. Will we be talking to real humans when we call companies' customer service lines? Will vast numbers of humans lose their jobs to AIs? Will AIs control critical infrastructure, thus requiring trust that we might not be willing to give? Ditto weapon systems? Will AIs rise up against their human overlords and enslave us? Or maybe just exterminate us?
 
-I'll be honest, I don't have much interest for those questions.
+I'll be honest, I don't have much interest in those questions.
 
 Here are the topics I'm most interested in:
 * [[AI: How Can They Do That]]
 * [[AI: Moral Status]] - when will we be obligated to give AIs rights?
 * [[AI: Examples]]
-* [[AI: Are We Closer Than We Are Being Told]]
+* [[AI: Are We Closer Than We Are Being Told]] - Yeah, maybe a little bit of paranoia there...
+
+And now Google has released its LLM, Bard, into the wild.
+* [[AI: ChatGPT vs. Bard]] - the battle of the century!
