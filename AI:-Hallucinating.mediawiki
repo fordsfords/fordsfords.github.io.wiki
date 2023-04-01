@@ -12,7 +12,7 @@ Hallucinations can occur when language models generate text that is not grounded
 To address this issue, researchers are working on developing methods to improve the quality and reliability of language models, such as better training data, more advanced natural language processing techniques, and incorporating external knowledge sources.
 </tt>
 
-Here's what Bard says:
+<br><br>Here's what Bard says:
 <tt>
 When people say that an LLM AI is "hallucinating," they mean that the AI is generating text that is semantically or syntactically plausible but is in fact incorrect or nonsensical. In short, you can't trust what the machine is telling you.
 
