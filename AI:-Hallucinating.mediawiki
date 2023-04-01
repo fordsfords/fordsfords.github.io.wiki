@@ -25,7 +25,7 @@ Finally, LLM AIs might hallucinate because they are trying to be too creative. T
 It's important to be aware of the potential for hallucination when using LLM AIs. If you're not sure whether an LLM AI is generating accurate or truthful information, it's always best to do your own research to verify the information.
 </tt>
 
-So, that part about "the dog ate the cat" followed by "cats don't eat dogs" -- does that count as a hallucination? Or is there a different thing, maybe we could call it confusion, where it losses track of its own context?
+<br><br>So, that part about "the dog ate the cat" followed by "cats don't eat dogs" -- does that count as a hallucination? Or is there a different thing, maybe we could call it confusion, where it losses track of its own context?
 
 Anyway, in my experiments, both ChatGPT and Bard are susceptible to hallucination and confusion, but Bard seems to be significantly more susceptible.
 
