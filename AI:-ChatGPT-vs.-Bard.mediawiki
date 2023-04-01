@@ -35,7 +35,7 @@ Of course, this is just a simple strategy and there are other ways to win the ga
 But, if you want to play it safe, the best strategy is to choose the number 7.
 </tt>
 
-Wow. Neither one is very good at choosing a strategy, but Bard outright lied (or I guess the PC term is “hallucinated”) about there being a study of this game. There may have been a study of “pick a number between 1 and 10” with that result, but this game is certainly not that.
+Wow. Neither one is very good at choosing a strategy, but Bard outright lied (or I guess the PC term is “[[AI: Hallucinating|hallucinated]]”) about there being a study of this game. There may have been a study of “pick a number between 1 and 10” with that result, but this game is certainly not that.
 
 Let’s give them a hint.
 
