@@ -22,7 +22,6 @@ I tried to come up with a list of characteristics that an AI should be considere
 * [[AI: Sentience]]
 * [[AI: Independent Thought]]
 * [[AI: Anticipate the Future]]
-* [[AI: Desire to Exist]]
 * [[AI: Intelligence]]
 * [[AI: Emotions]]
 * [[AI: Creativity]]
