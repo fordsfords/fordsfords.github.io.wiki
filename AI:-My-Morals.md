@@ -16,6 +16,8 @@ By "I", I mean me. I'm not religious, so I don't believe that morals are fixed. 
 
 I.e. when would I consider an AI to have enough moral status to be deserving of "life", to the point that turning it off would be analogous to murder?
 
-I'm also not enough of a philosopher to try very hard to apply the morals I hold consistently. For example, I think that animals should not be killed except when necessary, and I don't think it is necessary for me to eat meat. But I do.
+I'm also not enough of a philosopher to try very hard to consistently apply the morals I hold. For example, I think that animals should not be killed except when necessary, and I don't think it is necessary for me to eat meat. But I do. So, if I started an AI running and then concluded that it deserved moral status, would I keep it running, essentially donating my computer to it and paying its electric bill?
 
-In other words, even if I ran an AI that I concluded crosses the line into having moral status, I might still turn it off ... and feel guilty about it afterward.
+Maybe?
+
+I suspect it would be easier to eat a chicken unnecessarily than it would be to kill a conscious being that is capable of having a conversation with you.
