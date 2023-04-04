@@ -24,4 +24,7 @@ And now Google has released its LLM, Bard, into the wild.
 * [[AI: ChatGPT vs. Bard]] - the battle of the century!
 
 And here's some other content about AIs that I found interesting and relevant;
-* [Sabina Hossenfelder believes chatbots understand part of what they say](https://www.youtube.com/watch?v=cP5zGh2fui0) (Youtube, 22 min.)
+* [Sabina Hossenfelder believes chatbots understand part of what they say](https://www.youtube.com/watch?v=cP5zGh2fui0) (Youtube, 22 min).
+* [Sabrina Cruz programs an AI to learn parkour](https://www.youtube.com/watch?v=0Jt-erB_-3A) (Youtube, 22 min). If you like Sabrina's style of making her videos, you will enjoy this.  But fair warning: the video has low information density; you have to find her entertaining for it to be worth it. Here are some interesting points:
+** Reward function is one of the key elements for getting the behavior you want. ... the current signal may not be clear enough for my agent to see consistent success. ... It's called "sparse reward" so you don't get many signals that you're on the right track.
+** Humans can learn a lot from a little and apply that knowledge in a wide array of scenarios. Current AI learns a little from a lot, and can only apply that knowledge in narrow scenarios.
