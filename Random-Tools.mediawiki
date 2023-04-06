@@ -1,6 +1,6 @@
 * [https://www.wireshark.org/] - good old Wireshark. One of the more amazing free tools.
 
-* [https://draw.io] - Basically web-based Viso for drawing diagrams. Does not require signing up for an account - you can bypass everything and just start drawing. I hadn't used it in years, and today I was on a customer call and brought it up. I couldn't remember how to do free-hand drawing, but everything else was obvious enough that I was able to do what I needed to do.
+* [https://draw.io] - Basically web-based Viso for drawing diagrams. Does not require signing up for an account - you can bypass everything and just start drawing. I hadn't used it in years, and today I was on a customer call and brought it up. I couldn't remember how to do free-hand drawing, but everything else was obvious enough that I was able to do what I needed to do, without reading [https://www.diagrams.net/doc/ the doc].
 
 * [https://godbolt.org/] - compiler explorer. Compiles snippits of code using a wide variety of compilers and shows you the resulting assembly code. Great for exploring optimization levels.
 
