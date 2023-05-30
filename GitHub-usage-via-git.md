@@ -51,6 +51,11 @@ Resolving deltas: 100% (42/42), done.
 $ cd mon_demo
 ````
 
+Read-only clone (don't need keys):
+````
+git clone https://github.com/fordsfords/cprt.git
+````
+
 # Modify, Commit
 
 ````
