@@ -32,6 +32,10 @@ This is not a bug, it's a feature. It's why a NAT router is also considered to b
 
 But there are some gamers who want to be able to allow true peer-to-peer communication. NAT routers will let you define additional rules to allow incoming packets that are not associated with an already-established TCP connection. Typically what you do is define a port (either TCP or UDP) that will forward to a specific host on the private side. For example, you could have TCP port 80 forwarded to the desktop, 192.168.1.3. This will allow your desktop to present a web server to the public internet, although I can't think of any legitimate reasons you would want to do that. (Most ISPs require that you agree not to do that.)
 
+## Cascading NATs
+
+It is probable that the public internet-facing interface on a NAT is not assigned an actual public IP address. Instead, the NAT router might be part of a larger NAT. For example, a consumer ISP might choose to conserve its limited set of public IP addresses by defining NATs that more than one consumer will share. This can result in one consumer interfering with another consumer's usage, so it might be done for its lower-cost offerings. ([Example](https://superuser.com/questions/1310513/my-isp-just-told-me-i-have-a-nat-public-ip-address-and-not-dynamic-public))
+
 # Basic NAT
 
 We've talked about the one-to-many NAT, which is what the hugely vast majority of NATs worldwide are.
