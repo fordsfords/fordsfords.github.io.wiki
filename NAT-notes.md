@@ -34,7 +34,7 @@ But there are some gamers who want to be able to allow true peer-to-peer communi
 
 ## Cascading NATs
 
-It is probable that the public internet-facing interface on a NAT is not assigned an actual public IP address. Instead, the NAT router might be part of a larger NAT. For example, a consumer ISP might choose to conserve its limited set of public IP addresses by defining NATs that more than one consumer will share. This can result in one consumer interfering with another consumer's usage, so it might be done for its lower-cost offerings. ([Example](https://superuser.com/questions/1310513/my-isp-just-told-me-i-have-a-nat-public-ip-address-and-not-dynamic-public))
+It is probable that the public internet-facing interface on your home router is not assigned an actual public IP address. Instead, your router is probably part of a larger NAT. A consumer ISPs typically choose to conserve their limited sets of public IP addresses by defining NATs that more than one consumer will share. ([Example](https://superuser.com/questions/1310513/my-isp-just-told-me-i-have-a-nat-public-ip-address-and-not-dynamic-public))
 
 # Basic NAT
 
