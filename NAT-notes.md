@@ -30,4 +30,26 @@ The fact of the matter is that Github can't establish a TCP connection directly 
 
 This is not a bug, it's a feature. It's why a NAT router is also considered to be a firewall. Hackers on the public internet cannot initiate connections to hosts on your private network.
 
-But there are some gamers who want to be able to allow true peer-to-peer communication. NAT routers will let you define additional rules to allow incoming packets that are not associated with an already-established TCP connection. Typically what you do is define a port (either TCP or UDP) that will forward to a specific host on the private side. For example, you could have TCP port 80 forwarded to the desktop, 192.168.1.3. This will allow your desktop to present a web server to the public internet, although I can't think of any legitimate reasons you would want to do that.
+But there are some gamers who want to be able to allow true peer-to-peer communication. NAT routers will let you define additional rules to allow incoming packets that are not associated with an already-established TCP connection. Typically what you do is define a port (either TCP or UDP) that will forward to a specific host on the private side. For example, you could have TCP port 80 forwarded to the desktop, 192.168.1.3. This will allow your desktop to present a web server to the public internet, although I can't think of any legitimate reasons you would want to do that. (Most ISPs require that you agree not to do that.)
+
+# Basic NAT
+
+We've talked about the one-to-many NAT, which is what the hugely vast majority of NATs worldwide are.
+
+A [Basic NAT](https://en.wikipedia.org/wiki/Network_address_translation#Basic_NAT) is much simpler and does not involve the NAT maintaining any state. This just has the NAT translating IP addresses, not ports.
+
+Here's a possible application of a basic NAT: let's say that you have two independent private networks, maintained by independent organizations. Let's say that org2 has two services that they want to offer to org1. Specifically, they want Host1a to be able to talk to Host2a and Host2b, and they want those two hosts to be able to respond back to Host1a.
+
+<img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/nat2.png" width="800">
+
+You can't just bridge these two networks together - they both have a 10.1.1.10 host for one thing. And the two organizations probably want to limit the visibility of their respective networks to just the hosts involved in the transactions. So they want to use a NAT router.
+
+In this NAT, there is no state held, no TCP connection table, no ports being re-written.
+
+If Host1a on LAN1 wants to send to Host2a, it sends to the local IP address 10.1.1.251, which will be received by the router. The router will replace the source address with 10.1.1.249 and the destination with 10.1.1.10 and forward it to Host2a. If Host2a replies, it will send to 10.1.1.249, which the NAT router will replace with 10.1.1.251. The NAT will then replace the destination with 10.1.1.10 and forward the packet to Host1a.
+
+The same basic thing happens if Host1a wants to send to Host2b. It sends to local IP 10.1.1.252. Yes, a router can have more than one IP address on the same physical interface.
+
+Note that with this configuration, no other communication paths are possible; just Host1a with Host2a, and Host1a with Host2b.
+
+(FYI - the IP addresses recognized by the NAT router are chosen by the two orgs' network administrators to simply be unused IP addresses in their respective 10.1.1.0 subnets.)
