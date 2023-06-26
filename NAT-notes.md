@@ -22,6 +22,14 @@ The NAT needs to maintain this state over time. Every packet sent on that TCP co
 
 Note that this puts an upper limit on the number of simultaneous TCP connections that can be maintained by the NAT. Since each connection needs to have a NAT port allocated for it, the NAT can never support more than 65535 active connections. (Older consumer-grade routers probably can't even handle that many; I don't know if new ones can.) This might not seem like a big restriction, but remember that ALL connections from the LAN side are aggregated by the NAT. So the laptop, phone, desktop, thermostat, refrigerator, can opener, etc. need to share the 65535 (or less) possible active connections.
 
+## Routing vs. Forwarding
+
+There is a subtle point that's worth emphasizing. When an internal host, say laptop, wants to send a packet to an external host, say github, it uses that external host's IP address as the destination address. Since the laptop is not directly connected to the 140... network, the laptop's IP layer will decide on a gateway to use and will put that gateway's MAC address as the ethernet destination of the ethernet packet. But the IP destination address is still Github's 140... address. As the packet traverses any number of intermediary networks on its way to Github, the packet's destination Ethernet address will change from hop to hop, but the destination IP address will always be Github's 140... address.
+
+In contrast, when Github sends a reply, that destination IP address will be the NAT's 157... public IP address. Again, the as the packet traverses the intermediary networks, the ethernet destination will change with each hop, but the destination IP address will always be the NAT's 157... address. Once it finally arrives at the NAT, the NAT will modify the destination IP address to the laptop's 192... internal IP address.
+
+This difference is important. With outgoing packets, IP routing is used end-to-end. Therefore, the NAT's inward-facing interface has to appear in the laptop's routing table (in this case, as the default route). I.e. the NAT is listed as a gateway to other networks. With returning packets, the packet arrives at its initial destination, the NAT, only to be forwarded to the final destination by the NAT. Public machines do *NOT* list the NAT's public IP as a gateway to the internal network.
+
 ## Limitations
 
 The one-to-many NAT has some limitations. Let's say you want to make a service whereby when somebody checks something into a Github repo, Github will establish a TCP connection back to your laptop and inform you. Sounds straightforward - just have Github send a SYN packet to your laptop's IP, 192.168.1.2. OOPS! Too bad. That's a private IP address and isn't routed. In point of fact, there are probably millions of devices in the world with that IP address. So Github will have to send its SYN to the NAT's public address, 157.130.92.19. But what's the NAT going to do with that packet? It could look in its state for the port, but it won't find anything. The NAT's state only has entries for established TCP connections.
@@ -48,7 +56,7 @@ Here's a possible application of a basic NAT: let's say that you have two indepe
 
 You can't just bridge these two networks together - they both have a 10.1.1.10 host for one thing. And the two organizations probably want to limit the visibility of their respective networks to just the hosts involved in the transactions. So they want to use a NAT router.
 
-In this NAT, there is no state held, no TCP connection table, no ports being re-written. Only IP addresses.
+In this NAT, there is no state held, no TCP connection table, no ports being re-written. Only IP addresses. And the NAT's two IP addresses are *NOT* used as gateways to other networks and therefore do not appear in any routing tables.
 
 When Host1b wants to send something to Host2b, it sends a packet to the local IP address 10.1.1.251, which will be received by the NAT. The NAT will replace the destination with 10.1.1.11 and the source address with 10.1.1.249 and forward it to Host2b. If Host2b replies, it will send it to 10.1.1.249. The NAT router will replace the destination IP with 10.1.1.23 and the source with 10.1.1.251 and forward the packet to Host1b. (BTW, the NAT also has to recalculate the IP checksum after the addresses are modified.)
 
