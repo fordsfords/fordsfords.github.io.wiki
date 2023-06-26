@@ -30,7 +30,7 @@ The fact of the matter is that Github can't establish a TCP connection directly 
 
 This is not a bug, it's a feature. It's why a NAT router is also considered to be a firewall. Hackers on the public internet cannot initiate connections to hosts on your private network.
 
-But there are some applications (especially gamers) who want to be able to allow true peer-to-peer communication. NAT routers will let you define additional rules to allow incoming packets that are not associated with an already-established TCP connection. Typically what you do is define a port (either TCP or UDP) that will forward to a specific host on the private side. For example, you could have TCP port 80 forwarded to the desktop, 192.168.1.3. This will allow your desktop to present a web server to the public internet, although I can't think of any legitimate reasons you would want to do that. (Most ISPs require that you agree not to do that.)
+But there are some applications (especially gamers) who want to be able to allow true peer-to-peer communication. NAT routers will let you define additional rules to allow incoming packets that are not associated with an already-established TCP connection. Typically what you do is define a port (either TCP or UDP) that will forward to a specific host on the private side. For example, you could have TCP port 80 forwarded to the desktop, 192.168.1.3. This will allow your desktop to present a web server to the public internet.
 
 ## Cascading NATs
 
