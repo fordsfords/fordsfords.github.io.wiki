@@ -40,20 +40,18 @@ It is probable that the public internet-facing interface on your home router is 
 
 We've talked about the one-to-many NAT, which is what the hugely vast majority of NATs worldwide are.
 
-A [Basic NAT](https://en.wikipedia.org/wiki/Network_address_translation#Basic_NAT) is much simpler and does not involve the NAT maintaining any state. This just has the NAT translating IP addresses, not ports.
+A [Basic NAT](https://en.wikipedia.org/wiki/Network_address_translation#Basic_NAT) is much simpler and does not involve the NAT maintaining any state. This just has the NAT translating IP addresses, not ports. I've also heard this called a "one-to-one" NAT and even a "two-way NAT".
 
-Here's a possible application of a basic NAT: let's say that you have two independent private networks, maintained by independent organizations. Let's say that org2 has two services that they want to offer to org1. Specifically, they want Host1a to be able to talk to Host2a and Host2b, and they want those two hosts to be able to respond back to Host1a.
+Here's a possible application of a basic NAT: let's say that you have two independent private networks, maintained by independent organizations. The two orgs agree that they should set up a direct link between Host1b and Host2b.
 
 <img src="https://github.com/fordsfords/fordsfords.github.io/raw/master/nat2.png" width="800">
 
 You can't just bridge these two networks together - they both have a 10.1.1.10 host for one thing. And the two organizations probably want to limit the visibility of their respective networks to just the hosts involved in the transactions. So they want to use a NAT router.
 
-In this NAT, there is no state held, no TCP connection table, no ports being re-written.
+In this NAT, there is no state held, no TCP connection table, no ports being re-written. Only IP addresses.
 
-If Host1a on LAN1 wants to send to Host2a, it sends to the local IP address 10.1.1.251, which will be received by the router. The router will replace the source address with 10.1.1.249 and the destination with 10.1.1.10 and forward it to Host2a. If Host2a replies, it will send to 10.1.1.249, which the NAT router will replace with 10.1.1.251. The NAT will then replace the destination with 10.1.1.10 and forward the packet to Host1a.
+When Host1b wants to send something to Host2b, it sends a packet to the local IP address 10.1.1.251, which will be received by the NAT. The NAT will replace the destination with 10.1.1.11 and the source address with 10.1.1.249 and forward it to Host2b. If Host2b replies, it will send it to 10.1.1.249. The NAT router will replace the destination IP with 10.1.1.23 and the source with 10.1.1.251 and forward the packet to Host1b. (BTW, the NAT also has to recalculate the IP checksum after the addresses are modified.)
 
-The same basic thing happens if Host1a wants to send to Host2b. It sends to local IP 10.1.1.252. Yes, a router can have more than one IP address on the same physical interface.
+Note that with this configuration, no other communication paths are possible; just Host1b with Host2b.
 
-Note that with this configuration, no other communication paths are possible; just Host1a with Host2a, and Host1a with Host2b.
-
-(FYI - the IP addresses recognized by the NAT router are chosen by the two orgs' network administrators to simply be unused IP addresses in their respective 10.1.1.0 subnets.)
+(FYI - the IP addresses recognized by the NAT router are chosen by the two orgs' network administrators to be unused IP addresses in their respective 10.1.1.0 subnets.)
