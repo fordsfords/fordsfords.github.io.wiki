@@ -37,7 +37,7 @@ flip() indicates that we're done writing:
 ````
   limit = position;
   position = 0;
-``
+````
 
 Now you can "get()", which reads from position, till limit is reached.
 
