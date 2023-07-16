@@ -29,4 +29,4 @@ FYI - I used to have another bullet for intelligence. But I decided that althoug
 
 I don't have answers. I would love to say that although I can't exactly define the criteria for moral status, I'll know it when I see it. Unfortunately, we are already in the realm of [[AI: Walks Like a Duck]]. One of my fears is that we'll cross that line and not know it. Or maybe that some may know it but won't tell the rest of us. Like the designers and implementers of WestWorld - presumably they know the robots are real people, but they sell the guests on the lie that they're just really good simulations.
 
-Update: there's a new-ish AI in town. I've been experimenting a little with [Claude](https://claude.ai). I decided to talk to it about this subject, and I found the [[AI: Claud1|conversation]] interesting.
+Update: there's a new-ish AI in town. I've been experimenting a little with [Claude](https://claude.ai). I decided to talk to it about this subject, and I found the [[conversation|AI: Claud1]] interesting.
