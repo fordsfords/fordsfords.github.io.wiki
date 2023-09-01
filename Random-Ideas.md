@@ -11,3 +11,5 @@ This assumes that you have a team of engineers who would want to add and edit KB
 * Do you want it crawled by search engines? If so, it can't be in the wiki. Github wikis are not crawled except under certain circumstances that I'm not likely to ever meet. So forget the wiki for anything you want searchable.
 
 * Note that .md files are not rendered in gh-pages. If you want it in markdown, it needs to be in a repo.
+
+* See https://github.com/UltraMessaging/wiki_test for one approach whereby the wiki is used, and is periodically extracted to a repo for crawling. This means that the repo needs to be the outward-facing wiki since that's what search engines will find. The github wiki is just a convenient way to edit it. But is it really that much better than using GitHub to edit it? Need to test it out and see.
