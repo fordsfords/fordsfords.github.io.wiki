@@ -17,9 +17,10 @@ Provide:
 
 Instructions:
 * Walk every 4-ish hours during the day. Usually poops twice (but can be 1 or 3).
-  * He usually ignores other dogs, which is a good thing. Sometimes he is too interested. You can jerk the leash, call his name, offer him a kibble, and tell him to "sit" before you give it.
-  * Doesn't like rain, but deal with it.
-* Carry a few kibble during walks to reward good behavior.
-* Right before bed, after wakeup (9pm, 8am).
+  * Carry a few kibble in a baggie during walks. Make sure he associates the baggie with the kibble.
+    * The main purpose is to get his attention so that he pays attention to you. Always command him to "sit" before you give.
+  * He usually ignores other dogs, which is a good thing. But sometimes he is too interested. Call his name, get out a kibble, and tell him to "sit" before you give it.
+  * He doesn't like rain, but can deal with it.
+* First walk about 8am-ish, last walk about 9pm-ish.
 * Feed AM/PM, 1/3 cup (level) each.
-* He might want to sleep in your bed, or maybe not. If you don't want, just tell him to "go on" and point at his bed.
+* He might want to sleep in your bed, or maybe not. If he gets on but you don't want, just get a kibble, tell him to "go on" and point at his bed. Tell him to sit (on his bed) before giving the kibble.
