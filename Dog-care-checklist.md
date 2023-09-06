@@ -27,3 +27,4 @@ Instructions:
 * He might want to sleep in your bed, or maybe not. If he gets on but you don't want, just get a kibble, tell him to "go on" and point at his bed. Tell him to sit (on his bed) before giving the kibble.
 * Don't leave him alone with your food in his reach. It is instinct for dogs to take your food if you walk away.
 * Dogs don't understand "no" very well. For example, if he barks, telling him "no" won't help. Instead, get out a kibble and tell him "come". Point at a nearby spot as where he should go to. Tell him "sit". Give the kibble. He stopped barking, didn't he? :-)
+  * Remember: telling a dog to DO something always works better than telling him NOT to do something.
