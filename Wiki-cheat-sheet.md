@@ -17,7 +17,7 @@ In an earlier version of this page, I was using MediaWiki edit mode. But I've si
 1. I need to know markdown anyway for readme files, so using MediaWiki here doesn't decrease my cognitive load. If anything it keeps me in practice.
 1. The MediaWiki emulator had problems. I had them listed here, but I discovered another one that pushed me over the edge.
 
-I'll miss the automatic table of contents generator, but https://luciopaiva.com/markdown-toc/ is OK. 
+I'll miss the automatic table of contents generator, but [mdtoc](https://github.com/fordsfords/mdtoc) is OK. 
 
 
 # New Pages
