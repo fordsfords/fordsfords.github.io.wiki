@@ -1,12 +1,14 @@
 # Table of contents
 
-- [Edit Mode](#edit-mode)
-- [New Pages](#new-pages)
-- [Local Editing](#local-editing)
-- [Github Desktop broken](#github-desktop-broken)
-- [Useful Resources](#useful-resources)
-
-<sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
+<!-- mdtoc-start -->
+&bull; [Table of contents](#table-of-contents)  
+&bull; [Edit Mode](#edit-mode)  
+&bull; [New Pages](#new-pages)  
+&bull; [Local Editing](#local-editing)  
+&bull; [Github Desktop broken](#github-desktop-broken)  
+&bull; [Useful Resources](#useful-resources)  
+<!-- TOC created by '../mdtoc/mdtoc.pl Wiki-cheat-sheet.md' (see https://github.com/fordsfords/mdtoc) -->
+<!-- mdtoc-end -->
 
 
 # Edit Mode

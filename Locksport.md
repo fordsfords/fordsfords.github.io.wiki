@@ -1,16 +1,19 @@
 My wife and I have a new hobby: lock picking. Yes, it's [legal](https://www.toool.us/lockpicking-laws.php) and [ethical](https://www.youtube.com/watch?v=IH0GXWQDk0Q).
 We're trying to get good at SPP (Single-Pin Picking). It's slow going, but we've had some successes.
 
-- [My Gear](#my-gear)
-- [How to Get Started](#how-to-get-started)
-- [Gages](#gages)
-- [Vocabulary](#vocabulary)
-- [My Tips](#my-tips)
-- [Organizations](#organizations)
-- [Random Videos](#random-videos)
-- [Why](#why)
-
-<sup>(table of contents from https://luciopaiva.com/markdown-toc/)</sup>
+# Table of Contents
+<!-- mdtoc-start -->
+&bull; [Table of Contents](#table-of-contents)  
+&bull; [My Gear](#my-gear)  
+&bull; [How to Get Started](#how-to-get-started)  
+&bull; [Gages](#gages)  
+&bull; [Vocabulary](#vocabulary)  
+&bull; [My Tips](#my-tips)  
+&bull; [Organizations](#organizations)  
+&bull; [Random Videos](#random-videos)  
+&bull; [Why](#why)  
+<!-- TOC created by '../mdtoc/mdtoc.pl Locksport.md' (see https://github.com/fordsfords/mdtoc) -->
+<!-- mdtoc-end -->
 
 # My Gear
 
