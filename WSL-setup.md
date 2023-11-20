@@ -3,8 +3,12 @@ Tips on setting up Ubuntu WSL on my new Winders work laptop.
 
 ## Basic Setup
 
-wsl -u root -d Ubuntu-18.04 -- echo "I am g$USER"
+Win:
+````
+wsl -u root -- passwd
+````
 
+WSL:
 ````
 export EDITOR="vi"
 sudo apt purge nano
