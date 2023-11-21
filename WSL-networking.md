@@ -161,6 +161,7 @@ echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 -u 172.31.8.31 12000
 4d 65 73 73 61 67 65 20 32                              Message 2
 ^C
 ````
+The Warning indicates that Linux needs a larger maximum socket buffer.
 
 Win:
 ````
@@ -227,6 +228,7 @@ echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 1
 4d 65 73 73 61 67 65 20 32                              Message 2
 ^C
 ````
+The Warning indicates that Linux needs a larger maximum socket buffer.
 
 Win:
 ````
