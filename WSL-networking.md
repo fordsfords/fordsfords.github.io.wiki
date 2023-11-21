@@ -109,7 +109,7 @@ Killed with control-C.
 
 Win:
 ````
-C:>mdump 0.0.0.0 12000 172.31.0.1
+C:> mdump 0.0.0.0 12000 172.31.0.1
 Equiv cmd line: mdump -p0 -Q0 -r4194304 0.0.0.0 12000 172.31.0.1
 15:00:20.547000 172.31.8.31.33448 80 bytes:
 65 63 68 6f 20 73 65 6e 64 65 72 20 65 71 75 69         echo sender equi
@@ -164,8 +164,74 @@ echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 -u 172.31.8.31 12000
 
 Win:
 ````
-C:>msend -u 172.31.8.31 12000
+C:> msend -u 172.31.8.31 12000
 Equiv cmd line: msend -b1 -m0 -n0 -p1000 -s0 -S65536 -u 172.31.8.31 12000
+Sending 9 bytes
+Sending 9 bytes
+Sending 9 bytes
+^C
+````
+
+## Multicast, Win Receiver, Linux Sender
+
+Win:
+````
+C:> mdump 239.101.3.10 12000 172.31.0.1
+Equiv cmd line: mdump -p0 -Q0 -r4194304 239.101.3.10 12000 172.31.0.1
+15:06:54.587000 172.31.8.31.39807 94 bytes:
+65 63 68 6f 20 73 65 6e 64 65 72 20 65 71 75 69         echo sender equi
+76 20 63 6d 64 3a 20 6d 73 65 6e 64 20 2d 62 31         v cmd: msend -b1
+20 2d 6d 30 20 2d 6e 30 20 2d 70 31 30 30 30 20          -m0 -n0 -p1000
+2d 73 30 20 2d 53 36 35 35 33 36 20 32 33 39 2e         -s0 -S65536 239.
+31 30 31 2e 33 2e 31 30 20 31 32 30 30 30 20 31         101.3.10 12000 1
+35 20 31 37 32 2e 33 31 2e 38 2e 33 31 00               5 172.31.8.31.
+echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 15 172.31.8.31
+15:06:55.586000 172.31.8.31.39807 9 bytes:
+4d 65 73 73 61 67 65 20 30                              Message 0
+15:06:56.586000 172.31.8.31.39807 9 bytes:
+4d 65 73 73 61 67 65 20 31                              Message 1
+15:06:57.587000 172.31.8.31.39807 9 bytes:
+4d 65 73 73 61 67 65 20 32                              Message 2
+^C
+````
+
+Linux:
+````
+$ ./msend 239.101.3.10 12000 15 172.31.8.31
+Equiv cmd line: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 15 172.31.8.31
+Sending 9 bytes
+Sending 9 bytes
+Sending 9 bytes
+^C
+````
+
+## Multicast, Linux Receiver, Win Sender
+
+````
+$ ./mdump 239.101.3.10 12000 172.31.8.31
+Equiv cmd line: mdump -p0 -Q0 -r4194304 239.101.3.10 12000 172.31.8.31
+WARNING: tried to set SO_RCVBUF to 4194304, only got 425984
+15:09:05.887424 172.31.0.1.53773 93 bytes:
+65 63 68 6f 20 73 65 6e 64 65 72 20 65 71 75 69         echo sender equi
+76 20 63 6d 64 3a 20 6d 73 65 6e 64 20 2d 62 31         v cmd: msend -b1
+20 2d 6d 30 20 2d 6e 30 20 2d 70 31 30 30 30 20          -m0 -n0 -p1000
+2d 73 30 20 2d 53 36 35 35 33 36 20 32 33 39 2e         -s0 -S65536 239.
+31 30 31 2e 33 2e 31 30 20 31 32 30 30 30 20 31         101.3.10 12000 1
+35 20 31 37 32 2e 33 31 2e 30 2e 31 00                  5 172.31.0.1.
+echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 15 172.31.0.1
+15:09:06.894083 172.31.0.1.53773 9 bytes:
+4d 65 73 73 61 67 65 20 30                              Message 0
+15:09:07.910453 172.31.0.1.53773 9 bytes:
+4d 65 73 73 61 67 65 20 31                              Message 1
+15:09:08.921685 172.31.0.1.53773 9 bytes:
+4d 65 73 73 61 67 65 20 32                              Message 2
+^C
+````
+
+Win:
+````
+C:> msend 239.101.3.10 12000 15 172.31.0.1
+Equiv cmd line: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 15 172.31.0.1
 Sending 9 bytes
 Sending 9 bytes
 Sending 9 bytes
