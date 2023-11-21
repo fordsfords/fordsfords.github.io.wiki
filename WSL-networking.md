@@ -162,6 +162,7 @@ echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 -u 172.31.8.31 12000
 ^C
 ````
 The Warning indicates that Linux needs a larger maximum socket buffer.
+See [this](https://ultramessaging.github.io/thpm/thpm.html#UDP-BUFFER-KERNEL-DEFAULTS).
 
 Win:
 ````
@@ -229,6 +230,7 @@ echo sender equiv cmd: msend -b1 -m0 -n0 -p1000 -s0 -S65536 239.101.3.10 12000 1
 ^C
 ````
 The Warning indicates that Linux needs a larger maximum socket buffer.
+See [this](https://ultramessaging.github.io/thpm/thpm.html#UDP-BUFFER-KERNEL-DEFAULTS).
 
 Win:
 ````
