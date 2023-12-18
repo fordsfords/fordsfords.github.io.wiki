@@ -161,6 +161,21 @@ Merge branches:
 $ git merge test3
 ````
 
+# Undo (Cancel Changes):
+https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/ - long page. Short version: if a modified file hasn't been "staged" yet:
+
+````
+git checkout -- file
+````
+If it is staged but not committed:
+````
+git reset HEAD file
+````
+If it is committed (need to experiment to understand):
+````
+git revert commit-id
+````
+
 # Why?
 
 I've been a happy user of github desktop for some time. I like the GUI.
