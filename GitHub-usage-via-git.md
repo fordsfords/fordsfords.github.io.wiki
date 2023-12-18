@@ -176,6 +176,42 @@ If it is committed (need to experiment to understand):
 git revert commit-id
 ````
 
+# Mini Cheat Sheet
+
+````
+Create repo using web interface. Then clone.
+When create repo, grant um_engineers admin
+  (Settings, Collaborators and teams, Manage access)
+
+git clone git@github.com:UltraMessaging/mon_demo.git
+git clone git@github.com:fordsfords/mkbin.git
+
+git add .
+git status
+git commit -m "comment"
+git push
+
+git fetch
+git checkout mybranch  # if necessary
+git merge
+
+git diff [file]
+git diff --staged [file]
+
+# Cancel changes (pre-stage):
+git checkout -- file
+
+# Cancel changes (staged):
+git reset HEAD file
+
+# gh-pages
+git fetch
+git checkout gh-pages
+git merge main
+git push
+git checkout main
+````
+
 # Resources
 
 * https://git-scm.com/docs/ - master documentation.
