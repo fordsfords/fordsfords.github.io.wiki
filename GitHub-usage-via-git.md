@@ -176,6 +176,12 @@ If it is committed (need to experiment to understand):
 git revert commit-id
 ````
 
+# Resources
+
+* https://git-scm.com/docs/ - master documentation.
+* [[Wiki-cheat-sheet#Local_Editing]] - git commands for local Wiki editing.
+* https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
+
 # Why?
 
 I've been a happy user of github desktop for some time. I like the GUI.
