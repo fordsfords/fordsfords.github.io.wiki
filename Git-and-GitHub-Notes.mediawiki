@@ -28,7 +28,7 @@ git revert commit-id
 
 * [https://git-scm.com/docs/] - master documentation.
 
-* [[Wiki-cheat-sheet#Local_Editing]] - git commands for local Wiki editing.
+* [[Wiki-cheat-sheet#local-editing]] - git commands for local Wiki editing.
 
 * [https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners]
 
