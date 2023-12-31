@@ -161,6 +161,63 @@ Merge branches:
 $ git merge test3
 ````
 
+# Undo (Cancel Changes):
+https://docs.gitlab.com/ee/topics/git/numerous_undo_possibilities_in_git/ - long page. Short version: if a modified file hasn't been "staged" yet:
+
+````
+git checkout -- file
+````
+If it is staged but not committed:
+````
+git reset HEAD file
+````
+If it is committed (need to experiment to understand):
+````
+git revert commit-id
+````
+
+# Mini Cheat Sheet
+
+````
+Create repo using web interface. Then clone.
+When create repo, grant um_engineers admin
+  (Settings, Collaborators and teams, Manage access)
+
+git clone git@github.com:UltraMessaging/mon_demo.git
+git clone git@github.com:fordsfords/mkbin.git
+
+git add .
+git status
+git commit -m "comment"
+git push
+
+git fetch
+git checkout mybranch  # if necessary
+git merge
+
+git diff [file]
+git diff --staged [file]
+
+# Cancel changes (pre-stage):
+git checkout -- file
+
+# Cancel changes (staged):
+git reset HEAD file
+
+# gh-pages
+git fetch
+git checkout gh-pages
+git merge main
+git push
+git checkout main
+````
+
+# Resources
+
+* https://git-scm.com/docs/ - master documentation.
+* [[Wiki-cheat-sheet#Local_Editing]] - git commands for local Wiki editing.
+* https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
+
 # Why?
 
 I've been a happy user of github desktop for some time. I like the GUI.

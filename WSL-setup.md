@@ -1,11 +1,15 @@
 Tips on setting up Ubuntu WSL on my new Winders work laptop.
 
-__TOC__
 
+## Basic Setup
 
-== Basic Setup ==
+Win:
+````
+wsl -u root -- passwd
+````
 
-<pre>
+WSL:
+````
 export EDITOR="vi"
 sudo apt purge nano
 https://github.com/fordsfords/fordsfords.github.io/wiki/WSL-setup
@@ -23,27 +27,26 @@ sudo apt install cmake
 sudo apt install autopoint
 sudo apt install fswatch
 sudo apt install net-tools
-</pre>
+````
 
-
-== fswatch ==
+## fswatch
 
 Used GitHub to fork/clone https://github.com/emcrisostomo/fswatch
 
-<pre>
+````
 ./autogen.sh
-</pre>
+````
 
 Problems, problems. Then found out all I needed to do is "sudo apt install fswatch"
 
-== Cron ==
+## Cron
 
 Using a combination of https://blog.snowme34.com/post/schedule-tasks-using-crontab-on-windows-10-with-wsl/index.html and https://askubuntu.com/questions/1165969/ubuntu-18-04-on-wsl-cron-daemon-not-running-after-reboot
 
 I couldn't get taskmanager to work.
 
 In WSL:
-<pre>
+````
 $ ls -l /usr/local/bin/cronstart.sh
 -rwxr-xr-x 1 root root 119 Jul 30 13:40 /usr/local/bin/cronstart.sh
 $ cat /usr/local/bin/cronstart.sh
@@ -53,7 +56,6 @@ echo "chronstart.sh: `date` cron start" >/tmp/chronstart.log
 
 service cron start >>/tmp/chronstart.log 2>&1
 $
-</pre>x 1 root root 119 Jul 30 13:40 /usr/local/bin/cronstart.sh
 $ cat /usr/local/bin/cronstart.sh
 #!/bin/sh
 
@@ -61,7 +63,7 @@ echo "chronstart.sh: `date` cron start" >/tmp/chronstart.log
 
 service cron start >>/tmp/chronstart.log 2>&1
 $
-</pre>
+````
 
 Then, Windows "run" shell:startup
 * New shortcut
@@ -69,6 +71,6 @@ Then, Windows "run" shell:startup
 * Properties:
 * Under "general" name it "Start wsl cron"
 * sudo visudo -f /etc/sudoers.d/cronstart
-<pre>
+````
 sford ALL=(ALL) NOPASSWD: /usr/local/bin/cronstart.sh
-</pre>
+````
