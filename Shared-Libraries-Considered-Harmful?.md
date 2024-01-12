@@ -1,6 +1,6 @@
 Shared Objects (.so files) ... HUH! ... what is it good for? (Absolutely nothing?)
 
-[Linus seems to think so.](https://lore.kernel.org/lkml/CAHk-=whs8QZf3YnifdLv57+FhBi5_WeNTG1B-suOES=RcUSmQg@mail.gmail.com/). When he says, "...they also add lots of unnecessary dependencies and complexity, and almost no shared libraries are actually version-safe... he's talking about [Dependency hell](https://en.wikipedia.org/wiki/Dependency_hell) (a.k.a. [DLL Hell](https://en.wikipedia.org/wiki/DLL_Hell).
+[Linus seems to think so.](https://lore.kernel.org/lkml/CAHk-=whs8QZf3YnifdLv57+FhBi5_WeNTG1B-suOES=RcUSmQg@mail.gmail.com/). When he says, "...they also add lots of unnecessary dependencies and complexity, and almost no shared libraries are actually version-safe... he's talking about [Dependency hell](https://en.wikipedia.org/wiki/Dependency_hell) (a.k.a. [DLL Hell](https://en.wikipedia.org/wiki/DLL_Hell)).
 
 But, as Linus pointed out, shared libs are sometimes used as an extension model. That's what NSS and iconv are basically doing.
 
