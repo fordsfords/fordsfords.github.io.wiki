@@ -64,6 +64,7 @@ WELCOME TO ROCKY LINUX
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
 ** DNS servers: 192.168.1.1
+** Require IPv4 addressing for this connection to complete
 ** Save, Done
 * Installation Destination
 ** Select disk
