@@ -19,7 +19,7 @@ alias blunjo='ssh sford@blunjo'
 
 === Creation of Flash Drive ===
 
-* Went to [https://centos.org] and downloaded Linux DVD ISO onto my Mac
+* Went to [https://rockylinux.org/download] and downloaded x86_64 minimal onto my Mac
 * Then withOUT flash drive plugged in:
 <pre>
 diskutil list
@@ -50,15 +50,16 @@ We want it to boot to USB before the hard disk.
 * Apply
 * Exit (Should automatically reset)
 
-==== Install CentOS ====
+==== Install Rocky Linux ====
 
-Goes to CentOS Linux screen
+Goes to Rocky Linux screen
 * To install type I, enter.
 
-WELCOME TO CENTOS LINUX
+WELCOME TO ROCKY LINUX
 
 * English (United States), continue
-* Software Selection, '''Server with GUI''', Debugging tools, Container Management, Development tools, Headless management, DONE
+* Software Selection, ''''Minimal Install''', '''Standard''', DONE
+** (Previously with CentOS: Software Selection, '''Server with GUI''', Debugging tools, Container Management, Development tools, Headless management, DONE)
 * Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
