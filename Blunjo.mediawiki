@@ -28,7 +28,7 @@ diskutil list
 <pre>
 diskutil list
 </pre>
-* On my system, disk3 is the new one.
+* On my system, disk2 is the new one.
 <pre>
 diskutil unmountDisk /dev/disk3
 sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/disk3
