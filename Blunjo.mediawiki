@@ -30,11 +30,11 @@ diskutil list
 </pre>
 * On my system, disk2 is the new one.
 <pre>
-diskutil unmountDisk /dev/disk3
-sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/disk3
+diskutil unmountDisk /dev/disk2
+sudo dd if=Downloads/CentOS-8-x86_64-1905-dvd1.iso of=/dev/disk2
 </pre>
 
-(In my experimentation, /dev/rdisk3 runs at .34 MB/s, while /dev/disk3 runs at 1.52 MB/s - over 4x faster.)
+(In my experimentation, /dev/rdisk2 runs at .34 MB/s, while /dev/disk2 runs at 1.52 MB/s - over 4x faster.)
 
 === Install Blunjo ===
 
