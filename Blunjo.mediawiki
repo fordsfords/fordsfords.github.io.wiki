@@ -60,7 +60,7 @@ WELCOME TO ROCKY LINUX
 * English (United States), continue
 * Software Selection, ''''Minimal Install''', '''Standard''', DONE
 ** (Previously with CentOS: Software Selection, '''Server with GUI''', Debugging tools, Container Management, Development tools, Headless management, DONE)
-* Network Host Name, Host name: blunjo.localdomain, Ethernet (eno1) switch to ON, Configure
+* Network Host Name, Host name: blunjo, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
 ** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
 ** DNS servers: 192.168.1.1
