@@ -94,6 +94,7 @@ Edit $HOME/.bashrc and add:
 <pre>
 export TERM="xterm-mono"
 set -o vi
+unalias -a
 </pre>
 Add sford to sudo
 <pre>
