@@ -89,7 +89,13 @@ wget https://raw.githubusercontent.com/wiki/fordsfords/fordsfords.github.io/Bash
 mv Bashrc .bashrc
 </pre>
 
-* Add as sudoer:
+* As root:
+Edit $HOME/.bashrc and add:
+<pre>
+export TERM="xterm-mono"
+set -o vi
+</pre>
+Add sford to sudo
 <pre>
 visudo
 </pre>
