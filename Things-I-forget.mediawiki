@@ -273,3 +273,11 @@ iptables -F  # delete all rules.
 # Block port 12000 (in and out)
 iptables -A INPUT -p tcp --dport 12000 -j DROP; iptables -A OUTPUT -p tcp --sport 12000 -j DROP
 </pre>
+
+== Simulate Net Delay ==
+
+<pre>
+sudo tc qdisc add dev vlan448 root netem delay 30ms
+
+sudo tc qdisc delete dev vlan448 root netem delay 30ms
+</pre>
