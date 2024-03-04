@@ -4,6 +4,13 @@ It used to be so simple. Your C program generates a segv, and leaves a "core" fi
 
 Now finding a core file requires special wizard knowledge and I swear every freaking Linux system out there is different.
 
+What are we using?
+````
+$ sysctl kernel.core_pattern
+kernel.core_pattern = |/usr/libexec/abrt-hook-ccpp %s %c %p %u %g %t %P %I %h %e
+````
+Abrt.
+
 # Abrt
 
 RedHat 6/7/8
@@ -15,6 +22,8 @@ https://abrt.readthedocs.io/en/latest/usage.html
 To collect core dumps from unpackaged software (such as in-house developed applications), do the following:
 * Edit /etc/abrt/abrt-action-save-package-data.conf
 * Change ProcessUnpackaged to yes.
+
+
 
 ````
 $ abrt-cli list
