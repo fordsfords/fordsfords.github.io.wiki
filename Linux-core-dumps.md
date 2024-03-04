@@ -11,6 +11,15 @@ kernel.core_pattern = |/usr/libexec/abrt-hook-ccpp %s %c %p %u %g %t %P %I %h %e
 ````
 Abrt.
 
+SIMPLIFY!
+
+````
+$ egrep kernel.core_pattern /etc/sysctl.conf
+$ # if found, edit it. Else:
+$ sudo echo "kernel.core_pattern=core.%p" >>/etc/sysctl.conf
+$ sudo sysctl kernel.core_pattern=core.%p
+````
+
 # Abrt
 
 RedHat 6/7/8
