@@ -177,16 +177,9 @@ uint64_t
 
 ==== GDB ====
 
-See: https://darkdust.net/files/GDB%20Cheat%20Sheet.pdf
+See: [[gdb notes]]
 
-<pre>
-gdb --args program -a -b -c
-run
-bt  # backtrace
-info threads
-thread 2
-frame 7
-</pre>
+See: https://darkdust.net/files/GDB%20Cheat%20Sheet.pdf
 
 === Python Stuff ===
 
