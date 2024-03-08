@@ -314,12 +314,19 @@ $ tr '\0' '\n' </proc/12345/environ | egrep "^HOME="
 HOME=/home/sford
 </pre>
 
-=== Sed ===
+=== Sed Version ===
 BSD and GNU sed differ in [https://blog.geeky-boy.com/2020/11/using-sed-in-place-gnu-vs-bsd.html annoying ways]. This works for both:
 <pre>
 sed -i.bak -e "s/x/y/" x
 </pre>
 The lack of space between "-i" and ".bak" is important.
+
+=== Rotate File Lines ===
+
+Move the first line to the end of the file. (see [https://blog.geeky-boy.com/2014/04/cute-sed-trick-rotate-file.html blog entry].)
+<pre>
+sed -i.bak -e '1h;1d;$G' my_file.txt
+</pre>
 
 === Noglob ===
 <pre>
