@@ -269,8 +269,62 @@ iptables -A INPUT -p tcp --dport 12000 -j DROP; iptables -A OUTPUT -p tcp --spor
 
 == Simulate Net Delay ==
 
+I haven't actually played with these much.
+
 <pre>
 sudo tc qdisc add dev vlan448 root netem delay 30ms
 
 sudo tc qdisc delete dev vlan448 root netem delay 30ms
+</pre>
+
+== Cute Shell Tricks ==
+
+=== noclobber ===
+
+If you have multiple shell processes on a host and you only want the first one to dump its results:
+<pre>
+DO_DUMP=0
+set -o noclobber
+if date >outfile; then :
+  DO_DUMP=1
+fi >/dev/null  # we don't need to see noclobber errors
+
+if [ "$DO_DUMP" -eq 1 ]; then :
+  dump results
+fi >>outfile 2>&1
+</pre>
+
+=== process substitution ===
+
+Compare two directories filenames:
+<pre>
+diff <(ls -1 dir1) <(ls -1 dir2)
+</pre>
+
+Process stdout and stderr separately:
+<pre>
+process_foo > >(format_foo >foo.txt) 2> >(alert_operator)
+</pre>
+Note the space between the two ">" characters - this is needed. Without the space, ">>" is treated as the append redirection.
+
+=== See Process Environment ===
+The /proc/12345/environ file has nulls instead of newlines. I guess that's because an env var can contain newlines, which means the method below is brittle.
+<pre>
+$ tr '\0' '\n' </proc/12345/environ | egrep "^HOME="
+HOME=/home/sford
+</pre>
+
+=== Sed ===
+BSD and GNU sed differ in [https://blog.geeky-boy.com/2020/11/using-sed-in-place-gnu-vs-bsd.html annoying ways]. This works for both:
+<pre>
+sed -i.bak -e "s/x/y/" x
+</pre>
+The lack of space between "-i" and ".bak" is important.
+
+=== Noglob ===
+<pre>
+EXCL='--exclude *.o' # default
+set -o noglob
+rsync -a $EXCL my_src_dir/ orion:my_src_dir
+set +o noglob
 </pre>
