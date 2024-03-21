@@ -1,8 +1,10 @@
-This is my personal Wiki. It is stored as part of my fordsfords.github.io repo, which is the landing page for my github "pages". (See [https://pages.github.com/ github doc].)
+This is my personal Wiki. It is stored as part of my fordsfords.github.io repo, which is the landing page for my github "pages". (See [github doc](https://pages.github.com/).)
 
 In other words, this wiki is not documentation *about* the fordsfords.github.io repo, I just chose this repo to be the host for my general-purpose personal wiki.
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
+
+* [[Reading List]]
 
 * [[Things I forget]]
 
@@ -35,6 +37,6 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 Here are some sites I often refer to:
 
-* [https://perldoc.perl.org]
+* https://perldoc.perl.org
 
-* [https://docs.oracle.com/javase/7/docs/api/java/lang/String.html]
+* https://docs.oracle.com/javase/7/docs/api/java/lang/String.html
