@@ -22,7 +22,8 @@ $ sudo dotnet workload update
 ...
 $ mkdir tst
 $ cd tst
-$ dotnet new console --framework net8.0 --use-program-main
+$ # Use directory name as program name.
+$ dotnet new console --use-program-main
 ...
 $ ls
 Program.cs  obj/  tst.csproj
