@@ -80,3 +80,8 @@ sford ALL=(ALL) NOPASSWD: /usr/local/bin/cronstart.sh
 sudo apt-get update
 sudo apt-get upgrade
 ````
+
+If get "The following packages have been kept back:...", see https://askubuntu.com/questions/1278688/the-following-packages-have-been-kept-back-safe-to-force-install/1398989#1398989
+````
+sudo apt-get --with-new-pkgs upgrade
+````
