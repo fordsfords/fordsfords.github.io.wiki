@@ -74,3 +74,9 @@ Then, Windows "run" shell:startup
 ````
 sford ALL=(ALL) NOPASSWD: /usr/local/bin/cronstart.sh
 ````
+## Periodic Maintenance
+
+````
+sudo apt-get update
+sudo apt-get upgrade
+````
