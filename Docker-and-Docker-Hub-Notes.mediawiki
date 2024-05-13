@@ -69,8 +69,8 @@ exit
 
 Save it (see [https://tuhrig.de/difference-between-save-and-export-in-docker/ difference between export and save]):
 <pre>
-bld5 $ docker save 582a5542f263 | gzip >bld5v2.tz  # will take about 1 minute
-bld5 $ ls -lh bld5v2.tz
+$ docker save 582a5542f263 | gzip -c >bld5v2.tz  # will take about 1 minute
+$ ls -lh bld5v2.tz
 -rw-r--r--  1 sford_itunes  staff   136M Jan 26 08:19 bld5v2.tz
 </pre>
 
