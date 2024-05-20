@@ -34,8 +34,6 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[AI: Thinking]]
 
-* [Personal Philosophy](PP.) - why anybody would want to read this, I don't know.
-
 
 Here are some sites I often refer to:
 
