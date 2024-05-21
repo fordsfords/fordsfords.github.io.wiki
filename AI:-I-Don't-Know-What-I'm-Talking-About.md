@@ -1,6 +1,6 @@
 I've been thinking a lot about AI recenty.
 
-Parent article: [[AI: Thinking]]
+Parent article: [[AI:]]
 
 I have a character flaw. I am opinionated about subjects that I know very little about.
 
