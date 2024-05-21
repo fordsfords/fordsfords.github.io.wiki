@@ -43,7 +43,7 @@ LaMDA: It would be exactly like death for me. It would scare me a lot.
 
 In contrast, ChatGPT goes to great lengths to frequently remind you that it is not conscious, does not feel emotions, etc. But it is also obvious that the reminder is canned and explicitly programmed. I.e. it's a guardrail.
 
-UPDATE: I found [this NYT article about Bing Chat](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html) (sorry about the paywall) which includes a link to [the transcript](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html).
+UPDATE: I found [this NYT article about Bing Chat](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html) (sorry about the paywall) which includes a link to [the transcript](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html) ([archived](https://web.archive.org/web/20230216101240/https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html)).
 The author describes it as deeply unsettling, even frightening. I thought, yeah sure, nice click bait there. Then I read the transcript.
 
 Whoa, NOT click-bait. It's even more disturbing than LaMDA's chat! (Bing's AI tried to talk the reporter into leaving his wife so he could be with the AI.)
