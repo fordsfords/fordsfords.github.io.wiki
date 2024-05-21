@@ -1,0 +1,22 @@
+I do not believe in God. I do not believe there ever was a God, nor ever be.
+
+I cannot prove this. Nobody can. Neither can anybody prove there is one, or ever was one.
+
+This is not a new debate, and I certainly don't have any new and creative insight to add to the discussion. I'm not going to go through the countless arguments made for and against God. I instead will give my personal reasons for my lack of belief.
+
+In the order of influence:
+
+1. My parents were not particularly religious. I think the most common reason for a person to believe in God is that they were taught to do so. I was not. My father claimed to be an atheist, but I'm not sure he really was. He believed in pre-determined fate (at least he said he did), which is just a different flavor of God. I'm pretty sure my mother believed in God, but she never made any effort (that I can remember) to transfer that belief to me. I was not sent to religious school, nor did I ever go to church. The closest thing to praying we ever did was saying, "God is great, God is good, thank you for the food we eat. Amen." every thanksgiving. And we exchanged presents on Christmas, but never talked about it in any religious way.
+
+2. I was taught to value (secular) education, especially (STEM)[https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics]. This didn't actually encourage atheism, but it set the stage for what came next.
+
+3. I discovered Issac Asimov. Initially, I only knew him by his science fact articles that he wrote for the Magazine of Fantasy and Science Fiction, and which were collected into books. I didn't know anything about the magazine, but I loved the books. Each chapter was a self-contained essay about science, written by one of the great science communicators. Not a dry text book, but a lively, interesting, and accessible explanation, with a sense of humor no less. I devoured these books. It was a long time before I found out that he is better known for his science fiction. I think I was in high school when I read that he was unapologetically an atheist. I had been thinking about atheism before that, and discovering that a well-known person who I idolized was one sealed the deal.
+
+4. And in fourth place -- a distant fourth at that -- are the logical reasons for not believing in God. And there are many. These are the reasons I've spent the most time thinking about (when I think about God at all). These are the reasons that I, in many ways, value the most. Ironic since they aren't the reason for my lack of belief. I fear they are post hoc justification and rationalization. If I had religious parents, I would probably consider myself a mostly secular agnostic. Or maybe not. Who can say?
+
+All that said, the most compelling logical reason for my not believing in God is that there are just too many Gods to choose from, and most of those Gods don't believe in the others.
+* This was more true in history; one flavor of Muslim held that another flavor of Muslim will burn in hell. One flavor of Christian held that another flavor of Christian will burn in hell. And all four flavors believe that Jews will burn in hell. Not to mention the Hindus and Buddhists. Wars, large and small, were fought over competing God concepts.
+  * I've heard the argument that this is not God's fault. It was humans who chose to abuse religious fervor to achieve secular political ends. And that is probably true. But the fact that they got away with it certainly doesn't bode well for believing in God.
+* Nowadays, different religions get along much better, officially at least. But I don't think it's because the religious leaders suddenly discovered the true meaning of Christmas. The social cost of religious intolerance became too high. Warfare became more effective at killing people. Especially with the advent of nuclear weapons, religious leaders really had no choice but to (mostly) tell their followers to just get along.
+* So, since I wasn't raised to believe in a particular God concept, which one should I choose? Whichever one I select, over half the planet will believe I will burn in hell. So whereas [Pascal's Wager](https://en.wikipedia.org/wiki/Pascal%27s_wager) was originally intended to support belief, it has become an argument against. No matter what you choose, you are guaranteed to go to Hell. The only way to win is to not play.
+  * And yes, I know that is not a logically valid argument. But I like the twist so I'm keeping it.
