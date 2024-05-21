@@ -4,7 +4,7 @@ Parent article: [[AI: Moral Status]].
 
 So I've identified [[a number of characteristics|AI: Moral Status]] that are associated with having moral status. And while I'm not sure an AI would need to have all of those characteristics to deserve moral status, I feel it should have most.
 
-But I still have a big problem: [the duck test](https://en.wikipedia.org/wiki/Duck_test), usually expressed as: "If it looks like a duck, swims like a duck, and quacks like a duck, then it probably is a duck."
+But I still have a big problem: the [duck test](https://en.wikipedia.org/wiki/Duck_test), usually expressed as: "If it looks like a duck, swims like a duck, and quacks like a duck, then it probably is a duck."
 
 To which I add the twist, "Even if it isn't really a duck, if it is enough like one, shouldn't it be treated as one (for large enough values of 'enough')?"
 
