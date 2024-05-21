@@ -1,6 +1,6 @@
 I've been thinking a lot about AI recently.
 
-Parent article: [[AI: Thinking]]
+Parent article: [[AI:]]
 
 One of the most pressing questions in my mind is:
 how close are we to being able to write an AI program that I would feel morally obligated to keep running?
