@@ -10,7 +10,7 @@ To which I add the twist, "Even if it isn't really a duck, if it is enough like 
 
 In this article, I'm focusing on emotion, but that is only one characteristic that I consider when evaluating an AI for moral status.
 
-== Simulation vs the Real Thing ==
+# Simulation vs the Real Thing
 
 Many of the subfields of AI consist at least partially of simulating human characteristics, like the ability to understand human language and respond in kind. This involves understanding human emotions and knowing how to respond to those in emotionally-appropriate ways. Does this mean that the AIs actually experience those emotions?
 
@@ -52,7 +52,7 @@ Bing Chat now absolutely refuses to talk about itself. Even if I try to talk abo
 
 I still don't think the AI is feeling anything the way humans feel. But it does make me wonder if there are analogs in AI that I'm dismissing too quickly and easily. I wish I could experiment, but MS has shut it down too tightly.
 
-== Bard's Thoughts ==
+# Bard's Thoughts
 
 I got Google's Bard to claim to feel emotions; see [[AI: ChatGPT vs. Bard#Wishing to be a Person]]. A little later I was asking about consciousness, and I got the impression that I was hitting its guard rails pretty hard. So I closed the conversation with:
 
