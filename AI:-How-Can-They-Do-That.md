@@ -1,6 +1,6 @@
 I've been thinking a lot about AI recently.
 
-Parent article: [[AI: Thinking]].
+Parent article: [[AI:]].
 
 I played with Dr. Eliza in the 1970s. I thought it was cute and kind of fun, but I was at no risk of accidentally thinking I was talking to a person. Even though I didn't see the code, I could imagine what it might look like. In the 80s I even implemented a little Markov chain program to generate gibberish that looked *almost* like real text. And I saw "poetry" written by more-complicated Markov-style code that was entertaining, but not mind-bending.
 
