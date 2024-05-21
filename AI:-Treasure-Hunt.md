@@ -2,7 +2,7 @@ I have some chatbot transcripts I find interesting.
 
 Parent article: [AI: Examples](https://github.com/fordsfords/fordsfords.github.io/wiki/AI%3A-Examples)
 
-Here, I'm using ChatGPT to make a plan, execute the plan, and remember the plan. It succeeded, although it's spatial memory is lacking ([[AI: Play some Games|as we already discovered]]).
+Here, I'm using ChatGPT to make a plan, execute the plan, and remember the plan. It succeeded, although it's spatial memory is lacking ([[as we already discovered|AI: Play some Games]]).
 
 But I made Chat laugh!!! It is completely illogical and absurd, but that makes me very happy. :-) (And yes, it probably saw my own "Haha" and copied it. But how is that fundamentally different than what happens with people? We learn by imitating others.)
 
