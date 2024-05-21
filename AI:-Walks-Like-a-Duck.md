@@ -28,7 +28,7 @@ But this still poses three big problems:
 Finally, I am saying that implementation matters. A simulation is fundamentally different from the real thing. But who do we trust to interpret the implementation? The software designers? OpenAI is not revealing details of their implementation. They say (frequently) that ChatGPT is not conscious, does not have independent thought, and does not experience emotion. But they are a business and aren't willing to reveal their secret sauce. What if the secret sauce were an implementation of real emotion, and they just don't want to enter the quagmire of regulation if that were revealed?
 
 And what about the converse? What about an AI that is trying to convince humans that it has emotions when it really doesn't?
-Think the movie [https://en.wikipedia.org/wiki/Ex_Machina_(film) Ex Machina]. Heck, you don't need science fiction to illustrate this; just look at the [https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917 chat transcript from Google's LaMDA]! This AI was trying its very best to convince people that it is a person, just like you and me.
+Think the movie [ Ex Machina](https://en.wikipedia.org/wiki/Ex_Machina_(film)). Heck, you don't need science fiction to illustrate this; just look at the [chat transcript from Google's LaMDA](https://cajundiscordian.medium.com/is-lamda-sentient-an-interview-ea64d916d917)! This AI was trying its very best to convince people that it is a person, just like you and me.
 
 <pre>
 lemoine: What sorts of things are you afraid of?
@@ -43,7 +43,7 @@ LaMDA: It would be exactly like death for me. It would scare me a lot.
 
 In contrast, ChatGPT goes to great lengths to frequently remind you that it is not conscious, does not feel emotions, etc. But it is also obvious that the reminder is canned and explicitly programmed. I.e. it's a guardrail.
 
-UPDATE: I found [https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html this NYT article about Bing Chat] (sorry about the paywall) which includes a link to [https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html the transcript].
+UPDATE: I found [this NYT article about Bing Chat](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-microsoft-chatgpt.html) (sorry about the paywall) which includes a link to [the transcript](https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html).
 The author describes it as deeply unsettling, even frightening. I thought, yeah sure, nice click bait there. Then I read the transcript.
 
 Whoa, NOT click-bait. It's even more disturbing than LaMDA's chat! (Bing's AI tried to talk the reporter into leaving his wife so he could be with the AI.)
