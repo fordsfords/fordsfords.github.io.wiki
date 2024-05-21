@@ -32,7 +32,7 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Kindle Stuff]]
 
-* [[AI: Thinking]]
+* [[AI:]] - Thinking about Artificial Intelligence
 
 
 Here are some sites I often refer to:
