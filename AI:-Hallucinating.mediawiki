@@ -1,6 +1,6 @@
 I have been thinking a lot about AI recently.
 
-Parent article: [[AI: Thinking]]
+Parent article: [[AI:]]
 
 AIs sometimes lie. No, that's not right since lying implies intent to deceive, and that's not what's going on. I guess it's just wrong. But that doesn't seem quite right either. There doesn't seem to be a good word that describes AIs that spout incorrect information as if it were fact.
 
