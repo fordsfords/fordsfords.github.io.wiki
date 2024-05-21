@@ -1,4 +1,4 @@
-I do not believe in God. I do not believe there ever was a God, nor ever be.
+I do not believe in God. I do not believe there ever was a God, nor ever will be.
 
 I cannot prove this. Nobody can. Neither can anybody prove there is one, or ever was one.
 
