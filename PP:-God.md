@@ -1,12 +1,12 @@
 I do not believe in God. I do not believe there ever was a God, nor ever will be.
 
-I cannot prove this. Nobody can. Neither can anybody prove there is one, or ever was one.
+I cannot prove this. Nobody can. Neither can anybody prove there is/was one.
 
 This is not a new debate, and I certainly don't have any new and creative insight to add to the discussion. I'm not going to go through the countless arguments made for and against God. I instead will give my personal reasons for my lack of belief.
 
 In the order of influence:
 
-1. My parents were not particularly religious. I think the most common reason for a person to believe in God is that they were taught to do so. I was not. My father claimed to be an atheist, but I'm not sure he really was. He believed in pre-determined fate (at least he said he did), which is just a different flavor of God. I'm pretty sure my mother believed in God, but she never made any effort (that I can remember) to transfer that belief to me. I was not sent to religious school, nor did I ever go to church. The closest thing to praying we ever did was saying, "God is great, God is good, thank you for the food we eat. Amen." every thanksgiving. And we exchanged presents on Christmas, but never talked about it in any religious way.
+1. My parents were not particularly religious. I think the most common reason for a person to believe in God is that they were taught to do so. I was not. My father claimed to be an atheist, but I'm not sure he really was. He believed in pre-determined fate (at least he said he did), which is just a different flavor of God. I'm pretty sure my mother believed in God, but she never made any effort (that I can remember) to transfer that belief to me. I was not sent to religious school, nor did I ever go to church. The closest thing to praying we ever did was saying, "God is great, God is good, thank you for the food we eat. Amen" every Thanksgiving. And we exchanged presents on Christmas, but never talked about it in any religious way.
 
 2. I was taught to value (secular) education, especially [STEM](https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics). This didn't actually encourage atheism, but it set the stage for what came next.
 
