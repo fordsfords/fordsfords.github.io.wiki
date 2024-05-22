@@ -28,3 +28,5 @@ Well, first of all, secular Judaism is a real thing. There are plenty of Jewish 
 Secondly, who says I'm Jewish? I say so. The rabbi who converted me says so. But no Israeli rabbi would accept my conversion. In fact, a US Conservative rabbi wouldn't, never mind a US Orthodox rabbi. And you get back to the same old argument - when you really look closely, there are so many Judaisms, with each more traditional considering all the less-traditional groups to be not good Jews. To be fair, even the most ultra-Orthodox don't think the Reform Jews are going to hell, they'll just have to endure some stern lectures from God.
 
 So, am I Jewish? Probably less so now than I was 40 years ago. Or even one year ago; the recent [[OP: War in Gaza]] is making me re-think my opinion of Israel, and even Jews in general. But yeah, I'm Jewish enough for me.
+
+Back to [[PP:]].
