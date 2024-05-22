@@ -1,0 +1,11 @@
+I have a low opinion of humanity.
+
+This is nothing new. Most ancient religious texts concern themselves greatly with the bad things that people do.
+
+I used to be convinced that humanity was getting better. Certainly (life in general is better than it used to be)[https://www.vox.com/the-big-idea/2016/12/23/14062168/history-global-conditions-charts-life-span-poverty]. Technological advances in medicine, transportation, energy production and distribution, food production and distribution have made the lives of the vast majority of people on the earth better than 100 years ago. And live 100 years ago was much better than 200 years ago.
+
+So sure, the lives of people are better, but people themselves are not, at least not by much.
+
+For example, people finally abolished slavery. And in the US, the thing that replaced it was sharecropping, Jim Crow, red-lining, and any number of other forms of then-legal discrimination, which weren't much better than slavery. Jim Crow was finally abolished, as have been most forms of legal discrimination, but there are still millions of people who are legally in forms of [wage slavery](https://en.wikipedia.org/wiki/Wage_slavery), which is flourishing in the digital gig economy. This is an improvement over old-fashioned slavery in that there is some generational upwards mobility (although social ills may limit that), but tell that to an immigrant who works 16 hours a day for barely enough to keep his family alive.
+
+But the thing that probably bothers me the most is the [post-truth](https://en.wikipedia.org/wiki/Post-truth) notion that expertise in general, and science in particular, are untrustworthy. In Western society (the only society I have any hope of commenting on), belief in a flat earth had died to trivial numbers ... until the rise of social media empowered people to discovered geographically-diverse like-minded groups. This gave people permission to hold unpopular opinions, which is its own form of attraction, resulting in huge numbers of anti-VAXers, flat-earthers, climate change deniers, and so on. It's cool to be an outcast so long as you have a crowd of fellow outcasts telling you how cool you are.
