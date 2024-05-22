@@ -2,7 +2,7 @@ I have a low opinion of humanity.
 
 This is nothing new. Most ancient religious texts concern themselves greatly with the bad things that people do.
 
-I used to be convinced that humanity was getting better. Certainly [life in general is better than it used to be](https://www.vox.com/the-big-idea/2016/12/23/14062168/history-global-conditions-charts-life-span-poverty). Technological advances in medicine, transportation, energy production and distribution, food production and distribution have made the lives of the vast majority of people on the earth better than 100 years ago. And live 100 years ago was much better than 200 years ago.
+I used to be convinced that humanity was getting better. Certainly [life in general is better than it used to be](https://www.vox.com/the-big-idea/2016/12/23/14062168/history-global-conditions-charts-life-span-poverty). Technological advances in medicine, transportation, energy production and distribution, food production and distribution have made the lives of the vast majority of people on the earth better than 100 years ago. (And life 100 years ago was much better than 200 years ago. And so on.)
 
 So sure, the lives of people are better, but people themselves are not, at least not by much.
 
