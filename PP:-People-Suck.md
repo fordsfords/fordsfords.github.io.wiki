@@ -1,4 +1,4 @@
-[[PO: In my opinion]], people suck.
+[[In my opinion|PO:]], people suck.
 
 This is nothing new. Most ancient religious texts concern themselves greatly with the bad things that people do.
 
