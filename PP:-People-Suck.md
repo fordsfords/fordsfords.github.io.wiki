@@ -14,4 +14,6 @@ So we took a step forward with slavery, and a step backward with truth. A step f
 
 And by the way, I suck too. I tell myself that I suck less than average, but I'm not sure that's true.
 
+([Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell) once said, "The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt." He might praise me for my self-examination, but he also understood that intelligence [won't necessarily save the world](https://russell-j.com/0583TS.HTM). Then again, Russell's dead, so who cares what he would think.)
+
 The thing is, we can't help it. Several million years of evolution selected for the characteristics of being mistrustful, paranoid, aggressive, fearful, and clannish. Humans evolved a tendency to form hierarchies. Leaders want followers, followers want a leader. Humans also evolved social cohesion, which means people want to belong to groups. Safety in numbers. Believing the truth is only a survival advantage if it directly benefits you. Tigers are dangerous. This kind of berry is good; that kind bad. A lever can help you move something that your muscles alone can't budge.
