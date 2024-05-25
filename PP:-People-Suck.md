@@ -1,4 +1,4 @@
-I have a low opinion of humanity.
+[[PO: In my opinion]], people suck.
 
 This is nothing new. Most ancient religious texts concern themselves greatly with the bad things that people do.
 
@@ -10,4 +10,6 @@ For example, people finally abolished slavery. And in the US, the thing that rep
 
 But the thing that probably bothers me the most is the [post-truth](https://en.wikipedia.org/wiki/Post-truth) notion that expertise in general, and science in particular, are untrustworthy. In Western society (the only society I have any hope of commenting on), belief in a flat earth had died to trivial numbers ... until the rise of social media empowered people to discovered geographically-diverse like-minded groups. This gave people permission to hold unpopular opinions, which is its own form of attraction, resulting in huge numbers of anti-VAXers, flat-earthers, climate change deniers, and so on. It's cool to be an outcast so long as you have a crowd of fellow outcasts telling you how cool you are.
 
-The thing is, we can't help it. Several million years of evolution selected for the characteristics of being mistrustful, paranoid, aggressive, fearful, and clannish. Humans evolved a tendency to form hierarchies. Leaders want followers, followers want a leader. Humans also evolved social cohesion, which means people want to belong to groups. Safety in numbers. Believing the truth is only a survival advantage if it directly benefits you. Tigers are dangerous. This kind of berry is good; that kind bad. A lever can help you move something that your muscles alone can't budge. 
+And by the way, I suck too. I tell myself that I suck less than average, but I'm not sure that's true.
+
+The thing is, we can't help it. Several million years of evolution selected for the characteristics of being mistrustful, paranoid, aggressive, fearful, and clannish. Humans evolved a tendency to form hierarchies. Leaders want followers, followers want a leader. Humans also evolved social cohesion, which means people want to belong to groups. Safety in numbers. Believing the truth is only a survival advantage if it directly benefits you. Tigers are dangerous. This kind of berry is good; that kind bad. A lever can help you move something that your muscles alone can't budge.
