@@ -6,6 +6,4 @@ But that value hasn't always been widely held. A thousand years ago, slavery was
 
 So, have we "advanced" in our morals? Or are we just different? Or is it all meaningless, and why am I wasting time thinking about it when I've already decided that nothing matters?
 
-Well, it matters to *me*, and that's good enough for me. As it happens, it seems to matter to quite a few people throughout history. I think we are evolutionarily predisposed to 
-
-Many people have constructed moral frameworks from some set of first principles. And it's probably a good idea to review the frameworks that are widely-regarded as 
+Well, it matters to *me*, and that's good enough for me. As it happens, it seems to matter to quite a few people throughout history. I think we are evolutionarily predisposed to care about morals. Many people have constructed moral frameworks from some set of first principles. And it's probably a good idea to review the frameworks that are widely-regarded as influential. And maybe I will review them someday. But I've played with trying to develop my own moral framework from a set of first principles, and I don't think I have the right kind of mind for it. I get bogged down. So I'm mostly going with the moral framework that I learned from my childhood influencers (parents, teachers, peers, etc), and trying to make sense out of the world from there.
