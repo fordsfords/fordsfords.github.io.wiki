@@ -168,6 +168,17 @@ See: http://www.geeky-boy.com/rstone/
 
 See: https://github.com/fordsfords/skeleton
 
+
+=== Perl Stuff ===
+
+<pre>
+LANG=C perl -anle 'print $_;'
+</pre>
+* -a = auto-split into @F
+* -n = automatic "while(<>)" loop
+* -l = auto-chomp, auto print \n
+* -e program
+
 === C Stuff ===
 
 uint64_t
