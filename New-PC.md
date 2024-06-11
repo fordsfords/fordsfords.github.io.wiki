@@ -12,9 +12,9 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * Preview (which has surprisingly good PDF manipulation functionality)
 * Music - I guess Win 11 has a new media player.
 * Books
-* iPhone integration (photos, music, notes). Looks like https://support.apple.com/en-us/118290
+* iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
 
-Office 365 will give me the first three.
+Office 365 will give me the first three, but will it let me sync contacts to iphone?
 
 ## Brew
 
@@ -27,3 +27,6 @@ Brew is another thing that Mac has that Windows does not, but Brew is mostly to 
 * Github Desktop (?)
 * Basic
 
+# Transferring Stuff
+
+* Bookmarks (turned on Chrome sync).
