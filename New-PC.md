@@ -16,6 +16,18 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 
 Office 365 will give me the first three, but will it let me sync contacts to iphone?
 
+## Contacts
+
+Ugh. I don't like this, but I guess I trusted one evil corporation with my private data, so why not another? Besides, I have some evidence that my contacts leaked out a number of years ago.
+
+I exported my apple contacts, which did not include notes (and probably other things like birthdays). I imported that into Google. So now Google has my whole contact list.
+
+From Mac, I enabled contacts in the google account. Now the contacts app has two sets of contacts, one for icloud and the other for google.
+
+Google contacts do not have notes. But icloud.com does.
+
+Outlook can get contacts from google. Maybe also from iCloud? Ideally yes, so that an update on my phone will appear on Outlook. (I wonder if the web-based gmail "client" can sync with icloud...)
+
 ## Brew
 
 Brew is another thing that Mac has that Windows does not, but Brew is mostly to give MacOS more Linux-like tools, and Windows WSL2 is much better for that than Brew. But there may be some exceptions...
