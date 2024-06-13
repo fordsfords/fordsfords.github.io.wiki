@@ -12,3 +12,4 @@ Keyboard is better than Mac, I think. Time will tell.
 * One-time purchased [MS Office Home & Business 2021](https://www.microsoft.com/en-us/microsoft-365/p/office-home-business-2021/cfq7ttc0hpn4).
   * Added gmail account.
   * Had to separately add the google calendar using the super secret string.
+* Change folder views to not hide file extensions and show hidden files, etc.
