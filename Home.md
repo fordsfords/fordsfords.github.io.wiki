@@ -12,6 +12,8 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Wiki cheat sheet]]
 
+* [[Stack Overflow]]
+
 * [[GitHub usage via git]]
 
 * [[Git and GitHub Notes]] - older
