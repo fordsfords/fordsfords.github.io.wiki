@@ -11,10 +11,12 @@ wsl -u root -- passwd
 ````
 
 WSL:
+
 ````
 export EDITOR="vi"
+sudo apt-file update
+sudo apt-get install apt-file
 sudo apt purge nano
-https://github.com/fordsfords/fordsfords.github.io/wiki/WSL-setup
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install gcc
@@ -22,12 +24,8 @@ sudo apt-get install gdb
 sudo apt-get install autotools-dev
 sudo apt-get install autoconf
 sudo apt-get install build-essential
-sudo apt-get install apt-file
-sudo apt-file update
-sudo apt-file search cmake >x - ugh, didn't help!
 sudo apt install cmake
 sudo apt install autopoint
-sudo apt install fswatch
 sudo apt install net-tools
 ````
 
