@@ -22,6 +22,7 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * Unix
   - [[WSL Setup]]
 * Zoom
+* [Swap caps lock and ctrl](https://gist.github.com/joshschmelzle/5e88dabc71014d7427ff01bca3fed33d?permalink_comment_id=4176625#gistcomment-4176625)
 
 
 Office 365 will give me the first three, but will it let me sync contacts to iphone?
