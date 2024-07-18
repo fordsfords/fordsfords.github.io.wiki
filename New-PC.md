@@ -7,12 +7,17 @@ AAAAAAAAANY way... this post is mostly me "thinking out loud".
 One thing about MacOS is it comes pre-loaded with a fair amount of general productivity software that Windows does not.
 
 * Email
-* Calendar
-* Address Book
+  - uninstall existing office tools.
+  - install Office 365
+* Calendar - part of outlook
+* Address Book - part of outlook
 * Preview (which has surprisingly good PDF manipulation functionality)
+  - 
 * Music - I guess Win 11 has a new media player.
 * Books
 * iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
+* Unix
+  - [[WSL Setup]]
 
 Office 365 will give me the first three, but will it let me sync contacts to iphone?
 
