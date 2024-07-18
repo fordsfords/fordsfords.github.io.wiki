@@ -13,11 +13,16 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * Address Book - part of outlook
 * Preview (which has surprisingly good PDF manipulation functionality)
   - [PDF24 Creator](https://tools.pdf24.org/en/creator)
-* Music - iTunes
+* Music
+  - iTunes
+    . Get from MS app store
+    . [download all music](https://discussions.apple.com/thread/7404086?sortBy=best)
 * Books
 * iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
 * Unix
   - [[WSL Setup]]
+* Zoom
+
 
 Office 365 will give me the first three, but will it let me sync contacts to iphone?
 
