@@ -12,8 +12,8 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * Calendar - part of outlook
 * Address Book - part of outlook
 * Preview (which has surprisingly good PDF manipulation functionality)
-  - 
-* Music - I guess Win 11 has a new media player.
+  - [PDF24 Creator](https://tools.pdf24.org/en/creator)
+* Music - iTunes
 * Books
 * iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
 * Unix
