@@ -30,51 +30,6 @@ sudo apt install net-tools
 exit  # script
 ````
 
-## fswatch
-
-Used GitHub to fork/clone https://github.com/emcrisostomo/fswatch
-
-````
-./autogen.sh
-````
-
-Problems, problems. Then found out all I needed to do is "sudo apt install fswatch"
-
-## Cron
-
-Using a combination of https://blog.snowme34.com/post/schedule-tasks-using-crontab-on-windows-10-with-wsl/index.html and https://askubuntu.com/questions/1165969/ubuntu-18-04-on-wsl-cron-daemon-not-running-after-reboot
-
-I couldn't get taskmanager to work.
-
-In WSL:
-````
-$ ls -l /usr/local/bin/cronstart.sh
--rwxr-xr-x 1 root root 119 Jul 30 13:40 /usr/local/bin/cronstart.sh
-$ cat /usr/local/bin/cronstart.sh
-#!/bin/sh
-
-echo "chronstart.sh: `date` cron start" >/tmp/chronstart.log
-
-service cron start >>/tmp/chronstart.log 2>&1
-$
-$ cat /usr/local/bin/cronstart.sh
-#!/bin/sh
-
-echo "chronstart.sh: `date` cron start" >/tmp/chronstart.log
-
-service cron start >>/tmp/chronstart.log 2>&1
-$
-````
-
-Then, Windows "run" shell:startup
-* New shortcut
-* Target: C:\Windows\System32\wsl.exe sudo /usr/local/bin/cronstart.sh
-* Properties:
-* Under "general" name it "Start wsl cron"
-* sudo visudo -f /etc/sudoers.d/cronstart
-````
-sford ALL=(ALL) NOPASSWD: /usr/local/bin/cronstart.sh
-````
 ## Periodic Maintenance
 
 ````
