@@ -14,9 +14,9 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * Preview (which has surprisingly good PDF manipulation functionality)
   - [PDF24 Creator](https://tools.pdf24.org/en/creator)
 * Music
-  - iTunes
-    . Get from MS app store
+  - iTunes (app store).
     . [download all music](https://discussions.apple.com/thread/7404086?sortBy=best)
+  - iCloud for Windows (app store).
 * Books
 * iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
 * Unix
