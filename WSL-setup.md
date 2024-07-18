@@ -14,8 +14,8 @@ WSL:
 
 ````
 export EDITOR="vi"
-sudo apt-file update
-sudo apt-get install apt-file
+set -o vi
+script apt.scr
 sudo apt purge nano
 sudo apt-get update
 sudo apt-get upgrade
@@ -27,6 +27,7 @@ sudo apt-get install build-essential
 sudo apt install cmake
 sudo apt install autopoint
 sudo apt install net-tools
+exit  # script
 ````
 
 ## fswatch
