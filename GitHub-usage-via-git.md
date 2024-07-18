@@ -1,14 +1,7 @@
 
 # Setup
 
-First need to get a newer version of "git" (so that "git init" has the "-b" flag, which I want).
 ````
-$ sudo add-apt-repository ppa:git-core/ppa
-...
-$ sudo apt update
-...
-$ sudo apt install git
-...
 $ mkdir ~/GitHub
 $ cd ~/GitHub
 $ git config --global user.name "Steve Ford"
