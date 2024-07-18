@@ -2,6 +2,10 @@ Well, I finally did it. My personal Mac laptop succumbed to a Pepsi Syndrome inc
 
 AAAAAAAAANY way... this post is mostly me "thinking out loud".
 
+## Hardware
+
+* [Disable touchscreen](https://www.tomshardware.com/how-to/disable-touch-screen-windows).
+
 ## Basic Software
 
 One thing about MacOS is it comes pre-loaded with a fair amount of general productivity software that Windows does not.
