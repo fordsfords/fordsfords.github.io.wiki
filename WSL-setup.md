@@ -3,8 +3,10 @@ Tips on setting up Ubuntu WSL on my new Winders work laptop.
 
 ## Basic Setup
 
-Win:
+Win (cmd tool):
 ````
+wsl --install
+(reboot)
 wsl -u root -- passwd
 ````
 
