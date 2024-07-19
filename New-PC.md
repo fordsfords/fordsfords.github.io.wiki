@@ -5,6 +5,7 @@ AAAAAAAAANY way... this post is mostly me "thinking out loud".
 ## Hardware
 
 * [Disable touchscreen](https://www.tomshardware.com/how-to/disable-touch-screen-windows).
+* Add printer or scanner.
 
 ## Basic Software
 
