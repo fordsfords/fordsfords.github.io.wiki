@@ -22,12 +22,16 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
     . [download all music](https://discussions.apple.com/thread/7404086?sortBy=best)
   - iCloud for Windows (app store).
 * Books
+  - Kindle
+  - PDF24
 * iPhone integration (photos, music, notes, contacts). Looks like https://support.apple.com/en-us/118290
 * Unix
   - [[WSL Setup]]
+* [[GitHub usage via git]]
 * Zoom
 * [Swap caps lock and ctrl](https://gist.github.com/joshschmelzle/5e88dabc71014d7427ff01bca3fed33d?permalink_comment_id=4176625#gistcomment-4176625)
-
+* Display hidden files, file extensions
+  - File explorer, "...", "view" tab, "display full path in title bar", check "show hidden files, folders, drives", uncheck "Hide extensions for known file types", uncheck "Hide protected operating system files"
 
 Office 365 will give me the first three, but will it let me sync contacts to iphone?
 
