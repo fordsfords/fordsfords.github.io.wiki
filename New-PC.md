@@ -4,7 +4,18 @@ AAAAAAAAANY way... this post is mostly me "thinking out loud".
 
 ## Hardware
 
+Q420VA-EVO.I7512, SN:RAN0LP01P335427 [USAS Zenbook 14X](https://www.asus.com/us/laptops/for-home/zenbook/zenbook-14x-oled-q420/) laptop.
+
+* Changed to light mode (I hate dark mode)
+
+* Swapped Caps Lock and left Ctrl keys. Regedit:
+````
+[Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]: "Scancode Map"
+00 00 00 00 00 00 00 00 03 00 00 00 1D 00 3A 00 3A 00 1D 00 00 00 00 00
+````
+
 * [Disable touchscreen](https://www.tomshardware.com/how-to/disable-touch-screen-windows).
+
 * Add printer or scanner.
 
 ## Basic Software
