@@ -24,7 +24,8 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 
 * Email
   - uninstall existing office tools.
-  - install Office 365
+  - install Office 2021 for Outlook (just for Lloyd).
+  - Install mailbird for me. (Doesn't find Lloyd).
 * Calendar - part of outlook
 * Address Book - part of outlook
 * Preview (which has surprisingly good PDF manipulation functionality)
@@ -44,12 +45,13 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 * [Swap caps lock and ctrl](https://gist.github.com/joshschmelzle/5e88dabc71014d7427ff01bca3fed33d?permalink_comment_id=4176625#gistcomment-4176625)
 * Display hidden files, file extensions
   - File explorer, "...", "view" tab, "display full path in title bar", check "show hidden files, folders, drives", uncheck "Hide extensions for known file types", uncheck "Hide protected operating system files"
-
-Office 365 will give me the first three, but will it let me sync contacts to iphone?
+* TightVNC viewer
+* ReMarkable
+* VueScan for scanner
 
 ## Contacts
 
-Ugh. I don't like this, but I guess I trusted one evil corporation with my private data, so why not another? Besides, I have some evidence that my contacts leaked out a number of years ago.
+Ugh. I don't like this, but I guess I trusted one evil corporation with my private data, so why not another? Besides, I have some evidence that my contacts leaked out a number of years ago. I've copied contacts to Google, and mailbird says it "syncs" with google (we shall see). Alternately, icloud lets me at least look up new conacts.
 
 I exported my apple contacts, which did not include notes (and probably other things like birthdays). I imported that into Google. So now Google has my whole contact list.
 
