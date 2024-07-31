@@ -51,15 +51,11 @@ One thing about MacOS is it comes pre-loaded with a fair amount of general produ
 
 ## Contacts
 
-Ugh. I don't like this, but I guess I trusted one evil corporation with my private data, so why not another? Besides, I have some evidence that my contacts leaked out a number of years ago. I've copied contacts to Google, and mailbird says it "syncs" with google (we shall see). Alternately, icloud lets me at least look up new conacts.
+Ugh. I don't like this, but I guess I trusted one evil corporation with my private data, so why not another? Besides, I have some evidence that my contacts leaked out a number of years ago. I exported my apple contacts, which did not include notes (and probably other things like birthdays). I imported that into Google. So now Google has my whole contact list.
 
-I exported my apple contacts, which did not include notes (and probably other things like birthdays). I imported that into Google. So now Google has my whole contact list.
+Mailbird downloaded Google contacts.
 
-From Mac, I enabled contacts in the google account. Now the contacts app has two sets of contacts, one for icloud and the other for google.
-
-Google contacts do not have notes. But icloud.com does.
-
-Outlook can get contacts from google. Maybe also from iCloud? Ideally yes, so that an update on my phone will appear on Outlook. (I wonder if the web-based gmail "client" can sync with icloud...)
+But I don't have active sync between icloud and PC.
 
 ## Brew
 
