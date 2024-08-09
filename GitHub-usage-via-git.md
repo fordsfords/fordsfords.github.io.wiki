@@ -192,7 +192,7 @@ git checkout -- file
 # Cancel changes (staged):
 git reset HEAD file
 
-# gh-pages
+# Update gh-pages (assuming it exists)
 git fetch; git checkout gh-pages; git merge main; git push; git checkout main
 ````
 
