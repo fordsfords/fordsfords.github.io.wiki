@@ -99,8 +99,8 @@ To github.com:UltraMessaging/mon_demo.git
 ````
 $ mv lbm.sh lbm.sh.example
 $ vi lbm.sh.example
-$ git add lbm.sh.example
-$ git rm lbm.sh
+$ git status    # should show new file and deleted file
+$ git add .
 ````
 
 If change mind and want the old lbm.sh back, use "get restore --staged lbm.sh".
@@ -108,29 +108,16 @@ If change mind and want the old lbm.sh back, use "get restore --staged lbm.sh".
 # gh-pages
 
 ````
-$ git fetch
-$ git checkout gh-pages
-$ git merge main
-$ git push
-$ git checkout main
+$ git fetch; git checkout gh-pages; git merge main; git push; git checkout main
 ````
 
 # Branches
 
 Create new branch:
 ````
-$ git branch test1
-$ git checkout test1
+$ git checkout -b test1    # -b creates and switches to it.
 Switched to branch 'test1'
-$ git --set-upstream origin test1
-Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
-remote:
-remote: Create a pull request for 'test1' on GitHub by visiting:
-remote:      https://github.com/fordsfords/vti/pull/new/test1
-remote:
-To github.com:fordsfords/vti.git
- * [new branch]      test1 -> test1
-branch 'test2' set up to track 'origin/test1'.
+$ git push -u origin test1
 ````
 
 Fetch a branch:
@@ -184,10 +171,18 @@ git status
 git commit -m "comment"
 git push
 
-git fetch
-git checkout mybranch  # if necessary
-git merge
+# New branch
+git checkout -b mybranch
+git push -u origin newbranch
 
+# Merge
+git fetch
+git merge otherbranch
+
+# Switch to existing branch
+git checkout mybranch
+
+# Diff
 git diff [file]
 git diff --staged [file]
 
@@ -198,11 +193,7 @@ git checkout -- file
 git reset HEAD file
 
 # gh-pages
-git fetch
-git checkout gh-pages
-git merge main
-git push
-git checkout main
+git fetch; git checkout gh-pages; git merge main; git push; git checkout main
 ````
 
 # Resources
