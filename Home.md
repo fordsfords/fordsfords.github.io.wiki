@@ -1,5 +1,7 @@
 This is my personal Wiki. It is stored as part of my fordsfords.github.io repo, which is the landing page for my github "pages". (See [github doc](https://pages.github.com/).)
 
+A dump of my old wiki is [here](https://www.geeky-boy.com/w/index.html).
+
 In other words, this wiki is not documentation *about* the fordsfords.github.io repo, I just chose this repo to be the host for my general-purpose personal wiki.
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
