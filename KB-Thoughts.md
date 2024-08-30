@@ -1,6 +1,15 @@
+I put together https://github.com/fordsfords/kb_thingie as a primitive Knowedge Base. For a real implementation of it, see https://github.com/UltraMessaging/um_kb
+
+In putting together the UM KB, I submitted the home page and the index to be crawled. It was successful, and you can google search and find those pages. However, for some reason, Google is not following the links on those pages (especially the index) and therefore cannot find anything on the content pages.
+
+I don't have time to figure out why, so I've been using https://search.google.com/search-console/ to simply request a crawl on each page. As new pages are added, this should be repeated.
+
+
+# Previous Content
+
 A knowledge base (KB) is basically a set of related articles comprising the collective wisdom of a product or service. A common implementation of a KB is a wiki, but there are also specialized KB systems out there that perhaps do a better job of searching, indexing, and formatting in a consistent way.
 
-You could argue that Wikipedia is a giant KB, but I think of a KB as being much more narrowly focused. GitHub Wikis allow each repo to have its own KB, so that would seem to be a natural way to implement KBs. But I wanted to do some higher-level thinking about KBs before settling on the GitHub Wikis.
+You could argue that Wikipedia is a giant KB, but I think of a KB as being much more narrowly focused. GitHub Wikis allow each repo to have its own wiki, so that would seem to be a natural way to implement KBs. But I wanted to do some higher-level thinking about KBs before settling on the GitHub Wikis.
 
 (This assumes that you have a team of engineers who would want to add and edit KB articles that are available to the general public.)
 
@@ -10,6 +19,6 @@ You could argue that Wikipedia is a giant KB, but I think of a KB as being much 
 
 * Having a web-based method for creating/maintaining it can be nice. It sets a low barrier to entry for maintainers, but also suggests that a "build" step might be undesirable. Also, web-based text editing is often much less desirable than a "real" text editor (like "vi" or "emacs"), so having both methods available is desirable. Also, it is sometimes handy to use scripting ("sed", "perl", etc.) to automate mass updates, which suggests the entire KB being available in file form.
 
-* Note that .md files are not rendered in gh-pages. If you want it in markdown, it needs to be in a repo.
+* Note that .md files are not rendered in gh-pages. If you want it in markdown, it needs to be in a repo. But google does not appear to index .md files in a Github repo. So to be googlable, you must either have the master source in the form of HTML (and potentially use an HTML editor for ease of use), or use some translation step to go from md to html (this is what "kb_thingie" does), which is an unfortunate build step.
 
-* I initially thought about using a GitHub wiki basically for the maintainer interface, and having a script that extracts the wiki files and updates a normal repo for user access. This solves the search engine issue. But it represents a "build" step. My current thinking is just a normal repo of ".md" files; see https://github.com/UltraMessaging/wiki_test
+* I initially thought about using a GitHub wiki basically for the maintainer interface, and having a script that extracts the wiki files and updates a normal repo for user access. This solves the search engine issue.
