@@ -2,7 +2,7 @@ Some experiments networking between the Windows and Linux instances (WSL2).
 
 The Windows side has an interface onto an internal 172 network. And, of course, it has an interface onto the active laptop's NIC. With just this, a process on Win can talk to a process on Linux. However, this won't let Linux access hosts off of the laptop. And you can't do normal routing between those two networks because 172 isn't routed. So Win runs a NAT between the interfaces. This NAT is typically not used when a Win process is communicating with a Linux process since both processes have an IP network in common.
 
-![win_nat1](https://ultramessaging.github.io/win_nat1.svg)
+![win_nat1](https://raw.githubusercontent.com/UltraMessaging/ultramessaging.github.io/master/win_nat1.svg)
 
 The entirety of the above diagram is in the laptop. The Windows Host and the NAT are running under the Windows operating system, and therefore share the two interfaces supplied by Windows. The WSL2 Linux host is a VM connected to the Windows OS with the 172 internal network.
 
