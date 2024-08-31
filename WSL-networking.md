@@ -4,6 +4,11 @@ The Windows side has an interface onto an internal 172 network. And, of course, 
 
 ![win_nat1](https://github.com/user-attachments/assets/2100198c-d945-4755-a647-174e931d8282)
 
+The entirety of the above diagram is in the laptop. The Windows Host and the NAT are running under the Windows operating system, and therefore share the two interfaces supplied by Windows. The WSL2 Linux host is a VM connected to the Windows OS with the 172 internal network.
+
+So processes running on the Windows host can communicate directly with Linux processes simply because both processes have direct access to the 172 network. Even multicast works.
+
+But if a Linux process wants to access something off of the laptop, like the public Internet, the NAT is used.
 
 ## Interfaces
 
