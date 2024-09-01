@@ -1,6 +1,8 @@
 
 # Setup
 
+If necessary, do https://github.com/fordsfords/fordsfords.github.io/wiki/Things-I-forget#Shared_ssh_keys
+
 ````
 $ mkdir ~/GitHub
 $ cd ~/GitHub
