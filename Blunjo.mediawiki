@@ -111,6 +111,7 @@ yum install -y gdb
 yum install -y java
 yum install -y java-11-openjdk-devel-1:11.0.22.0.7-2.el9.x86_64
 yum install -y tigervnc-server
+yum install -y git
 exit
 </pre>
 
