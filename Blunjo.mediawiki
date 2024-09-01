@@ -11,7 +11,7 @@ __TOC__
 
 * To set aside space for blunjo's IP, [[Verizon-LAN-setup#set-up-static-ip-range]].
 * To set up WIFI/Ethernet adapter, [[IOGEAR GWU637#setup]].
-* Add blunjo to laptop's /etc/hosts file (IP 192.168.1.251).
+* Add blunjo to laptop's /etc/hosts file (IP 192.168.1.252).
 ** Also add to laptop .profile:
 <pre>
 alias blunjo='ssh sford@blunjo'
@@ -62,7 +62,7 @@ WELCOME TO ROCKY LINUX
 ** (Previously with CentOS: Software Selection, '''Server with GUI''', Debugging tools, Container Management, Development tools, Headless management, DONE)
 * Network Host Name, Host name: blunjo, Ethernet (eno1) switch to ON, Configure
 ** IPV4 Settings, Method Manual
-** Addresses: Add, 192.168.1.251, 24, 192.168.1.1
+** Addresses: Add, 192.168.1.252, 24, 192.168.1.1
 ** DNS servers: 192.168.1.1
 ** Require IPv4 addressing for this connection to complete
 ** Save, Done
