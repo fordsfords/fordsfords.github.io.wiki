@@ -218,10 +218,39 @@ tmpfs on /run/user/0 type tmpfs (rw,nosuid,nodev,relatime,seclabel,size=374712k,
 tmpfs on /run/user/1000 type tmpfs (rw,nosuid,nodev,relatime,seclabel,size=374712k,mode=700,uid=1000,gid=1000)
 </pre>
 
+=== Git ===
+
+Follow [[GitHub usage via git]] for Blunjo.
+
+<pre>
+cd ~/GitHub
+git clone git@github.com:fordsfords/gits.git
+ln -s gits/git.txt
+git clone git@github.com:UltraMessaging/mtools.git
+cp mtools/Linux64/* ~/bin/
+git clone git@github.com:fordsfords/my_env.git
+cd
+mkdir swp
+mv .bash_profile .bash_profile.orig
+mv .bashrc .bashrc.orig
+mv .bash_logout .bash_logout.orig
+cd GitHub/my_env
+cp Vimrc ~/.vimrc
+cp Profile ~/.profile
+cp Bashrc ~/.bashrc
+</pre>
+
+== Set up account ==
+
+<pre>
+mkdir ~/bin
+</pre>
 
 == Frequent Actions ==
 
 * '''sudo shutdown -P now''' - shutdown with power off.
+
+* '''sudo reboot'''
 
 * To start GUI, enter "gui", which is aliased to:
 <pre>
