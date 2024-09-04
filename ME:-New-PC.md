@@ -8,7 +8,7 @@ Q420VA-EVO.I7512, SN:RAN0LP01P335427 [USAS Zenbook 14X](https://www.asus.com/us/
 
 * Changed to light mode (I hate dark mode)
 
-* Swapped Caps Lock and left Ctrl keys. Regedit:
+* Swapped Caps Lock and left Ctrl keys. Regedit: (new binary value, modify binary value)
 ````
 [Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]: "Scancode Map"
 00 00 00 00 00 00 00 00 03 00 00 00 1D 00 3A 00 3A 00 1D 00 00 00 00 00
