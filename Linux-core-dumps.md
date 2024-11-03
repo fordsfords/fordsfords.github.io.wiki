@@ -4,6 +4,8 @@ It used to be so simple. Your C program generates a segv, and leaves a "core" fi
 
 Now finding a core file requires special wizard knowledge and I swear every freaking Linux system out there is different.
 
+# CentOS
+
 What are we using?
 ````
 $ sysctl kernel.core_pattern
