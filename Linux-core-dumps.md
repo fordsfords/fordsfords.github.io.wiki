@@ -28,6 +28,7 @@ For WSL2, I created the file ".wslconfig" file in the Windows home:
 # disable storing core files in C:\Users\fords\AppData\Local\Temp\wsl-crashes
 maxCrashDumpCount=1
 ````
+See https://github.com/microsoft/WSL/issues/11997#issuecomment-2353721025
 
 Add "ulimit -c unlimited" to ".bashrc"
 
