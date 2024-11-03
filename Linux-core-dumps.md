@@ -20,6 +20,28 @@ $ sudo echo "kernel.core_pattern=core.%p" >>/etc/sysctl.conf
 $ sudo sysctl kernel.core_pattern=core.%p
 ````
 
+# WSL2
+For WSL2, I created the file ".wslconfig" file in the Windows home:
+````
+[wsl2]
+
+# disable storing core files in C:\Users\fords\AppData\Local\Temp\wsl-crashes
+maxCrashDumpCount=1
+````
+
+Add "ulimit -c unlimited" to ".bashrc"
+
+Then as root:
+````
+echo "kernel.core_pattern = core.%p" > /etc/sysctl.d/50-coredump.conf
+systemctl disable apport
+````
+
+Then exit all shells and in a command tool enter:
+````
+wsl --shutdown
+````
+
 # Abrt
 
 RedHat 6/7/8
