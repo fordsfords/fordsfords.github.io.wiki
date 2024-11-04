@@ -22,11 +22,15 @@ $ sudo echo "kernel.core_pattern=core.%p" >>/etc/sysctl.conf
 $ sudo sysctl kernel.core_pattern=core.%p
 ````
 
-# WSL2
-For WSL2, I created the file ".wslconfig" file in the Windows home:
+# WSL2 Ubuntu
+
+````
+cat /proc/sys/kernel/core_pattern
+````
+
+For WSL2 Ubuntu, I created the file ".wslconfig" file in the Windows home:
 ````
 [wsl2]
-
 # disable storing core files in C:\Users\fords\AppData\Local\Temp\wsl-crashes
 maxCrashDumpCount=1
 ````
