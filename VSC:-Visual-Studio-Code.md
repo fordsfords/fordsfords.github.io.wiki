@@ -12,7 +12,7 @@
 
 ## User-level Config
 
-See GitHub/skeleton/VSC.
+See [GitHub/skeleton/VSC](https://github.com/fordsfords/skeleton/tree/main/VSC).
 
 * Key bindings: C:\Users\fords\AppData\Roaming\Code\User\keybindings.json
 * Other settings: C:\Users\fords\AppData\Roaming\Code\User\settings.json
