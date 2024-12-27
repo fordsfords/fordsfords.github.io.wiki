@@ -30,3 +30,5 @@ And here's some other content about AIs that I found interesting and relevant;
 ** Reward function is one of the key elements for getting the behavior you want. ... the current signal may not be clear enough for my agent to see consistent success. ... It's called "sparse reward" so you don't get many signals that you're on the right track.
 
 ** Humans can learn a lot from a little and apply that knowledge in a wide array of scenarios. Current AI learns a little from a lot, and can only apply that knowledge in narrow scenarios.
+
+* Some [[AI: Claude Fun]].
