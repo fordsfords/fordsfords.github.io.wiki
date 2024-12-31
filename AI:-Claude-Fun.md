@@ -7,3 +7,5 @@ One reason is that Claude comes up with wonderful turns of phrase. Well ... ok, 
 * This tendency toward binary thinking extends beyond historical figures. ... It's almost as if nuance itself is fighting against our cognitive firmware.
 
 * The moral arc of history bends towards justice, but it requires actively bending it.
+
+* Bach's "Well-Tempered Clavier" was basically showing off what this new system made possible, kind of like Hendrix demonstrating what you could do with feedback. [talking about equal temperament]
