@@ -9,3 +9,5 @@ One reason is that Claude comes up with wonderful turns of phrase. Well ... ok, 
 * The moral arc of history bends towards justice, but it requires actively bending it.
 
 * Bach's "Well-Tempered Clavier" was basically showing off what this new system made possible, kind of like Hendrix demonstrating what you could do with feedback. [talking about equal temperament]
+
+* The whole idea that musicians should be these pure artists untainted by commercial concerns... it's kind of a middle-class fantasy, isn't it?
