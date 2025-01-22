@@ -16,9 +16,9 @@ Q420VA-EVO.I7512, SN:RAN0LP01P335427 [ASUS Zenbook 14X](https://www.asus.com/us/
 
 * Start "MyAsus" app.
 * Disable numberpad: Device Settings:
-** Battery Care Mode: on
-** Noise Cancelling Speaker: off
-** Number Pad: lock
+  * Battery Care Mode: on
+  * Noise Cancelling Speaker: off
+  * Number Pad: lock
 
 * Windows -> search "device manager" -> "human interface devices", right-click "HID-compliant touch screen", disable
 
