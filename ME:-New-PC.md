@@ -14,9 +14,13 @@ Q420VA-EVO.I7512, SN:RAN0LP01P335427 [ASUS Zenbook 14X](https://www.asus.com/us/
 00 00 00 00 00 00 00 00 03 00 00 00 1D 00 3A 00 3A 00 1D 00 00 00 00 00
 ````
 
-* [Disable touchscreen](https://www.tomshardware.com/how-to/disable-touch-screen-windows).
+* Start "MyAsus" app.
+* Disable numberpad: Device Settings:
+** Battery Care Mode: on
+** Noise Cancelling Speaker: off
+** Number Pad: lock
 
-* [Disable numberpad](https://www.carehart.org/blog/2020/12/20/how_to_disable_asus_numberpad).
+* Windows -> search "device manager" -> "human interface devices", right-click "HID-compliant touch screen", disable
 
 * Add printer or scanner.
 
