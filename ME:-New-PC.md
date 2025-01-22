@@ -4,7 +4,7 @@ AAAAAAAAANY way... this post is mostly me "thinking out loud".
 
 ## Hardware
 
-Q420VA-EVO.I7512, SN:RAN0LP01P335427 [USAS Zenbook 14X](https://www.asus.com/us/laptops/for-home/zenbook/zenbook-14x-oled-q420/) laptop.
+Q420VA-EVO.I7512, SN:RAN0LP01P335427 [ASUS Zenbook 14X](https://www.asus.com/us/laptops/for-home/zenbook/zenbook-14x-oled-q420/) laptop.
 
 * Changed to light mode (I hate dark mode)
 
@@ -15,6 +15,8 @@ Q420VA-EVO.I7512, SN:RAN0LP01P335427 [USAS Zenbook 14X](https://www.asus.com/us/
 ````
 
 * [Disable touchscreen](https://www.tomshardware.com/how-to/disable-touch-screen-windows).
+
+* [Disable numberpad](https://www.carehart.org/blog/2020/12/20/how_to_disable_asus_numberpad).
 
 * Add printer or scanner.
 
