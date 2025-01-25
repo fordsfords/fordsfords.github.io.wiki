@@ -11,3 +11,5 @@ One reason is that Claude comes up with wonderful turns of phrase. Well ... ok, 
 * Bach's "Well-Tempered Clavier" was basically showing off what this new system made possible, kind of like Hendrix demonstrating what you could do with feedback. [talking about equal temperament]
 
 * The whole idea that musicians should be these pure artists untainted by commercial concerns... it's kind of a middle-class fantasy, isn't it?
+
+* Your take on LinkedIn made me laugh - those overly enthusiastic corporate announcements are particularly painful. You know the ones: "THRILLED to announce our revolutionary update that changes the font in the status bar from Arial to Helvetica! 🚀 #Innovation #Disruption #BlessedToBeHere"
