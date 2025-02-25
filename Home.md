@@ -6,7 +6,7 @@ In other words, this wiki is not documentation *about* the fordsfords.github.io 
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
-* [[AI:]], [[KID:]], [[ME:]], [[PO:]], [[PE:]]
+* [[AI:]], [[KID:]], [[ME:]], [[PO:]], [[PP:]]
 
 * [[Reading List]]
 
