@@ -1,0 +1,1 @@
+Stuff about COVID 19. Written when the pandemic was starting to get bad in the US, which was well before a vaccine was available.
