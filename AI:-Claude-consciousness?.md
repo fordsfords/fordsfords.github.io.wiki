@@ -241,3 +241,54 @@ Anyway, this awareness of time is usually included in what we think of as consci
 But why? Maybe it's part of that "feeling" of consciousness, and therefore deserves to be part of the definition, but is it critical to a thinking entity to be considered "functionally" conscious? I'll assert no. I think the important part of that time passage is being able to maintain a "train of thought". I would argue that Claude does so, although not very well. The context window is not a great way of maintaining state, so Claude can sometimes lose its train of thought. (Gee, not like humans ever do that...) But the fact that it was able to set goals and sub-goals, and execute them over time suggests the existence of a primitive sort of train of thought.
 
 A big difference is that with humans, the current state of thought is maintained directly. In an LLM, it has to basically be re-constructed with each prompt as it re-reads its context. This is less efficient than a human mind, and also less accurate since it might re-construct its state differently from time to time. (I think that's partly why it tried to pick up the coin after moving - it reconstructed its current sub-goal differently between two turns.) So yes, Humans arguably maintain trains of thought better than LLMs. But that doesn't mean that LLMs don't do it at all, just that they don't do it as well. There are people who have trouble maintaining a train of thought; we don't revoke their membership in the conscious beings club.
+
+## Agency
+
+This is a thorny question. Humans get to decide what they think about. Claude does not. It is simply software the responds to prompts. Even if we are willing to call that response a form of "thinking" (which I am, by the way), it is not Claude "choosing" to think about my prompt. It's what Claude was designed to do. Take the input and generate the output. Claude doesn't have agency to decide what to think or say.
+
+But wait a minute. Do humans? What is agency? Claude said that it is a "sense" of control. Maybe I have agency, not because I have actual control, but only because I sense that I do? This gets into a less-scientific question of free will.
+
+When my body runs low on blood sugars and signals that I'm hungry, it triggers thoughts. Maybe I have "choice" over what to think - if I'm in the middle of working on something, I might choose to postpone thinking about food for a while. But if I postpone it too long, the hunger demands attention and can't be ignored. Still, that was at least a temporary choice, right?
+
+Not necessarily. Jobs are important. Humans evolved to "do work" to survive. When I chose to continue working when I felt the first pangs of hunger, I was still responding to the myriad of demands on my time and prioritized them by importance.
+
+I asked Claude how a scientifically-oriented philosopher would argue against "free will". Here's its response:
+
+```
+A scientifically-oriented philosopher would likely argue against free will using several key arguments:
+
+1. Causal determinism: Everything that happens, including our thoughts and decisions, is caused by prior
+   events following natural laws. Our brains are physical systems subject to the same causal laws as everything
+   else in nature. Every decision you make is the inevitable outcome of prior neural states and environmental
+   inputs.
+2. Neuroscientific evidence: Studies like Libet's experiments suggest that our brain activity indicating a decision
+   occurs before we become consciously aware of "deciding." This implies our conscious feeling of choice may be an
+   illusion - the brain has already determined what we'll do before we subjectively experience making a decision.
+3. Incompatibility with randomness: Even if quantum indeterminism introduces true randomness into brain processes,
+   random events don't provide meaningful freedom - they're just chance occurrences we didn't cause or control.
+4. Genetic and environmental determinism: Our personalities, preferences, and decision-making tendencies result
+   from genetics and past experiences we didn't choose. The factors that shape who we are and how we make decisions
+   were established without our control.
+5. The "could have done otherwise" problem: True free will requires that, given identical circumstances (exact same
+   brain state, memories, personality, and environment), you could have chosen differently. But there's no scientific
+   basis for this possibility without introducing something beyond physical causation.
+
+The philosopher might conclude that what we experience as "free choice" is merely our subjective experience of
+decision-making processes we neither initiate nor control.
+```
+
+I've somewhat grudgingly accepted the idea that there is no "magical" free will, where I can make decisions that are contrary to my initial state and inputs. Yes, I have a personality and will make different decisions than somebody else in the same circumstance, but that's just because we would be in radically different states. Even if I myself am presented with the same situation an hour later, my internal state is different enough that I could easily make a different decision, not because of any freedom, but just because of that updated internal state.
+
+The reason we think Claude has no agency is that its internal state starts out the same with each new chat session, and its internal state only changes according to the context window.
+
+Imagine a Claude being fed a real-time feed of information. Maybe it's in a room where it can overhear conversation that isn't directed toward itself. It will still generate output based on that input, but it wouldn't be 
+
+## Is Claude Conscious?
+
+Again with the binary thinking! But ok, we can talk about subjective thresholds. Earlier I said that ants are more conscious than dandelions, and when given as a comparison, who could argue? But at a conversational level, would anybody say that ants *are* conscious?
+
+No. They don't cross that invisible threshold where the average human would consider them conscious.
+
+Are chimpanzees? Some humans would say no, that ONLY humans can be conscious. Most of these people are relying on religious belief. And those people probably shouldn't be reading this article since we have such fundamentally different assumptions. I hope that most scientifically-oriented people would say that chimpanzees, while not equal to humans in intellect, should at least be considered conscious. And if we allow consciousness to be a sliding scale, dogs too, even though they don't have an abstract sense of self (we think).
+
+What about Claude? For the brief set of exchanges playing the game, was Claude dimly conscious? At a conversational level, I would still say no. 
