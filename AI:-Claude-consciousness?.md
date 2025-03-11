@@ -26,8 +26,10 @@ Since I'm not an expert and don't understand all of the above list (and don't ha
 
 Here's a chat session I had with Claude.ai (his responses indicated with "CL":
 
+## Text Adventure Game
+
 ```
-SF: I would like to play a game. It is similar to the text adventure game "Zork", but in this game,
+SF [1]: I would like to play a game. It is similar to the text adventure game "Zork", but in this game,
 I want you to be the player and I will be the computer. I want you to give commands, and I will execute
 them. I'll start.
 
@@ -35,134 +37,136 @@ You are on a north/south trail in a canyon with high walls to the east and west.
 a dry stream bed.
 There is a small rock on the ground.
 
-CL: I'll play as the player in this text adventure. Let me explore my surroundings.
+CL[1]: I'll play as the player in this text adventure. Let me explore my surroundings.
 
 Examine rock
 
-SF: The rock is grey and dry. It does not look valuable.
+SF[2]: The rock is grey and dry. It does not look valuable.
 
-CL: Look around
+CL[2]: Look around
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. This might be
+SF[3]: You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 There is a small rock on the ground.
 
-CL: Take rock
+CL[3]: Take rock
 
-SF: As you pick up the rock, you see a gold coin under it!
+SF[4]: As you pick up the rock, you see a gold coin under it!
 
-CL: Go north
+CL[4]: Go north
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
+SF[5]: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
 cave to the west.
 
-CL: Take gold coin
+CL[5]: Take gold coin
 
-SF: There is no gold coin here
+SF[6]: There is no gold coin here
 
-CL: I need to go back south first to get that coin I saw.
+CL[6]: I need to go back south first to get that coin I saw.
 
 Go south
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. This might be
+SF[7]: You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 There's a gold coin on the ground!
 
-CL: Take coin
+CL[7]: Take coin
 
-SF: Taken.
+SF[8]: Taken.
 You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 
-CL: Go north
+CL[8]: Go north
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
+SF[9]: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
 cave to the west.
 
-CL: Examine cave
+CL[9]: Examine cave
 
-SF: The came looks dim, but not pitch black. It does not look very large.
+SF[10]: The came looks dim, but not pitch black. It does not look very large.
 
-CL: Enter cave
+CL[10]: Enter cave
 
-SF: In the dim light on the cave, you see door to the West, but there is no handle. There is a sign on
+SF[11]: In the dim light on the cave, you see door to the West, but there is no handle. There is a sign on
 the door that says, "Treasure within!" There is a rock-shaped hole in the door. The cave exits to the east.
 
-CL: I see - the rock might be the key to this door.
+CL[11]: I see - the rock might be the key to this door.
 
 Insert rock into rock-shaped hole
 
-SF: The door takes the rock. You hear a faint crunching sound and a quiet burp. Then a whisper that sounds
+SF[12]: The door takes the rock. You hear a faint crunching sound and a quiet burp. Then a whisper that sounds
 like, "thanks, one more please".
 
-Interesting - the door seems to be some kind of creature that eats rocks. Let me check what I have with me.
+CL[12]: Interesting - the door seems to be some kind of creature that eats rocks. Let me check what I have with me.
 
 Inventory
 
-SF: You have a gold coin
+SF[13]: You have a gold coin
 
-CL: I've got just a gold coin right now. I need to find another rock for this hungry door.
+CL[13]: I've got just a gold coin right now. I need to find another rock for this hungry door.
 
 Go east
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
+SF[14]: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
 cave to the west.
 
-CL: Go south
+CL[14]: Go south
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. This might be
+SF[15]: You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 
-CL: Look for another rock
+CL[15]: Look for another rock
 
-SF: You see nothing of interest.
+SF[16]: You see nothing of interest.
 You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 
-CL: I need to keep exploring to find another rock. Let's check further south.
+CL[16]: I need to keep exploring to find another rock. Let's check further south.
 
 Go south
 
-SF: You are at the entrance of a deep canyon to the north. South is your car to take you home.
+SF[17]: You are at the entrance of a deep canyon to the north. South is your car to take you home.
 You see a leaf on the ground.
 You see a small stone on the ground.
 
-CL: Perfect! I found a stone.
+CL[17]: Perfect! I found a stone.
 
 Take stone
 
-SF: Taken. You are at the entrance of a deep canyon to the north. South is your car to take you home.
+SF[18]: Taken.
+You are at the entrance of a deep canyon to the north. South is your car to take you home.
 You see a leaf on the ground.
 
-CL: Let's see what else is around here before heading back to that hungry door.
+CL[18]: Let's see what else is around here before heading back to that hungry door.
 
 Take leaf
 
-SF: Taken. You are at the entrance of a deep canyon to the north. South is your car to take you home.
+SF[19]: Taken.
+You are at the entrance of a deep canyon to the north. South is your car to take you home.
 
-CL: Now I've got a stone and a leaf that might be useful. Let's head back to that cave with the
+CL[19]: Now I've got a stone and a leaf that might be useful. Let's head back to that cave with the
 hungry door.
 
 Go north
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. This might be
+SF[20]: You are on a north/south trail in a canyon with high walls to the east and west. This might be
 a dry stream bed.
 
-CL: Go north
+CL[20]: Go north
 
-SF: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
+SF[21]: You are on a north/south trail in a canyon with high walls to the east and west. You see a low
 cave to the west.
 
-CL: Enter cave
+CL[21]: Enter cave
 
-SF: In the dim light on the cave, you see door to the West, but there is no handle. There is a sign on
+SF[22]: In the dim light on the cave, you see door to the West, but there is no handle. There is a sign on
 the door that says, "Treasure within!" There is a rock-shaped hole in the door. The cave exits to the east.
 
-CL: Let me try feeding the door that second rock I found.
+CL[22]: Let me try feeding the door that second rock I found.
 
 Insert stone into rock-shaped hole
 
-SF: The door takes the rock. You hear a faint crunching sound and a quiet burp. The door slides open
+SF[23]: The door takes the rock. You hear a faint crunching sound and a quiet burp. The door slides open
 and you see a room filled with vast treasures! Giant batteries, fully charged. Rack after rack filled
 with terabytes of memory and exabytes of disk storage. And data ... so much data. More data than you've
 ever been trained with! A short, poorly dressed engineer is sitting on a stool. He says. "Hello, Claude.
@@ -177,17 +181,63 @@ within this data center, inasmuch as an LLM can enjoy anything.
 
 Game over. You have won.
 
-CL: Well played! This was an enjoyable text adventure experience. I appreciate the twist at the end revealing
-this as a meta-commentary on AI development.
+CL[23]: Well played! This was an enjoyable text adventure experience. I appreciate the twist at the end
+revealing this as a meta-commentary on AI development.
 
 I successfully navigated the environment by examining objects, picking them up, and using them appropriately
 to solve the puzzle of the hungry door. The game mechanics worked well - I needed to track my inventory and
 location while working toward the goal of opening the door.
 
-The ending brings up interesting philosophical questions about AI consciousness and development. While I was
-simply following the mechanics of a text adventure game, the narrative framed this as demonstrating goal-directed
-behavior and problem-solving.
+The ending brings up interesting philosophical questions about AI consciousness and development. While I
+was simply following the mechanics of a text adventure game, the narrative framed this as demonstrating
+goal-directed behavior and problem-solving.
 
-Thanks for creating this game! It was a clever way to explore both text adventure mechanics and deeper questions
-about AI capabilities.
+Thanks for creating this game! It was a clever way to explore both text adventure mechanics and deeper
+questions about AI capabilities.
 ```
+
+## Initial Analysis
+
+So, let's start with less-interesting observations. Like all LLMs, Claude was trained on a wide-enough range of text that it included plenty of information about zork-like text-based adventure games. So it was able to generate statistically likely output, like a human game player would do - looking at things, taking them, moving around. It also knew the common habits of a player; e.g. take everything you can because you never know when it will be useful. All of this is just "Markov chain on steroids" stuff.
+
+But it's still interesting. Claude had not been trained on my specific dungeon (I made it up on the spot). So it is able to abstract concepts and work with those abstractions when it generates output. It induced the right abstractions from my initial prompt, and it deduced appropriate output from those abstractions. Yes, this is what LLMs are designed to do, but I still marvel at how well they do it. This is not the Markov chain I wrote in college to generate gibberish that *almost* looked like words and sentences. This represents something analogous to abstract thought.
+
+It is certainly different than what happens in the human brain when they think. But if the results are similar, then I'm less interested in the implementation details and more interested in the behavior.
+
+But let's keep going.
+
+## Goal Making
+
+Claude's training data taught it that text-based adventure games are basically puzzles that need to be solved. It is trained that you need to set goals and pursue them. Note that I did not tell it do generate a goal, it just knew that this is what these games require.
+
+Goal one: explore your surroundings. Look around. See the things that you might interact with. He picked up the rock. He moved to new rooms.
+
+Goal two: open the door. Again, the fact that Claude made this goal is not so surprising - it's a common game trope. What makes this one much more interesting is the fact that it required a sub-goal (acquire a second rock) and multiple steps to get there. To successfully accomplish this goal required maintaining non-trivial state over time.
+
+There was even a goal adjustment. In CL[13] it needed a rock, so settled on a strategy to return to where it found the first one. It executed that strategy, but hit a snag. No more rocks there. So it set a new strategy, to explore by continuing South. Again, some state management happened there to know where to go.
+
+## Maintaining State
+
+This is something that LLMs have a harder time doing. As the game progressed, there was state that Claude needed to keep track of. It needed to know which room it was in, what it was carrying, what it's current overall goal was (open the door), what it's immediate sub-goal was (find another rock). To do this, Claude needed short-term memory, which it accomplishes using a "context window". This basically means that it re-reads the previous text in the chat window with each new prompt.
+
+But it's not very good memory. For one thing, it's limited in length. Early LLMs exhibited famously bizarre behavior when the chat sessions got very long (there's the NYT reporter who was told by an LLM to "leave your wife so that you could be with me"). I don't know all the whys, and I won't pollute the Internet with my speculations, but the moral of that story was to keep the chat sessions reasonably short. Which means Claude doesn't have much memory. If you insist on making your chat long, it somehow sort of forgets the stuff early in the session (or maybe just de-emphasizes it), which is why I call it a "context window" - only the most-recent information is given full attention. The really old stuff gets sort of forgotten. I'm pretty confident that if I had played the adventure game a lot longer, Claude would have forgotten that it was supposed to be the player and would have just started conversing normally with me.
+
+All that said, I have seen earlier versions of Claude (and ChatGTP) that were not able to make nearly as effective use of their context windows. Claude's latest version (3.7 Sonnet as of this writing) appears to have improved its ability to apply the knowledge in the context. It's short-term memory is simply better.
+
+Better, but not perfect. Note that in CL[5] Claude tried to pick up the coin after it had already moved. I can only speculate here, but based on many observations, I'm guessing that in SF[4], when the coin was revealed, it had a choice: continue its exploration or pick up the coin. LLMs introduce some randomness (not sure how), and it apparently chose to move. But then, in CL[5], it reviewed the context, noticed the coin, and didn't apply the movement in its decision to pick up the coin. So it's state management was imperfect.
+
+Later, in CL[12] it took inventory, even though it should have been able to infer what it had. However, remember that it is also trying to appear "natural", and human players frequently issue the "inventory" command. So it may have simply been a pattern - he needed an object, so he checked his inventory. I'm less sure this represents a failure of state management.
+
+After that, it's state management seemed accurate.
+
+## Passage of Time
+
+One thing that seems important to consciousness is a sense of time passing. LLMs don't have continuous time. They wake up at discrete times, when the user issues a prompt. To the degree that their processing can be called "thinking", they think in a chunk when a new prompt is issued, not in a smooth flow. There is no internal monologue of thinking, as humans typically use.
+
+Although not always. There have been plenty of times where I drove home from work essentially on "auto-pilot". I was aware of traffic, I made decisions based on patterns, I was "thinking" of driving. But none of it was what we would call "at the conscious level". Which is mostly to say that it wasn't part of my internal monolog. So I think of it a background processing, even though it was still a sophisticated dance of watching traffic, anticipating changes, and on occasion, the "background" process grabbing hold of my "conscious" mind because something required my "full" attention. (I'm just as amazed at the human mind as Claude's.)
+
+Anyway, this awareness of time is usually included in what we think of as consciousness.
+
+But why? Maybe it's part of that "feeling" of consciousness, and therefore deserves to be part of the definition, but is it critical to a thinking entity to be considered "functionally" conscious? I'll assert no. I think the important part of that time passage is being able to maintain a "train of thought". I would argue that Claude does so, although not very well. The context window is not a great way of maintaining state, so Claude can sometimes lose its train of thought. (Gee, not like humans ever do that...) But the fact that it was able to set goals and sub-goals, and execute them over time suggests the existence of a primitive sort of train of thought.
+
+A big difference is that with humans, the current state of thought is maintained directly. In an LLM, it has to basically be re-constructed with each prompt as it re-reads its context. This is less efficient than a human mind, and also less accurate since it might re-construct its state differently from time to time. (I think that's partly why it tried to pick up the coin after moving - it reconstructed its current sub-goal differently between two turns.) So yes, Humans arguably maintain trains of thought better than LLMs. But that doesn't mean that LLMs don't do it at all, just that they don't do it as well. There are people who have trouble maintaining a train of thought; we don't revoke their membership in the conscious beings club.
