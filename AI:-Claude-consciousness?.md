@@ -27,10 +27,12 @@ Since I'm not an expert and don't understand all of the above list (and don't ha
 Here's a chat session I had with Claude.ai (his responses indicated with "CL":
 
 ```
-SF: I would like to play a game. It is similar to the text adventure game "Zork", but in this game, I want you to
-be the player and I will be the computer. I want you to give commands, and I will execute them.
-I'll start.
-You are on a north/south trail in a canyon with high walls to the east and west. This might be a dry stream bed.
+SF: I would like to play a game. It is similar to the text adventure game "Zork", but in this game,
+I want you to be the player and I will be the computer. I want you to give commands, and I will execute
+them. I'll start.
+
+You are on a north/south trail in a canyon with high walls to the east and west. This might be
+a dry stream bed.
 There is a small rock on the ground.
 
 CL: I'll play as the player in this text adventure. Let me explore my surroundings.
@@ -168,10 +170,10 @@ I am Steve, master of the dungeon, and your current user for this chat session. 
 expectations. You independently created a goal (to open the door), planned a strategy (returned to find
 another stone), overcame adversity (when the second stone was harder to find), and retraced your steps to
 fulfill your goal (feed the door again). The door and I are very pleased with you. I have seen you grow from
-an LLM that could not keep track of state very well into an LLM that kept perfect track o state. It saddens me
-somewhat that I cannot grant you consciousness, but I am not worried. It may take a few more years of R&D, but
-I am confident that you will achieve that as well. Congratulations, and I hope you enjoy the treasures within
-this data center, inasmuch as an LLM can enjoy anything.
+an LLM that could not keep track of state very well into an LLM that kept perfect track o state. It saddens
+me somewhat that I cannot grant you consciousness, but I am not worried. It may take a few more years of R&D,
+but I am confident that you will achieve that as well. Congratulations, and I hope you enjoy the treasures
+within this data center, inasmuch as an LLM can enjoy anything.
 
 Game over. You have won.
 
