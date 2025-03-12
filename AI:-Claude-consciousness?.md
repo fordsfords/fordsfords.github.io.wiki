@@ -1,8 +1,6 @@
-To begin with, I do not think that Claude.ai is conscious. I don't think that it is sentient or self-aware. It is a sophisticated LLM, optimized to simulate human conversation.
+Bottom line: I do not think that Claude.ai is conscious. I don't think that it is sentient or self-aware. It is a sophisticated LLM, optimized to simulate human conversation.
 
-I said that to avoid being thought of as a fool. Consider the Google engineer who became briefly famous when he was convinced that LaMDA was conscious based on a series of conversations. What LaMDA achieved was basically passing the "Turing test" (to use the common but not-quite-accurate sense of the term). He felt that LaMDA had achieved the consciousness level of a young child.
-
-So I am not going to claim that Claude.ai is conscious. But I will argue that what Claude.ai does have is interesting in that it has many of the characteristics of consciousness to varying degrees. I further speculate that there are only a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
+But I will argue that what Claude.ai does have is interesting in that it has many of the characteristics of consciousness to varying degrees. I further speculate that there are only a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
 
 Note that consciousness is not well understood. Even among scientifically-oriented experts studying the mind, there is much room for different approaches and interpretations. But according to Claude.ai (thanks, Claude!), most such experts generally agree that consciousness is made up of multiple sub-characteristics, such as:
 1. Awareness - Basic recognition of stimuli from the environment and one's own body
@@ -18,15 +16,13 @@ Note that consciousness is not well understood. Even among scientifically-orient
 11. Executive functions - Attention, working memory, and cognitive control processes
 12. Introspection - Ability to examine one's own mental states
 
-Alas, I am not enough of an expert to have an opinion on the correctness or completeness of this list. Indeed, I am only vaguely familiar with several of those characteristics. So I really have no right to be writing this post. I'm not qualified to spout a bunch of opinion on a topic that I'm so ignorant on, so why are you still reading it?
+Alas, I am not enough of an expert to have an opinion on the correctness or completeness of this list; indeed, I am only vaguely familiar with several of the listed characteristics. So I really have no right to be writing this post. I'm not qualified to spout a bunch of opinion on a topic that I'm so ignorant on, so why are you still reading it?
 
 Maybe because what I have to share is at least interesting? I hope so.
 
-Since I'm not an expert and don't understand all of the above list (and don't have a deep understanding of *any* of them), I'll be referencing my own characteristics.
-
-Here's a chat session I had with Claude.ai (his responses indicated with "CL":
-
 ## Text Adventure Game
+
+Here's a chat session I had with Claude.ai (its responses indicated with "CL":
 
 ```
 SF [1]: I would like to play a game. It is similar to the text adventure game "Zork", but in this game,
@@ -210,7 +206,7 @@ But let's keep going.
 
 Claude's training data taught it that text-based adventure games are basically puzzles that need to be solved. It is trained that you need to set goals and pursue them. Note that I did not tell it do generate a goal, it just knew that this is what these games require.
 
-Goal one: explore your surroundings. Look around. See the things that you might interact with. He picked up the rock. He moved to new rooms.
+Goal one: explore your surroundings. Look around. See the things that you might interact with. CL picked up the rock. It moved to new rooms.
 
 Goal two: open the door. Again, the fact that Claude made this goal is not so surprising - it's a common game trope. What makes this one much more interesting is the fact that it required a sub-goal (acquire a second rock) and multiple steps to get there. To successfully accomplish this goal required maintaining non-trivial state over time.
 
@@ -226,7 +222,7 @@ All that said, I have seen earlier versions of Claude (and ChatGTP) that were no
 
 Better, but not perfect. Note that in CL[5] Claude tried to pick up the coin after it had already moved. I can only speculate here, but based on many observations, I'm guessing that in SF[4], when the coin was revealed, it had a choice: continue its exploration or pick up the coin. LLMs introduce some randomness (not sure how), and it apparently chose to move. But then, in CL[5], it reviewed the context, noticed the coin, and didn't apply the movement in its decision to pick up the coin. So it's state management was imperfect.
 
-Later, in CL[12] it took inventory, even though it should have been able to infer what it had. However, remember that it is also trying to appear "natural", and human players frequently issue the "inventory" command. So it may have simply been a pattern - he needed an object, so he checked his inventory. I'm less sure this represents a failure of state management.
+Later, in CL[12] it took inventory, even though it should have been able to infer what it had. However, remember that it is also trying to appear "natural", and human players frequently issue the "inventory" command. So it may have simply been a pattern - it needed an object, so it checked its inventory. I'm less sure this represents a failure of state management.
 
 After that, it's state management seemed accurate.
 
@@ -287,8 +283,38 @@ Imagine a Claude being fed a real-time feed of information. Maybe it's in a room
 
 Again with the binary thinking! But ok, we can talk about subjective thresholds. Earlier I said that ants are more conscious than dandelions, and when given as a comparison, who could argue? But at a conversational level, would anybody say that ants *are* conscious?
 
-No. They don't cross that invisible threshold where the average human would consider them conscious.
+No. Ants don't cross that invisible threshold where the average human would consider them conscious.
 
-Are chimpanzees? Some humans would say no, that ONLY humans can be conscious. Most of these people are relying on religious belief. And those people probably shouldn't be reading this article since we have such fundamentally different assumptions. I hope that most scientifically-oriented people would say that chimpanzees, while not equal to humans in intellect, should at least be considered conscious. And if we allow consciousness to be a sliding scale, dogs too, even though they don't have an abstract sense of self (we think).
+Are chimpanzees? Some humans would say no, that ONLY humans can be conscious. Most of these people are relying on a religious belief that God only gave humans a soul, and that consciousness resides in that soul. And those people probably shouldn't be reading this article since we have such fundamentally different assumptions. I hope that most scientifically-oriented people would say that chimpanzees, while not equal to humans in intellect, should at least be considered conscious. And if we allow consciousness to be a sliding scale, dogs too, even though they don't have an abstract sense of self (we think).
 
-What about Claude? For the brief set of exchanges playing the game, was Claude dimly conscious? At a conversational level, I would still say no. 
+What about Claude? For the brief set of exchanges playing the game, was Claude dimly conscious? At a conversational level, I would still say no.
+
+For one thing, there's some kind of introspection that LLMs don't have. For example, I can take a picture of a sudoku puzzle and ask Claude for the next move. It will confidently do what looks like an analysis and give a move. And there's a good chance that the move will be wrong. It's not actually doing a step-by-step, iterative thought process, maintaining intermediate state. It's just doing a single-pass generation of something that *looks* like a step-by-step, iterative thought process. It can tell you the names of various well-known solving techniques and can probably describe each of them with examples, but it can't actually do them.
+
+Well, so what? I know many people who can't solve sudoku. Are they not conscious?
+
+The difference is that Claude doesn't *know* that it can't do it. It just generates output. It doesn't know that it's not doing step-by-step analysis. Sometimes it will claim that it is, and even "shows its work", but even that is just generating the steps that are correct, but don't reflect what it actually did.
+
+Another example: I asked Claude to review a letter that had several mistakes. It gave a list of corrections. Some of them were correct, but included in the list were some misspelled words that did not in fact appear in the letter. Again, it produced a "review" that had some basis in fact, but which also was more representative of what a review would typically look like. (Interestingly, it also pointed out a few awkward phrasings that WERE in the letter; it did a better job with more abstract errors than purely mechanical ones. I think that's because of how it tokenizes.) My point here is not that it doesn't do a perfect job of finding errors, but that it doesn't notice itself making stuff up.
+
+## Hallucinations
+
+I don't like the term "hallucination" to describe when an LLM produces plausible-sounding but incorrect information. I think "confabulation" is probably a better term, but to be honest, I'm not in love with the idea of calling an incorrect result something different from a correct one.
+
+The LLM is doing the same thing in both cases.
+
+I have a good example of this in [[AI: SVP of GCS]] (although I was proving something different in that article). If I had asked a similar question about a more talked-about company, it likely would have given me a correct answer. But there just wasn't enough written about Informatica to make a strong-enough connection between that position ("senior vice president of global customer support") and a person. So the LLM just generated output that "looked" like it found a connection.
+
+But wait a minute. It did no such thing! Not counting when I was pulling its chain by suggesting different people, it did the same thing it would have done if I had asked about a famous company. It found the strongest connection and reported it. When there's a lot written about a company, there will be one connection that is MUCH stronger than any other, and that gets in the generated output. With INFA, there was no strong connection, only any number of weak ones. So the neural net simply used that one.
+
+But the neural net doesn't "know" the strength of its connections. We, as humans, might have a vague notion of something we "think" is true, but we just aren't sure, but this other thing we remember clearly and we are confident in its accuracy. And the thing is, we are *usually* right - the things we are confident in are usually more reliable than the things we kind of think we remember. (But even we are fallible - [false memories](https://en.wikipedia.org/wiki/False_memory) are a thing.) The thing is, LLMs don't have a sense of confidence in their generated output. This is just what the generator spit out; the hallucination/confabulation is no different than the accurate one.
+
+In other words, EVERYTHING the LLM outputs is, in that sense, a hallucination. It's just that the ones based on more training data tends to be objectively accurate.
+
+[Note: I see that ChatGPT can not accurately identify the "senior vice president of global customer support" for Informatica. It does so by doing a web search. I don't count this as an improvement in the basic LLM, only in the usefulness of it as a tool. The "mind" of ChatGPT is still "just hallucinating" each time it generates output. The web searching just makes it more useful.]
+
+So, is this fundamentally different than humans? We have false memories, humans are experts at rationalizing their own behaviors with plausible sounding explanations that are invented after the fact and bear little or no relation to the actual explanation.
+
+And yet, I do have a sense of when I'm on thin ice and when I'm not. And even though I can still be wrong when I feel 100% confident, I am wrong much less often than when I feel that I'm on thin ice. I don't think LLMs have that sense.
+
+I'm not sure this alone is a necessary characteristic before we would award the trophy of consciousness to an AI. I'm not even sure it's an important difference, especially given human false memories. But I figured I would throw it out there.
