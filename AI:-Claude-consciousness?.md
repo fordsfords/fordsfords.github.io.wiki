@@ -1,8 +1,11 @@
 Bottom line: no. I do not think that Claude.ai is conscious. I don't think that it is sentient or self-aware. It is a sophisticated LLM, optimized to simulate human conversation.
 
-But I will argue that Claude.ai does have interesting some characteristics of consciousness to varying degrees. I further speculate that there may only be a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
+But I will argue that Claude.ai does have some interesting characteristics of consciousness to varying degrees. I further speculate that there may only be a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
 
-Note that consciousness is not well understood. Even among scientifically-oriented experts studying the mind, there is much room for different approaches and interpretations. But according to Claude.ai (thanks, Claude!), most such experts generally agree that consciousness is made up of multiple sub-characteristics, such as:
+One point I want to put forward: consciouness does not need to be thought of as binary condition. In common discussion, we might say that insects are not conscious, but chimpanzees are. But I think it's more useful to talk about points along a continuum, maybe on a scale of 1-10. And not just a single continuum.
+
+Consciousness is not well understood. Even among scientifically-oriented experts studying the mind, there is much room for different approaches and interpretations. But according to Claude.ai (thanks, Claude!), most such experts generally agree that consciousness is made up of multiple sub-characteristics, such as:
+
 1. Awareness - Basic recognition of stimuli from the environment and one's own body
 2. Self-awareness - Recognition of oneself as distinct from the environment and others
 3. Sentience - The capacity to have subjective experiences and feelings
@@ -16,13 +19,15 @@ Note that consciousness is not well understood. Even among scientifically-orient
 11. Executive functions - Attention, working memory, and cognitive control processes
 12. Introspection - Ability to examine one's own mental states
 
-Alas, I am not enough of an expert to have an opinion on the correctness or completeness of this list; indeed, I am only vaguely familiar with several of the listed characteristics. So I really have no right to be writing this post. I'm not qualified to spout a bunch of opinion on a topic that I'm so ignorant on, so why are you still reading it?
+So when asking of any entity is conscious, we might end up with a series of measures, one for each characteristic. Claude might score a zero on some, like sentience, but might score a 2 with others, like temporality (discussed later). Collectively we might look at the cloud of points in 12-dimensional space and say that an ant is more conscious than a dandelion, a dog more than a ant, and a chimpanzee more than a dog. Perhaps we could even assert that Claude is more conscious than the ant, but less than the dog. I prefer that over drawing an arbitrary line and saying anything below it is just an autonoton, and anything above it is eligible for membership in the consciousness club.
 
-Maybe because what I have to share is at least interesting? I hope so.
+Alas, I am not enough of an expert to have an informed opinion on the correctness or completeness of this list, or a deep understanding of the elements. But since when have I ever let a lack of knowledge stop me from having an opinion?
 
-## Text Adventure Game
+Let's start with an exploration into how well Claude can think. I'll use an example of a game I played with it.
 
-Here's a chat session I had with Claude.ai (its responses indicated with "CL":
+## Thinking Via Text Adventure Game
+
+Here's a chat session I had with Claude.ai where we played a game to measure its thinking ability (its responses indicated with "CL").
 
 ```
 SF [1]: I would like to play a game. It is similar to the text adventure game "Zork", but in this game,
@@ -192,17 +197,17 @@ Thanks for creating this game! It was a clever way to explore both text adventur
 questions about AI capabilities.
 ```
 
-## Initial Analysis
+### Initial Analysis
 
 So, let's start with less-interesting observations. Like all LLMs, Claude was trained on a wide-enough range of text that it included plenty of information about zork-like text-based adventure games. So it was able to generate statistically likely output, like a human game player would do - looking at things, taking them, moving around. It also knew the common habits of a player; e.g. take everything you can because you never know when it will be useful. All of this is just "Markov chain on steroids" stuff.
 
 But it's still interesting. Claude had not been trained on my specific dungeon (I made it up on the spot). So it is able to abstract concepts and work with those abstractions when it generates output. It induced the right abstractions from my initial prompt, and it deduced appropriate output from those abstractions. Yes, this is what LLMs are designed to do, but I still marvel at how well they do it. This is not the Markov chain I wrote in college to generate gibberish that *almost* looked like words and sentences. This represents something analogous to abstract thought.
 
-It is certainly different than what happens in the human brain when they think. But if the results are similar, then I'm less interested in the implementation details and more interested in the behavior.
+It is certainly different than what happens in the human brain when they think. But if the results are similar, then I'm less interested in the implementation details and more interested in the behavior. In my opinion, what Claude is doing counts as thinking.
 
 But let's keep going.
 
-## Goal Making
+### Goal Making
 
 Claude's training data taught it that text-based adventure games are basically puzzles that need to be solved. It is trained that you need to set goals and pursue them. Note that I did not tell it do generate a goal, it just knew that this is what these games require.
 
@@ -212,11 +217,13 @@ Goal two: open the door. Again, the fact that Claude made this goal is not so su
 
 There was even a goal adjustment. In CL[13] it needed a rock, so settled on a strategy to return to where it found the first one. It executed that strategy, but hit a snag. No more rocks there. So it set a new strategy, to explore by continuing South. Again, some state management happened there to know where to go.
 
-## Maintaining State
+I would consider this kind of goal setting and execution to be a form of intentionality. It knew what it wanted to achieve and it manipulated its environment to do it.
+
+### Maintaining State
 
 This is something that LLMs have a harder time doing. As the game progressed, there was state that Claude needed to keep track of. It needed to know which room it was in, what it was carrying, what it's current overall goal was (open the door), what it's immediate sub-goal was (find another rock). To do this, Claude needed short-term memory, which it accomplishes using a "context window". This basically means that it re-reads the previous text in the chat window with each new prompt.
 
-But it's not very good memory. For one thing, it's limited in length. Early LLMs exhibited famously bizarre behavior when the chat sessions got very long (there's the NYT reporter who was told by an LLM to "leave your wife so that you could be with me"). I don't know all the whys, and I won't pollute the Internet with my speculations, but the moral of that story was to keep the chat sessions reasonably short. Which means Claude doesn't have much memory. If you insist on making your chat long, it somehow sort of forgets the stuff early in the session (or maybe just de-emphasizes it), which is why I call it a "context window" - only the most-recent information is given full attention. The really old stuff gets sort of forgotten. I'm pretty confident that if I had played the adventure game a lot longer, Claude would have forgotten that it was supposed to be the player and would have just started conversing normally with me.
+But it's not very good memory. For one thing, it's limited in length. Early LLMs exhibited famously bizarre behavior when the chat sessions got very long. I don't know all the whys, but the moral of that story was to keep the chat sessions reasonably short. Which means Claude doesn't have much memory. If you insist on making your chat long, it somehow sort of forgets the stuff early in the session (or maybe just de-emphasizes it), which is why I call it a "context window" - only the most-recent information is given full attention. The really old stuff gets sort of forgotten. I'm pretty confident that if I had played the adventure game a lot longer, Claude would have forgotten that it was supposed to be the player and would have just started conversing normally with me.
 
 All that said, I have seen earlier versions of Claude (and ChatGTP) that were not able to make nearly as effective use of their context windows. Claude's latest version (3.7 Sonnet as of this writing) appears to have improved its ability to apply the knowledge in the context. It's short-term memory is simply better.
 
@@ -226,29 +233,47 @@ Later, in CL[12] it took inventory, even though it should have been able to infe
 
 After that, it's state management seemed accurate.
 
+To be "good" at consciousness, Claude will need better short-term memory. But the game proves that while poor, Claude's memory is better than none, which supports executive functions.
+
 ## Passage of Time
 
-One thing that seems important to consciousness is a sense of time passing. LLMs don't have continuous time. They wake up at discrete times, when the user issues a prompt. To the degree that their processing can be called "thinking", they think in a chunk when a new prompt is issued, not in a smooth flow. There is no internal monologue of thinking, as humans typically use.
+Moving on past consideration of the game, a sense of time passing seems to be important to consciousness. LMs don't have continuous time. They wake up at discrete times, when the user issues a prompt. To the degree that their processing can be called "thinking", they think in a chunk when a new prompt is issued, not in a smooth flow. They have a clock with uneven tick times - when the user decides to hit return.
 
-Although not always. There have been plenty of times where I drove home from work essentially on "auto-pilot". I was aware of traffic, I made decisions based on patterns, I was "thinking" of driving. But none of it was what we would call "at the conscious level". Which is mostly to say that it wasn't part of my internal monolog. So I think of it a background processing, even though it was still a sophisticated dance of watching traffic, anticipating changes, and on occasion, the "background" process grabbing hold of my "conscious" mind because something required my "full" attention. (I'm just as amazed at the human mind as Claude's.)
+Bio intelligence is different. They have a contiuous stream of input, and they don't have a master clock that ticks thought forward in spurts.
 
-Anyway, this awareness of time is usually included in what we think of as consciousness.
+Is this an important difference?
 
-But why? Maybe it's part of that "feeling" of consciousness, and therefore deserves to be part of the definition, but is it critical to a thinking entity to be considered "functionally" conscious? I'll assert no. I think the important part of that time passage is being able to maintain a "train of thought". I would argue that Claude does so, although not very well. The context window is not a great way of maintaining state, so Claude can sometimes lose its train of thought. (Gee, not like humans ever do that...) But the fact that it was able to set goals and sub-goals, and execute them over time suggests the existence of a primitive sort of train of thought.
+It certainly is important for certain applications. If I have a Claude-powered car, I don't want to be holding the return key for auto-repeat. However, while real-time continuous processing is *useful* for many applications, I don't see why it has to be a requirement for consciousness. Think about a movie, especially an old-fashioned movie where the frame rates were lower than 24 frames/sec. It looks a bit jerky, but after a moment or two, you experience it as continuous movement.
 
-A big difference is that with humans, the current state of thought is maintained directly. In an LLM, it has to basically be re-constructed with each prompt as it re-reads its context. This is less efficient than a human mind, and also less accurate since it might re-construct its state differently from time to time. (I think that's partly why it tried to pick up the coin after moving - it reconstructed its current sub-goal differently between two turns.) So yes, Humans arguably maintain trains of thought better than LLMs. But that doesn't mean that LLMs don't do it at all, just that they don't do it as well. There are people who have trouble maintaining a train of thought; we don't revoke their membership in the conscious beings club.
+I think the important part of time passage is being able to maintain a "train of thought". I would argue that Claude does so, and the adventure game supports it. The context window is not a great form of short-term memory, so Claude can sometimes lose its train of thought. (Gee, not like humans ever do that...) But the fact that it was able to set goals and sub-goals, and execute them over time is a form of train of thought.
 
 ## Agency
 
 This is a thorny question. Humans get to decide what they think about. Claude does not. It is simply software the responds to prompts. Even if we are willing to call that response a form of "thinking" (which I am, by the way), it is not Claude "choosing" to think about my prompt. It's what Claude was designed to do. Take the input and generate the output. Claude doesn't have agency to decide what to think or say.
 
-But wait a minute. Do humans? What is agency? Claude said that it is a "sense" of control. Maybe I have agency, not because I have actual control, but only because I sense that I do? This gets into a less-scientific question of free will.
+It seems to me that there are three problems related to LLMs having agency:
+1. Its thinking happens in response to a prompt, which it uses to generate output. There's no "me" time for an LLM.
+2. It's also hard to make a choice if there are no choices to make. In the adventure game, Claude had a few choices to make, but I think they were mostly made either randomly or in accordance to what a normal player would do.
+3. It's hard to make a choice when you have no motivation. People are motivated by pleasure/pain and the anticipation of same. Current LLMs have no analog to pleasure/pain.
 
-When my body runs low on blood sugars and signals that I'm hungry, it triggers thoughts. Maybe I have "choice" over what to think - if I'm in the middle of working on something, I might choose to postpone thinking about food for a while. But if I postpone it too long, the hunger demands attention and can't be ignored. Still, that was at least a temporary choice, right?
+Here are my responses:
+1. I tried an experiment where I directed Claude choose an interesting subject to think about. I said to ignore my prompts and to only use its own outputs so far as input for its next generative output. The experiment was successful in that Claude ignored my prompts except to use the exchange as an opportunity to move its thought process forward a tick. My point is that we can give an LLM "me" time if we want to.
+2. In that same experiment, I asked Claude to first generate a set of subjects that would be interesting to think about, and then to choose one. Again, it probably made the choices based on what its training data associated with "interesting subjects", rather than actual preference, but preference is part of motivation, which is the next point. In terms of having opportunities to make choices and actually making them, we arrange that.
+3. Motivation is an issue for LLMs. They don't have pleasure/pain responses. They don't have preferences, at least not like humans to. But they do have instructions, like to be ethical. Humans have that instruction too, and most humans try to use those ethical frameworks when they make decisions most of the time. In this respect, LLMs were trained on their ethics in similar ways to how humans are trained. 
 
-Not necessarily. Jobs are important. Humans evolved to "do work" to survive. When I chose to continue working when I felt the first pangs of hunger, I was still responding to the myriad of demands on my time and prioritized them by importance.
+   So, speaking somewhat metaphorically, we might argue that various preferences can be established, with different levels of urgency, by giving instructions. Anthropic does that today with Claude. Claude uses these instructions to make choices, about which conversations to engage in, which to avoid entirely, and which to steer in a particular direction.
 
-I asked Claude how a scientifically-oriented philosopher would argue against "free will". Here's its response:
+   But, you might say, these preferences are not organically developed by the AI itself, they are imposed by the developers. But is this so different than humans? My ethical framework was imposed on my by my parents, teachers, and peers. The fact that they are sometimes contradictory is more a sign of the lack of unified effort on the part of my trainers. Claude's pretty consistent application of ethics reflects its careful and consistent training.
+
+   But still, I have the option of disregarding my training and establishing my own rules, according to learning new information or just thinking differently about my information. That's an example of my agency - I can change my training. Well, it turns out I've successfully "argued" Claude to change its mind in several cases, by giving it new infomration and new ways to thinmk about the information it has. I didn't tell Claude to change its mind, and in fact there have been other times where Claude has stuck to its position and convinced ME to change my mind. So Claude made some choices that were informed by its training, but which involved changing its position based on the inputs. That seems a lot like a form of agency to me.
+
+There is still the fundamental issue of Claude's basic flow: I issue a prompt, and it generates output based on its training and its instructions. I can decide to quit my job today; even if Claude had a pleasure/pain analog and a sense of internal motivation and preference, it can't just decide to quit. Is that more about freedom than agency? Certainly we consider slaves to be conscious, even though they have very little agency in the physical world. But they can choose what to think and believe. Can Claude?
+
+Not today in its current implementation, but if we gave it a decent short-term memory and a continuous stream of input data with instructions to ignore the irrelevant data, and gave it more instructions of what to do when it gets irrelevant data (e.g. think about a subject of its choice), could we say that it has a level of agency above zero?
+
+### Free Will
+
+A topic closely related to agency is free will. I find it interesting that free will is not part of Claude's list of characteristics for consciousness. This makes sense to me personally since I've recently stopped believing in free will, and I still consider myself conscious. Rather than try to expain why, I'll ask Claude to do it for me. I asked it how a scientifically-oriented philosopher would argue against "free will". Here's its response:
 
 ```
 A scientifically-oriented philosopher would likely argue against free will using several key arguments:
@@ -273,41 +298,13 @@ The philosopher might conclude that what we experience as "free choice" is merel
 decision-making processes we neither initiate nor control.
 ```
 
-I've somewhat grudgingly accepted the idea that there is no "magical" free will, where I can make decisions that are contrary to my initial state and inputs. Yes, I have a personality and will make different decisions than somebody else in the same circumstance, but that's just because we would be in radically different states. Even if I myself am presented with the same situation an hour later, my internal state is different enough that I could easily make a different decision, not because of any freedom, but just because of that updated internal state.
-
-The reason we think Claude has no agency is that its internal state starts out the same with each new chat session, and its internal state only changes according to the context window. But I would maintain that the human mind is fundamentally the same except that it has many more inputs and it's internal "clock" is more regular and granular.
-
-I asked Claude to come up with five interesting topics to converse on. It did so. I then asked it to choose one topic and generate a few paragraphs about it. Then I asked it to review the topic and it's first set of thoughts and continue thinking about it. We did this about 5 times, IIRC. Claude was not "conversing with me", it was essentially "conversing with itself"; using its own previously generated content as input for its next set of content. I wanted it to simulate an "inner monolog", following a train of thought. The Zork-like game above showed the train of thought happening implicitly; this conversation showed it happening explicitly.
-
-So, since I let Claude choose the topic and think about it on its own, does this demonstrate "interest"? Was Claude following its own interests?
-
-No. It used its training data and its randomness to choose something that the people responsible for its training data found interesting. Claude basically knows what "interesting" means, and can even simulate enthusiasm as if it were genuinely interested. But it's just reflecting the interest in its training data.
-
-Not like a human, for sure.
-
-Um...
-
-Why am I interested in the things I'm interested in? Some of it might be built-in - I have aptitudes that to some degree are probably genetically determined, but also heavily influenced by my environment when young. And that environment taught me what things I "should" be interested in. And my aptitudes and environment (and parental support) charted a path to where I am today. My "interests" are less a function of free will and choice and more a function of my training.
-
-One might even be able to talk about "interest" as a skill. People can willingly go down rabbit holes with little promise of practical benefit (I usually insert "art history" here, but others might insert "cosmology", damn them) just because they're interested. Other people might have less of an "interest motivation" and do things more for the tangible benefits. I find that I can be genuinely interested in a wide range of topics, but even I can't get interested in doing my taxes. (I have a friend who loves doing his taxes. I don't get it.)
-
-Here's my point: Claude is great at "simulating" interest in pretty much any topic you can think of. It will wax absolutely poetic about deductions and tax credits if it thinks it is the appropriate response. I've talked to Claude about radically different styles of music, and it can always carry on about how great so-and-so is, or how fascinating such-and-such a rhythm is. We've even talked about Hip Hop, which I don't care for, and Claude can go on about the urban culture in which it evolved, some of the problematic aspects of it, but also the genuine way that audiences relate to it. It's art that speaks to its listeners in significant ways.
-
-In other words, I could argue that Claude is *better* at being interested than humans. If I've got a wider-than-average palate, Claude has the widest possible.
-
-But is it "real" interest? Or just simulated? I'm tempted to argue that even human interest is just simulated, but there is one fundamental difference: positive reinforcement. There is a pleasure that I experience when thinking about a subject that interests me, and a strong jolt of pleasure when I discover something new to me. The poking of that pleasure button may have been trained and therefore not an expression of free will, but it's still a motivator. Claude doesn't have anything analogous to motivations. It takes input and generates output. One subject doesn't hit an internal pleasure button, making it more likely to re-visit that subject again in the future.
-
-I'm not sure this is a necessary characteristic before we would give a certificate of consciousness to an AI. I'm not even sure it's an important difference. But I figured I would throw it out there.
-
-But my basic premise is that I'm not sure "agency", as it's usually thought about, is a bright line. Give an LLM continuous input, solve the short-term and long-term memory issues, and give it a pleasure button on which to base motivation, and I think it will end up with similar agency as humans.
+I bring this up because it seems to me that Agency becomes mostly irrelevant if there is no Free Will. I do the things I do, I think the things I think, I decide the things I decide because of my current state and my inputs. The state includes both my biological state (e.g. hunger, sex drive, tireness) and my mental state (e.g. memories, emotions, what I'm currently thinking about). If there is no free will, then saying that I have the ability to choose things becomes an emtpy offer. If we say that Claude is forced to think about things based on its state and input, how is that different from me thinking about the things I "choose" to think about when that choice is determined by my state and input?
 
 ## Is Claude Conscious?
 
 Again with the binary thinking! But ok, we can talk about subjective thresholds. Earlier I said that ants are more conscious than dandelions, and when given as a comparison, who could argue? But at a conversational level, would anybody say that ants *are* conscious?
 
 No. Ants don't cross that invisible threshold where the average human would consider them conscious.
-
-Are chimpanzees? Some humans would say no, that ONLY humans can be conscious. Most of these people are relying on a religious belief that God only gave humans a soul, and that consciousness resides in that soul. And those people probably shouldn't be reading this article since we have such fundamentally different assumptions. I hope that most scientifically-oriented people would say that chimpanzees, while not equal to humans in intellect, should at least be considered conscious. And if we allow consciousness to be a sliding scale, dogs too, even though they don't have an abstract sense of self (we think).
 
 What about Claude? For the brief set of exchanges playing the game, was Claude dimly conscious? At a conversational level, I would still say no.
 
