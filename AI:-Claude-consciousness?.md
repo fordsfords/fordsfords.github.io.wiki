@@ -1,6 +1,6 @@
 Bottom line: no. I do not think that Claude.ai is conscious. I don't think that it is sentient or self-aware. It is a sophisticated LLM, optimized to simulate human conversation.
 
-But I will argue that what Claude.ai does have is interesting in that it has many of the characteristics of consciousness to varying degrees. I further speculate that there are only a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
+But I will argue that Claude.ai does have interesting some characteristics of consciousness to varying degrees. I further speculate that there may only be a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
 
 Note that consciousness is not well understood. Even among scientifically-oriented experts studying the mind, there is much room for different approaches and interpretations. But according to Claude.ai (thanks, Claude!), most such experts generally agree that consciousness is made up of multiple sub-characteristics, such as:
 1. Awareness - Basic recognition of stimuli from the environment and one's own body
