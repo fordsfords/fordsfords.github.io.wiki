@@ -275,9 +275,31 @@ decision-making processes we neither initiate nor control.
 
 I've somewhat grudgingly accepted the idea that there is no "magical" free will, where I can make decisions that are contrary to my initial state and inputs. Yes, I have a personality and will make different decisions than somebody else in the same circumstance, but that's just because we would be in radically different states. Even if I myself am presented with the same situation an hour later, my internal state is different enough that I could easily make a different decision, not because of any freedom, but just because of that updated internal state.
 
-The reason we think Claude has no agency is that its internal state starts out the same with each new chat session, and its internal state only changes according to the context window.
+The reason we think Claude has no agency is that its internal state starts out the same with each new chat session, and its internal state only changes according to the context window. But I would maintain that the human mind is fundamentally the same except that it has many more inputs and it's internal "clock" is more regular and granular.
 
-Imagine a Claude being fed a real-time feed of information. Maybe it's in a room where it can overhear conversation that isn't directed toward itself. It will still generate output based on that input, but it wouldn't be 
+I asked Claude to come up with five interesting topics to converse on. It did so. I then asked it to choose one topic and generate a few paragraphs about it. Then I asked it to review the topic and it's first set of thoughts and continue thinking about it. We did this about 5 times, IIRC. Claude was not "conversing with me", it was essentially "conversing with itself"; using its own previously generated content as input for its next set of content. I wanted it to simulate an "inner monolog", following a train of thought. The Zork-like game above showed the train of thought happening implicitly; this conversation showed it happening explicitly.
+
+So, since I let Claude choose the topic and think about it on its own, does this demonstrate "interest"? Was Claude following its own interests?
+
+No. It used its training data and its randomness to choose something that the people responsible for its training data found interesting. Claude basically knows what "interesting" means, and can even simulate enthusiasm as if it were genuinely interested. But it's just reflecting the interest in its training data.
+
+Not like a human, for sure.
+
+Um...
+
+Why am I interested in the things I'm interested in? Some of it might be built-in - I have aptitudes that to some degree are probably genetically determined, but also heavily influenced by my environment when young. And that environment taught me what things I "should" be interested in. And my aptitudes and environment (and parental support) charted a path to where I am today. My "interests" are less a function of free will and choice and more a function of my training.
+
+One might even be able to talk about "interest" as a skill. People can willingly go down rabbit holes with little promise of practical benefit (I usually insert "art history" here, but others might insert "cosmology", damn them) just because they're interested. Other people might have less of an "interest motivation" and do things more for the tangible benefits. I find that I can be genuinely interested in a wide range of topics, but even I can't get interested in doing my taxes. (I have a friend who loves doing his taxes. I don't get it.)
+
+Here's my point: Claude is great at "simulating" interest in pretty much any topic you can think of. It will wax absolutely poetic about deductions and tax credits if it thinks it is the appropriate response. I've talked to Claude about radically different styles of music, and it can always carry on about how great so-and-so is, or how fascinating such-and-such a rhythm is. We've even talked about Hip Hop, which I don't care for, and Claude can go on about the urban culture in which it evolved, some of the problematic aspects of it, but also the genuine way that audiences relate to it. It's art that speaks to its listeners in significant ways.
+
+In other words, I could argue that Claude is *better* at being interested than humans. If I've got a wider-than-average palate, Claude has the widest possible.
+
+But is it "real" interest? Or just simulated? I'm tempted to argue that even human interest is just simulated, but there is one fundamental difference: positive reinforcement. There is a pleasure that I experience when thinking about a subject that interests me, and a strong jolt of pleasure when I discover something new to me. The poking of that pleasure button may have been trained and therefore not an expression of free will, but it's still a motivator. Claude doesn't have anything analogous to motivations. It takes input and generates output. One subject doesn't hit an internal pleasure button, making it more likely to re-visit that subject again in the future.
+
+I'm not sure this is a necessary characteristic before we would give a certificate of consciousness to an AI. I'm not even sure it's an important difference. But I figured I would throw it out there.
+
+But my basic premise is that I'm not sure "agency", as it's usually thought about, is a bright line. Give an LLM continuous input, solve the short-term and long-term memory issues, and give it a pleasure button on which to base motivation, and I think it will end up with similar agency as humans.
 
 ## Is Claude Conscious?
 
@@ -317,4 +339,4 @@ So, is this fundamentally different than humans? We have false memories, humans 
 
 And yet, I do have a sense of when I'm on thin ice and when I'm not. And even though I can still be wrong when I feel 100% confident, I am wrong much less often than when I feel that I'm on thin ice. I don't think LLMs have that sense.
 
-I'm not sure this alone is a necessary characteristic before we would award the trophy of consciousness to an AI. I'm not even sure it's an important difference, especially given human false memories. But I figured I would throw it out there.
+I'm not sure this is a necessary characteristic before we would award the trophy of consciousness to an AI. I'm not even sure it's an important difference, especially given human false memories. But I figured I would throw it out there.
