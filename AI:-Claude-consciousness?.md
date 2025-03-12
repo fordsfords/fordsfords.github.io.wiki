@@ -2,7 +2,7 @@ Bottom line: no. I do not think that Claude.ai is conscious. I don't think that 
 
 But I will argue that Claude.ai does have some interesting characteristics of consciousness to varying degrees. I further speculate that there may only be a few technical problems to solve before we can say that it qualifies has having some degree of consciousness.
 
-One point I want to put forward: consciouness does not need to be thought of as binary condition. In common discussion, we might say that insects are not conscious, but chimpanzees are. But I think it's more useful to talk about points along a continuum, maybe on a scale of 1-10. And not just a single continuum.
+One point I want to put forward: consciousness does not need to be thought of as binary condition. In common discussion, we might say that insects are not conscious, but chimpanzees are. But I think it's more useful to talk about points along a continuum, maybe on a scale of 1-10. And not just a single continuum.
 
 Consciousness is not well understood. Even among scientifically-oriented experts studying the mind, there is much room for different approaches and interpretations. But according to Claude.ai (thanks, Claude!), most such experts generally agree that consciousness is made up of multiple sub-characteristics, such as:
 
@@ -19,7 +19,7 @@ Consciousness is not well understood. Even among scientifically-oriented experts
 11. Executive functions - Attention, working memory, and cognitive control processes
 12. Introspection - Ability to examine one's own mental states
 
-So when asking of any entity is conscious, we might end up with a series of measures, one for each characteristic. Claude might score a zero on some, like sentience, but might score a 2 with others, like temporality (discussed later). Collectively we might look at the cloud of points in 12-dimensional space and say that an ant is more conscious than a dandelion, a dog more than a ant, and a chimpanzee more than a dog. Perhaps we could even assert that Claude is more conscious than the ant, but less than the dog. I prefer that over drawing an arbitrary line and saying anything below it is just an autonoton, and anything above it is eligible for membership in the consciousness club.
+So when asking of any entity is conscious, we might end up with a series of measures, one for each characteristic. Claude might score a zero on some, like sentience, but might score a 2 with others, like temporality (discussed later). Collectively we might look at the cloud of points in 12-dimensional space and say that an ant is more conscious than a dandelion, a dog more than a ant, and a chimpanzee more than a dog. Perhaps we could even assert that Claude is more conscious than the ant, but less than the dog. I prefer that over drawing an arbitrary line and saying anything below it is just an automaton, and anything above it is eligible for membership in the consciousness club.
 
 Alas, I am not enough of an expert to have an informed opinion on the correctness or completeness of this list, or a deep understanding of the elements. But since when have I ever let a lack of knowledge stop me from having an opinion?
 
@@ -239,7 +239,7 @@ To be "good" at consciousness, Claude will need better short-term memory. But th
 
 Moving on past consideration of the game, a sense of time passing seems to be important to consciousness. LMs don't have continuous time. They wake up at discrete times, when the user issues a prompt. To the degree that their processing can be called "thinking", they think in a chunk when a new prompt is issued, not in a smooth flow. They have a clock with uneven tick times - when the user decides to hit return.
 
-Bio intelligence is different. They have a contiuous stream of input, and they don't have a master clock that ticks thought forward in spurts.
+Bio intelligence is different. They have a continuous stream of input, and they don't have a master clock that ticks thought forward in spurts.
 
 Is this an important difference?
 
@@ -265,7 +265,7 @@ Here are my responses:
 
    But, you might say, these preferences are not organically developed by the AI itself, they are imposed by the developers. But is this so different than humans? My ethical framework was imposed on my by my parents, teachers, and peers. The fact that they are sometimes contradictory is more a sign of the lack of unified effort on the part of my trainers. Claude's pretty consistent application of ethics reflects its careful and consistent training.
 
-   But still, I have the option of disregarding my training and establishing my own rules, according to learning new information or just thinking differently about my information. That's an example of my agency - I can change my training. Well, it turns out I've successfully "argued" Claude to change its mind in several cases, by giving it new infomration and new ways to thinmk about the information it has. I didn't tell Claude to change its mind, and in fact there have been other times where Claude has stuck to its position and convinced ME to change my mind. So Claude made some choices that were informed by its training, but which involved changing its position based on the inputs. That seems a lot like a form of agency to me.
+   But still, I have the option of disregarding my training and establishing my own rules, according to learning new information or just thinking differently about my information. That's an example of my agency - I can change my training. Well, it turns out I've successfully "argued" Claude to change its mind in several cases, by giving it new information and new ways to think about the information it has. I didn't tell Claude to change its mind, and in fact there have been other times where Claude has stuck to its position and convinced ME to change my mind. So Claude made some choices that were informed by its training, but which involved changing its position based on the inputs. That seems a lot like a form of agency to me.
 
 There is still the fundamental issue of Claude's basic flow: I issue a prompt, and it generates output based on its training and its instructions. I can decide to quit my job today; even if Claude had a pleasure/pain analog and a sense of internal motivation and preference, it can't just decide to quit. Is that more about freedom than agency? Certainly we consider slaves to be conscious, even though they have very little agency in the physical world. But they can choose what to think and believe. Can Claude?
 
