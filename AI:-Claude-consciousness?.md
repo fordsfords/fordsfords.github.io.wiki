@@ -333,7 +333,7 @@ But the neural net doesn't "know" the strength of its connections. We, as humans
 
 In other words, EVERYTHING the LLM outputs is, in that sense, a hallucination. It's just that the ones based on more training data tends to be objectively accurate.
 
-[Note: I see that ChatGPT can not accurately identify the "senior vice president of global customer support" for Informatica. It does so by doing a web search. I don't count this as an improvement in the basic LLM, only in the usefulness of it as a tool. The "mind" of ChatGPT is still "just hallucinating" each time it generates output. The web searching just makes it more useful.]
+[Note: I see that ChatGPT can now accurately identify the "senior vice president of global customer support" for Informatica. It does so by doing a web search. I don't count this as an improvement in the basic LLM, only in the usefulness of it as a tool. The "mind" of ChatGPT is still "just hallucinating" each time it generates output. The web searching just makes it more useful.]
 
 So, is this fundamentally different than humans? We have false memories, humans are experts at rationalizing their own behaviors with plausible sounding explanations that are invented after the fact and bear little or no relation to the actual explanation.
 
