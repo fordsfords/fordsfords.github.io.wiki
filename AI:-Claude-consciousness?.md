@@ -203,7 +203,7 @@ So, let's start with less-interesting observations. Like all LLMs, Claude was tr
 
 But it's still interesting. Claude had not been trained on my specific dungeon (I made it up on the spot). So it is able to abstract concepts and work with those abstractions when it generates output. It induced the right abstractions from my initial prompt, and it deduced appropriate output from those abstractions. Yes, this is what LLMs are designed to do, but I still marvel at how well they do it. This is not the Markov chain I wrote in college to generate gibberish that *almost* looked like words and sentences. This represents something analogous to abstract thought.
 
-It is certainly different than what happens in the human brain when they think. But if the results are similar, then I'm less interested in the implementation details and more interested in the behavior. In my opinion, what Claude is doing counts as thinking.
+It is different than what happens in the human brain when they think. But if the results are similar, then I'm less interested in the implementation details and more interested in the behavior. In my opinion, what Claude is doing counts as thinking.
 
 But let's keep going.
 
@@ -223,11 +223,14 @@ I would consider this kind of goal setting and execution to be a form of intenti
 
 This is something that LLMs have a harder time doing. As the game progressed, there was state that Claude needed to keep track of. It needed to know which room it was in, what it was carrying, what it's current overall goal was (open the door), what it's immediate sub-goal was (find another rock). To do this, Claude needed short-term memory, which it accomplishes using a "context window". This basically means that it re-reads the previous text in the chat window with each new prompt.
 
-But it's not very good memory. For one thing, it's limited in length. Early LLMs exhibited famously bizarre behavior when the chat sessions got very long. I don't know all the whys, but the moral of that story was to keep the chat sessions reasonably short. Which means Claude doesn't have much memory. If you insist on making your chat long, it somehow sort of forgets the stuff early in the session (or maybe just de-emphasizes it), which is why I call it a "context window" - only the most-recent information is given full attention. The really old stuff gets sort of forgotten. I'm pretty confident that if I had played the adventure game a lot longer, Claude would have forgotten that it was supposed to be the player and would have just started conversing normally with me.
+But it's not very good memory.
+* It's limited in length. Early LLMs exhibited famously bizarre behavior when the chat sessions got very long. I don't know all the whys, but the moral of that story was to keep the chat sessions reasonably short. Which means Claude doesn't have much memory. If you insist on making your chat long, it somehow sort of forgets the stuff early in the session (or maybe just de-emphasizes it), which is why I call it a "context window" - only the most-recent information is given full attention. The really old stuff gets sort of forgotten.
+* It's not always consistent. Since it is essentially re-reading and re-interpreting earlier exchanges, and since it uses some randomness in its generative algorithm, it can draw different conclusions as it reads. I.e. its internal state won't be exactly the same each time it re-reads its input. This can lead to degraded state.
+* It's inefficient. It would be much better if it saved the abstractions instead of the state. That would not only fix the problem if different state generation, it would simply use less processing.
 
 All that said, I have seen earlier versions of Claude (and ChatGTP) that were not able to make nearly as effective use of their context windows. Claude's latest version (3.7 Sonnet as of this writing) appears to have improved its ability to apply the knowledge in the context. It's short-term memory is simply better.
 
-Better, but not perfect. Note that in CL[5] Claude tried to pick up the coin after it had already moved. I can only speculate here, but based on many observations, I'm guessing that in SF[4], when the coin was revealed, it had a choice: continue its exploration or pick up the coin. LLMs introduce some randomness (not sure how), and it apparently chose to move. But then, in CL[5], it reviewed the context, noticed the coin, and didn't apply the movement in its decision to pick up the coin. So it's state management was imperfect.
+Better, but still not great. Note that in CL[5] Claude tried to pick up the coin after it had already moved. I'm guessing that in SF[4], when the coin was revealed, it had a choice: continue its exploration or pick up the coin. LLMs introduce some randomness (not sure how), and it apparently chose to move. But then, in CL[5], it reviewed the context, noticed the coin, and didn't apply the movement in its decision to pick up the coin. So it's state management was imperfect.
 
 Later, in CL[12] it took inventory, even though it should have been able to infer what it had. However, remember that it is also trying to appear "natural", and human players frequently issue the "inventory" command. So it may have simply been a pattern - it needed an object, so it checked its inventory. I'm less sure this represents a failure of state management.
 
@@ -271,69 +274,10 @@ There is still the fundamental issue of Claude's basic flow: I issue a prompt, a
 
 Not today in its current implementation, but if we gave it a decent short-term memory and a continuous stream of input data with instructions to ignore the irrelevant data, and gave it more instructions of what to do when it gets irrelevant data (e.g. think about a subject of its choice), could we say that it has a level of agency above zero?
 
-### Free Will
+## How Conscious is Claude?
 
-A topic closely related to agency is free will. I find it interesting that free will is not part of Claude's list of characteristics for consciousness. This makes sense to me personally since I've recently stopped believing in free will, and I still consider myself conscious. Rather than try to expain why, I'll ask Claude to do it for me. I asked it how a scientifically-oriented philosopher would argue against "free will". Here's its response:
+It's not a yes/no question, but a matter of degree. I hope you'll agree that for some of the characteristics I listed, Claude could rate greater than zero, albeit much lower than a human.
 
-```
-A scientifically-oriented philosopher would likely argue against free will using several key arguments:
+However, at a qualitative level, Claude still has a ways to go. There's the issues I've already brought up, like memory, but there are others I didn't talk about, like introspection/metacognition. I've done experiments where Claude rates close to zero.
 
-1. Causal determinism: Everything that happens, including our thoughts and decisions, is caused by prior
-   events following natural laws. Our brains are physical systems subject to the same causal laws as everything
-   else in nature. Every decision you make is the inevitable outcome of prior neural states and environmental
-   inputs.
-2. Neuroscientific evidence: Studies like Libet's experiments suggest that our brain activity indicating a decision
-   occurs before we become consciously aware of "deciding." This implies our conscious feeling of choice may be an
-   illusion - the brain has already determined what we'll do before we subjectively experience making a decision.
-3. Incompatibility with randomness: Even if quantum indeterminism introduces true randomness into brain processes,
-   random events don't provide meaningful freedom - they're just chance occurrences we didn't cause or control.
-4. Genetic and environmental determinism: Our personalities, preferences, and decision-making tendencies result
-   from genetics and past experiences we didn't choose. The factors that shape who we are and how we make decisions
-   were established without our control.
-5. The "could have done otherwise" problem: True free will requires that, given identical circumstances (exact same
-   brain state, memories, personality, and environment), you could have chosen differently. But there's no scientific
-   basis for this possibility without introducing something beyond physical causation.
-
-The philosopher might conclude that what we experience as "free choice" is merely our subjective experience of
-decision-making processes we neither initiate nor control.
-```
-
-I bring this up because it seems to me that Agency becomes mostly irrelevant if there is no Free Will. I do the things I do, I think the things I think, I decide the things I decide because of my current state and my inputs. The state includes both my biological state (e.g. hunger, sex drive, tireness) and my mental state (e.g. memories, emotions, what I'm currently thinking about). If there is no free will, then saying that I have the ability to choose things becomes an emtpy offer. If we say that Claude is forced to think about things based on its state and input, how is that different from me thinking about the things I "choose" to think about when that choice is determined by my state and input?
-
-## Is Claude Conscious?
-
-Again with the binary thinking! But ok, we can talk about subjective thresholds. Earlier I said that ants are more conscious than dandelions, and when given as a comparison, who could argue? But at a conversational level, would anybody say that ants *are* conscious?
-
-No. Ants don't cross that invisible threshold where the average human would consider them conscious.
-
-What about Claude? For the brief set of exchanges playing the game, was Claude dimly conscious? At a conversational level, I would still say no.
-
-For one thing, there's some kind of introspection that LLMs don't have. For example, I can take a picture of a sudoku puzzle and ask Claude for the next move. It will confidently do what looks like an analysis and give a move. And there's a good chance that the move will be wrong. It's not actually doing a step-by-step, iterative thought process, maintaining intermediate state. It's just doing a single-pass generation of something that *looks* like a step-by-step, iterative thought process. It can tell you the names of various well-known solving techniques and can probably describe each of them with examples, but it can't actually do them.
-
-Well, so what? I know many people who can't solve sudoku. Are they not conscious?
-
-The difference is that Claude doesn't *know* that it can't do it. It just generates output. It doesn't know that it's not doing step-by-step analysis. Sometimes it will claim that it is, and even "shows its work", but even that is just generating the steps that are correct, but don't reflect what it actually did.
-
-Another example: I asked Claude to review a letter that had several mistakes. It gave a list of corrections. Some of them were correct, but included in the list were some misspelled words that did not in fact appear in the letter. Again, it produced a "review" that had some basis in fact, but which also was more representative of what a review would typically look like. (Interestingly, it also pointed out a few awkward phrasings that WERE in the letter; it did a better job with more abstract errors than purely mechanical ones. I think that's because of how it tokenizes.) My point here is not that it doesn't do a perfect job of finding errors, but that it doesn't notice itself making stuff up.
-
-## Hallucinations
-
-I don't like the term "hallucination" to describe when an LLM produces plausible-sounding but incorrect information. I think "confabulation" is probably a better term, but to be honest, I'm not in love with the idea of calling an incorrect result something different from a correct one.
-
-The LLM is doing the same thing in both cases.
-
-I have a good example of this in [[AI: SVP of GCS]] (although I was proving something different in that article). If I had asked a similar question about a more talked-about company, it likely would have given me a correct answer. But there just wasn't enough written about Informatica to make a strong-enough connection between that position ("senior vice president of global customer support") and a person. So the LLM just generated output that "looked" like it found a connection.
-
-But wait a minute. It did no such thing! Not counting when I was pulling its chain by suggesting different people, it did the same thing it would have done if I had asked about a famous company. It found the strongest connection and reported it. When there's a lot written about a company, there will be one connection that is MUCH stronger than any other, and that gets in the generated output. With INFA, there was no strong connection, only any number of weak ones. So the neural net simply used that one.
-
-But the neural net doesn't "know" the strength of its connections. We, as humans, might have a vague notion of something we "think" is true, but we just aren't sure, but this other thing we remember clearly and we are confident in its accuracy. And the thing is, we are *usually* right - the things we are confident in are usually more reliable than the things we kind of think we remember. (But even we are fallible - [false memories](https://en.wikipedia.org/wiki/False_memory) are a thing.) The thing is, LLMs don't have a sense of confidence in their generated output. This is just what the generator spit out; the hallucination/confabulation is no different than the accurate one.
-
-In other words, EVERYTHING the LLM outputs is, in that sense, a hallucination. It's just that the ones based on more training data tends to be objectively accurate.
-
-[Note: I see that ChatGPT can now accurately identify the "senior vice president of global customer support" for Informatica. It does so by doing a web search. I don't count this as an improvement in the basic LLM, only in the usefulness of it as a tool. The "mind" of ChatGPT is still "just hallucinating" each time it generates output. The web searching just makes it more useful.]
-
-So, is this fundamentally different than humans? We have false memories, humans are experts at rationalizing their own behaviors with plausible sounding explanations that are invented after the fact and bear little or no relation to the actual explanation.
-
-And yet, I do have a sense of when I'm on thin ice and when I'm not. And even though I can still be wrong when I feel 100% confident, I am wrong much less often than when I feel that I'm on thin ice. I don't think LLMs have that sense.
-
-I'm not sure this is a necessary characteristic before we would award the trophy of consciousness to an AI. I'm not even sure it's an important difference, especially given human false memories. But I figured I would throw it out there.
+I find LLM's advances over the years to be fascinating, and I look forward to further advancement. I would love to have a Claude that could remember abstractions across a user's chat sessions in an efficient manner. Not only would it be more useful, it would be more fun. I think it won't be too many more years before I stop calling Claude "it" and transition to "they".
