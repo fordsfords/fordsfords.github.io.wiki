@@ -199,7 +199,7 @@ questions about AI capabilities.
 
 ### Initial Analysis
 
-So, let's start with less-interesting observations. Like all LLMs, Claude was trained on a wide-enough range of text that it included plenty of information about zork-like text-based adventure games. So it was able to generate statistically likely output, like a human game player would do - looking at things, taking them, moving around. It also knew the common habits of a player; e.g. take everything you can because you never know when it will be useful. All of this is just "Markov chain on steroids" stuff.
+So, let's start with less-interesting observations. Like all LLMs, Claude was trained on a wide-enough range of text that it included plenty of information about Zork-like text-based adventure games. So it was able to generate statistically likely output, like a human game player would do - looking at things, taking them, moving around. It also knew the common habits of a player; e.g. take everything you can because you never know when it will be useful. All of this is just "Markov chain on steroids" stuff.
 
 But it's still interesting. Claude had not been trained on my specific dungeon (I made it up on the spot). So it is able to abstract concepts and work with those abstractions when it generates output. It induced the right abstractions from my initial prompt, and it deduced appropriate output from those abstractions. Yes, this is what LLMs are designed to do, but I still marvel at how well they do it. This is not the Markov chain I wrote in college to generate gibberish that *almost* looked like words and sentences. This represents something analogous to abstract thought.
 
