@@ -24,7 +24,7 @@ I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
 * [[Docker and Docker Hub Notes]]
 
-* [[Blunjo]]
+* [[ME: Linux Host Blunjo]]
 
 * [[Covid-19 Fast Read]]
 
