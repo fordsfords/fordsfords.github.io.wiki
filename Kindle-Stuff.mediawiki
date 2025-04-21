@@ -27,3 +27,5 @@ open .
 </pre>
 
 Use mail app to send a message to the kindle.com account SFORD_AMAZONPSRS3J. Attach the desired PDF. If the PDF contains the text, might want to set the subject to "convert", which converts the PDF into a kindle format. (For scanned docs, this is probably not a good idea.)
+
+.epub files can also be sent; use "convert" on the subject line.
