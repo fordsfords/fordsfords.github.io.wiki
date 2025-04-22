@@ -6,7 +6,7 @@ In other words, this wiki is not documentation *about* the fordsfords.github.io 
 
 I see that this wiki is not as pretty as MediaWiki. Oh well, too bad.
 
-* [[AI:]], [[KID:]], [[ME:]], [[PO:]], [[PP:]], [[VSC:]], [[HO:]]
+* [[AI:]] (Artificial Intelligence), [[KID:]] (mostly my grandson), [[ME:]] (Personal stuff), [[PO:]] (Personal Opinion), [[PP:]] (Personal Philosophy), [[VSC:]] (Visual Studio Code), [[HO:]] (Hobbies)
 
 * [[Reading List]]
 
