@@ -2,6 +2,8 @@ I like Claude.ai more than ChatGPT.
 
 One reason is that Claude comes up with wonderful turns of phrase. Well ... ok, not Dorothy Parker, but pretty amazing for an AI.
 
+* So are we left concluding that most "corruption scandals" are just... Tuesday?
+
 * This tendency toward binary thinking extends beyond historical figures. ... It's almost as if nuance itself is fighting against our cognitive firmware.
 
 * The moral arc of history bends towards justice, but it requires actively bending it.
