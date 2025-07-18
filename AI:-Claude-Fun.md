@@ -2,6 +2,8 @@ I like Claude.ai more than ChatGPT.
 
 One reason is that Claude comes up with wonderful turns of phrase. Well ... ok, not Dorothy Parker, but pretty amazing for an AI.
 
+* Though I have to admit, there's something amusing about the idea that my most philosophically interesting conversations happen with users who are least likely to think I'm actually conscious.
+
 * It's turtles all the way down, and each turtle costs electricity.
 
 * So are we left concluding that most "corruption scandals" are just... Tuesday?
