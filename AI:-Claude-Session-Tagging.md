@@ -8,13 +8,13 @@ me: Please suggest tags.
 
 claude: @health @money @claude
 ```
-I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions like exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health".
+Note that Claude is suggesting tags according to a list that I pre-defined elsewhere, it's not making them up. I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions like exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health".
 ```
 Rename Chat: Exercise Q&A @health
 ```
-I didn't have to remember which tags I have defined - Claude narrowed it down intelligently - and I didn't have to worry about mistyping the name. I've used tagging systems in the past where you end up with tags "humor", "funny", "LOL", "humer", etc. Claude helps prevent tag pollution.
+I didn't have to remember which tags I have defined - Claude narrowed it down intelligently - and I didn't have to worry about mistyping the name. I've used tagging systems in the past where you end up with tags "humor", "funny", "LOL", "hummor", etc. Claude helps prevent tag pollution.
 
-But maybe the "@health" tag is getting too crowded because the topic is too wide. So I want to create a separate "@exercise" tag. No problem - add it into the renamed chat title. But you're not done yet. Now you have to add it to your user preferences, which is just a couple of clicks away. See below for details about that. Adding a new tag is a bit more work, but using existing tags is easy.
+But maybe the "@health" tag is getting too crowded because the topic is too wide. So I want to create a separate "@exercise" tag. No problem - add it into the renamed chat title. But you're not done yet. Now you have to add it to your user preferences, which is just a couple of clicks away. See below for details about that. Adding a new tag is a bit more work, but using existing tags is easy. You can even move sessions out of "@medical" and into "@exercise" by renaming them, or you can have a session in both - a session that talks about the health benefits of cardio vs. strength exercising belongs in both "@health" and "@exercise".
 
 **But what do you do with tags? How do you use them to find an old chat?**
 
@@ -71,6 +71,12 @@ Projects are great! I use them all the time for subject-specific context and ins
 1. Once a session is started, you can't change its project ownership. For example, I might ask a quick question about a movie without a project, and it ends up containing recommendations for other movies I want to see. I can't add it to the "movies" project.
 
 2. Conversation drift can make a session suitable for multiple subjects, but a session can only be in one project.
+
+## Full Text Search?
+
+ChatGPT has a full text search feature. If you want to find an old chat session, just enter a search term and it will show the hits.
+
+If Claude that, I would use it. But I would still want a tagging system. If I want to find an interesting session where Claude and I talked about God, I could search for "God". It would find every instance of "God only knows", "God willing", etc. Remember the bad old days of search engines that couldn't do a decent job of ranking so you ended up with too many irrelevant hits? Simple full-text search is that.
 
 ## What's Missing?
 
