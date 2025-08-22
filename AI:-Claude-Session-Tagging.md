@@ -8,7 +8,7 @@ me: Please suggest tags.
 
 claude: @health @money @claude
 ```
-Note that Claude is suggesting tags according to a list that I pre-defined elsewhere, it's not making them up. I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions like exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health".
+Note that Claude is suggesting tags according to a list that I pre-defined elsewhere, it's not making them up. I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions about exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health".
 ```
 Rename Chat: Exercise Q&A @health
 ```
