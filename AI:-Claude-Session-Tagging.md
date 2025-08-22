@@ -8,13 +8,15 @@ me: Please suggest tags.
 
 claude: @health @money @claude
 ```
-I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions like exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health". I didn't have to remember which tags I have defined - Claude narrowed it down intelligently - and I didn't have to worry about mistyping the name. I've used tagging systems in the past where you end up with tags "humor", "funny", "LOL", "humer", etc. Claude helps prevent tag pollution.
+I decide that the money and Claude aspects of the conversation weren't interesting enough to merit tagging, but @health is where I keep sessions like exercise. So I copy the "@health" tag, pull down the chat title rename control, change the title a bit to better reflect the info, and paste in "@health".
+```
+Rename Chat: Exercise Q&A @health
+```
+I didn't have to remember which tags I have defined - Claude narrowed it down intelligently - and I didn't have to worry about mistyping the name. I've used tagging systems in the past where you end up with tags "humor", "funny", "LOL", "humer", etc. Claude helps prevent tag pollution.
 
-But maybe the "@health" tag is getting too crowded because the topic is too wide. So I want to create a separate "@exercise" tag. No problem - add it into the renamed chat title. But you're not done yet. Now you have to add it to your user preferences, which is just a couple of clicks away. See below for details about that.
+But maybe the "@health" tag is getting too crowded because the topic is too wide. So I want to create a separate "@exercise" tag. No problem - add it into the renamed chat title. But you're not done yet. Now you have to add it to your user preferences, which is just a couple of clicks away. See below for details about that. Adding a new tag is a bit more work, but using existing tags is easy.
 
-So adding a new tag is a bit more work, but using existing tags is easy.
-
-But what do you do with tags? How do you use them to find an old chat?
+**But what do you do with tags? How do you use them to find an old chat?**
 
 Go to a special page (described below) that lists all your tags. Each tag is a clickable link. When you click it, it shows you a list of the chat sessions that have that tag (including the full chat title). Now you have a small list of relevant sessions to choose from.
 
