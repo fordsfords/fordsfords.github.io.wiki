@@ -1,4 +1,7 @@
 # Debian-Specific Features Reference Guide
+
+Many thanks to Claude.ai (and Anthropic) for generating this nice write-up.
+
 ## For BSD/SunOS Veterans Transitioning to Debian Linux
 
 This guide covers distinctive Debian (and derivative) features that differ from traditional BSD Unix systems.
